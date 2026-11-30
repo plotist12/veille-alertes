@@ -1,149 +1,152 @@
-# Résumés – 2026-11-29
+# Résumés – 2026-11-30
 
 
-## [Les avancées en matière d'IA menacent les plateformes de sécurité mondiales. - Vietnam.vn](https://www.vietnam.vn/fr/dot-pha-cua-ai-de-doa-nen-tang-bao-mat-toan-cau)  
-*Source : vietnam.vn | Publication : 2026-11-29*
-
-- Les méthodes de chiffrement modernes reposent sur la complexité de problèmes que les ordinateurs classiques ne peuvent résoudre en temps réel.
-- Si l'IA découvre des algorithmes capables de résoudre rapidement ces problèmes, de nombreux systèmes de sécurité existants pourraient perdre leur capacité à protéger les données.
-- Les avancées en matière d'IA menacent les plateformes de sécurité mondiales.
-- (DTTC) - Les progrès de l'IA dans la résolution de problèmes complexes suscitent des inquiétudes quant au risque de perturbation des fondements du chiffrement protégeant les systèmes bancaires, gouvernementaux et d'information à l'échelle mondiale.
-
-## [Quantum Act : proposition du 25/11, achats PQC à 6 mois - shattered.io](https://shattered.io/fr/quantum-act-proposition-com-2026-965-achats-pqc-six-mois/)  
-*Source : shattered.io | Publication : 2026-11-28*
-
-- La Commission européenne a présenté le 25 novembre 2026 une proposition de Quantum Act, un règlement qui vise à transformer la recherche quantique européenne en produits et services, à renforcer les chaînes d’approvisionnement et à préparer les systèmes numériques à la cryptographie post-quantique, selon The Next Web.
-- Le texte porte la référence COM(2026) 965 final et le numéro de procédure 2026/0365(COD).
-- Il ne s’agit donc pas d’une loi en vigueur.
-- C’est une proposition, qui doit encore franchir la procédure législative ordinaire.
-
-## [Un ministère britannique confirme avoir été victime d'une cyberattaque - L'actualité](https://lactualite.com/actualites/un-ministere-britannique-confirme-avoir-ete-victime-dune-cyberattaque/)  
-*Source : lactualite.com | Publication : 2026-11-28*
-
-- Le ministère disposant du plus grand budget du Royaume-Uni a confirmé samedi que l’incident informatique qui l’avait contraint à mettre ses systèmes hors ligne ces deux derniers jours était une cyberattaque délibérée.
-- Le ministère du Travail et des Retraites, qui verse des prestations à des millions de personnes, notamment des retraités et des bénéficiaires de l’aide sociale, a indiqué dans un communiqué avoir été victime d’«une tentative d’accès non autorisé» de ses systèmes.
-- Aucun autre détail concernant l’origine de l’attaque n’a été divulgué.
-- «Notre équipe et nos experts en cybersécurité poursuivent leur enquête sur la cyberattaque visant les systèmes», a déclaré le ministère.
-
-## [<b>Cybersécurité</b> : l'UE renonce à désigner des pays comme la Chine comme menace - upday](https://www.upday.com/fr/cybersecurite-lue-renonce-a-designer-des-pays-comme-la-chine-comme-menace/pc756sg)  
-*Source : upday.com | Publication : 2026-11-28*
-
-- Cybersécurité : l'UE renonce à désigner des pays comme la Chine comme menace Recul face à la Chine : les États membres de l'UE ont abandonné une disposition du projet de révision du règlement sur la cybersécurité (Cybersecurity Act) qui aurait permis au bloc de désigner tout un pays comme une menace pour la cybersécurité.
-- La proposition avait fait l'objet d'un bras de fer diplomatique et commercial pendant 11 mois.
-- Elle a été abandonnée cette semaine, face à l'opposition des pays membres.
-- Cette décision fait suite aux craintes de représailles commerciales de la part de Pékin, a rapporté POLITICO.
-
-## [Un ministère britannique confirme avoir été victime d'une cyberattaque - Noovo Info](https://www.noovo.info/nouvelles/international/article/un-ministere-britannique-confirme-avoir-ete-victime-dune-cyberattaque/)  
-*Source : noovo.info | Publication : 2026-11-28*
-
-- Le ministère disposant du plus grand budget du Royaume-Uni a confirmé samedi que l’incident informatique qui l’avait contraint à mettre ses systèmes hors ligne ces deux derniers jours était une cyberattaque délibérée.
-- Le ministère du Travail et des Retraites, qui verse des prestations à des millions de personnes, notamment des retraités et des bénéficiaires de l’aide sociale, a indiqué dans un communiqué avoir été victime d’«une tentative d’accès non autorisé» de ses systèmes.
-- Aucun autre détail concernant l’origine de l’attaque n’a été divulgué.
-- «Notre équipe et nos experts en cybersécurité poursuivent leur enquête sur la cyberattaque visant les systèmes», a déclaré le ministère.
-
-## [Des pirates ont pénétré dans le système infonuagique de l'armée de l'air américaine](https://lactualite.com/actualites/des-pirates-ont-penetre-dans-le-systeme-infonuagique-de-larmee-de-lair-americaine/)  
-*Source : lactualite.com | Publication : 2026-11-28*
-
-- Des pirates informatiques ont infiltré le système infonuagique de l’armée de l’air américaine au début de 2026, mais cette intrusion n’a constitué qu’un incident mineur et n’a eu aucune incidence sur les systèmes critiques ou classifiés, selon une source proche du dossier qui n’était pas autorisée à s’exprimer publiquement et s’est confiée sous couvert d’anonymat.
-- L’incident fait néanmoins l’objet d’une enquête du Conseil de sécurité nationale et du Conseil de sécurité intérieure de la Maison-Blanche, qui s’efforcent de garantir que toute cybermenace soit identifiée et traitée dès son apparition.
-- Le Commandement de la cyberdéfense du Pentagone a atténué la menace pesant sur la plateforme Cloud One de l’armée de l’air et renforcé la cybersécurité de l’armée, a déclaré cette source.
-- Parmi ses fonctions, la plateforme Cloud One permet à l’armée de l’air de coordonner à l’échelle mondiale, ses opérations, sa logistique, ses registres de maintenance, le suivi de ses armements et les données relatives à son personnel.
-
-## [Des pirates ont pénétré dans le système infonuagique de l'armée de l'air américaine](https://fr.news.yahoo.com/sport/pirates-pénétré-système-infonuagique-larmée-191357957.html)  
-*Source : fr.news.yahoo.com | Publication : 2026-11-28*
-
-- Des pirates ont pénétré dans le système infonuagique de l'armée de l'air américaine Des pirates informatiques ont infiltré le système infonuagique de l'armée de l'air américaine au début de 2026, mais cette intrusion n'a constitué qu'un incident mineur et n'a eu aucune incidence sur les systèmes critiques ou classifiés, selon une source proche du dossier qui n'était pas autorisée à s'exprimer publiquement et s'est confiée sous couvert d'anonymat.
-- L'incident fait néanmoins l'objet d'une enquête du Conseil de sécurité nationale et du Conseil de sécurité intérieure de la Maison-Blanche, qui s'efforcent de garantir que toute cybermenace soit identifiée et traitée dès son apparition.
-- Le Commandement de la cyberdéfense du Pentagone a atténué la menace pesant sur la plateforme Cloud One de l'armée de l'air et renforcé la cybersécurité de l'armée, a déclaré cette source.
-- Parmi ses fonctions, la plateforme Cloud One permet à l'armée de l'air de coordonner à l'échelle mondiale, ses opérations, sa logistique, ses registres de maintenance, le suivi de ses armements et les données relatives à son personnel.
-
-## [Une cyberattaque qui pourrait avoir touché les données de dizaines de milliers de patients ...](https://www.lepopulaire.fr/gueret-23000/faits-divers/une-cyberattaque-qui-pourrait-avoir-touche-les-donnees-de-dizaines-de-milliers-de-patients-de-haute-vienne-et-creuse-dimro_15094836/)  
-*Source : lepopulaire.fr | Publication : 2026-11-28*
-
-- Écouter l'article Selon le site Internet FrenchBreaches, spécialiste des fuites de données en France, le groupe Imagerie médicale, radiothérapie et oncologie (IMRO), qui accueille près de 260.000 patients chaque année dans ses onze établissements répartis en Haute-Vienne et dans la Creuse (*), a confirmé, par le biais d’un communiqué, être concerné par la cyberattaque ayant frappé l‘éditeur français de logiciels médicaux Softway medical le 5 novembre 2026.
-- À lire aussi IMRO indique avoir été informé le 6 novembre 2026 d’une compromission chez son prestataire informatique, affectant notamment le logiciel Vista manager, également appelé One manager.
-- Un incident de cybersécurité ayant potentiellement exposé des données personnelles et médicales de ses patients.
-- IMRO indique que plusieurs catégories d’informations pourraient être concernées par cette cyberattaque : - Les données d’identité des patients.
-
-## [Thales et Nucleon Security s'allient pour sécuriser les infrastructures au Maroc - Médias24](https://medias24.com/2026/11/28/thales-et-nucleon-security-sallient-pour-securiser-les-infrastructures-au-maroc-1796307/)  
-*Source : medias24.com | Publication : 2026-11-28*
-
-- Les deux entreprises prévoient de déployer une offre de cybersécurité hébergée dans le Royaume, destinée notamment aux administrations, aux.
-
-## [Avec sa carte de visite, il ciblait les femmes en soirée pour des appels vidéos ... - DAKARACTU.COM](https://www.dakaractu.com/Avec-sa-carte-de-visite-il-ciblait-les-femmes-en-soiree-pour-des-appels-videos-intimes-et-des-relations-idylliques-La_a278677.html)  
-*Source : dakaractu.com | Publication : 2026-11-28*
-
-- Selon Libération, la plaignante avait rencontré Médoune Baldé au cours d’une soirée dans un restaurant de Rufisque.
-- Sa carte de visite le présentait comme « avocat-procureur ».
-- Il disait exercer au tribunal de Rufisque, alors que la carte reproduite par le journal porte la mention du tribunal de grande instance de Dakar.
-- Leur relation amicale a évolué en relation amoureuse, durant laquelle la jeune femme lui a confié des images privées.
-
-## [<b>Cybermenaces</b> : les États face à des attaques toujours plus sophistiquées - YouTube](https://www.youtube.com/watch?v=s8QShLAi8fA)  
-*Source : youtube.com | Publication : 2026-11-28*
+## [Mauritanie : Kodda Sall libéré après sa convocation par la <b>cybercriminalité</b> • FRANCE 24](https://www.youtube.com/watch?v=joQFENabVnA)  
+*Source : youtube.com | Publication : 2026-11-30*
 
 - About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC.
 
-## [La liste des communes flamandes visées par un vol de données passe de 82 à plus de 120](https://www.lalibre.be/dernieres-depeches/2026/11/28/la-liste-des-communes-flamandes-visees-par-un-vol-de-donnees-passe-de-82-a-plus-de-120-DTHGLHJ7CBEQBAQTGDYPKKDBOU/)  
-*Source : lalibre.be | Publication : 2026-11-28*
+## [De faux plugins pour Claude Code volent des mots de passe - Clubic.com](https://www.clubic.com/actualite-641776-de-faux-plugins-pour-claude-code-volent-des-mots-de-passe.html)  
+*Source : clubic.com | Publication : 2026-11-30*
 
-- La liste des communes flamandes visées par un vol de données passe de 82 à plus de 120 "Plus de 120 communes" flamandes auraient été touchées par la cyberattaque massive ayant visé les recyparks de ces localités, a affirmé samedi Geert Baudewijns, directeur général de l'entreprise de cybersécurité Secutec.
-- Les premières informations faisaient état de 82 communes victimes de vols de données.
-- Publié le 28-11-2026 à 16h54 - à Bruxelles, Belgique - Secutec et SOCRadar avaient annoncé mercredi que les données personnelles de 1,2 millions de personnes de 82 communes flamandes avaient été dérobées à l'aide d'un agent d'intelligence artificielle (IA).
-- Les pirates ne sont pas entrés directement dans les serveurs des communes, mais ont accédé à un serveur insuffisamment sécurisé d'un prestataire externe, avec notamment les données et mots de passe des recyparks.
+- Des copies piégées de plugins populaires pour Claude Code installent sur Windows MopsStealer, un cheval de Troie voleur d’identifiants.
+- La société de cybersécurité AIR a recensé 487 dépôts GitHub contaminés, et l’annuaire skills.sh proposait encore l’un de ces faux plugins avec trois analyses de sécurité favorables.
+- Claude Code accepte des compétences et des plugins.
+- Ces modules lui ajoutent des instructions et des scripts, et leurs auteurs les partagent librement sur GitHub.
 
-## [Cyberattaques à répétition : ce que les députés veulent imposer à plus de 18 000 ...](https://www.journaldugeek.com/2026/11/28/cyberattaques-a-repetition-ce-que-les-deputes-veulent-imposer-a-plus-de-18-000-entreprises-et-organismes-publics/)  
-*Source : journaldugeek.com | Publication : 2026-11-28*
+## [Hydro-Québec utilise l'IA pour renforcer ses capacités de <b>cybersécurité</b> | Radio-Canada](https://ici.radio-canada.ca/article/info/2303907/hydro-quebec-cybersecurite-intelligence-artificielle)  
+*Source : ici.radio-canada.ca | Publication : 2026-11-30*
 
-- Les cyberattaques n’ont pas attendu le vote des députés.
-- Une filiale de La Poste a récemment annoncé le vol des coordonnées de 22 millions de personnes lors d’une attaque mi-septembre.
-- Et les conséquences ne se mesurent pas toujours en nombre de fiches clients dérobées.
-- En octobre, une attaque attribuée par la France à l’Iran a touché des centaines de réfrigérateurs connectés, causant d’importantes pertes de marchandises.
+- Hydro-Québec utilise l’IA pour renforcer ses capacités de cybersécurité Hydro-Québec se tourne vers l’intelligence artificielle et l’automatisation pour répondre à l'évolution des cybermenaces.
+- Photo : Radio-Canada / Alban Normandin Devant l'évolution des cybermenaces auxquelles sont confrontées les grandes entreprises, Hydro-Québec se tourne vers l’intelligence artificielle (IA) et l’automatisation pour renforcer ses capacités de cyberdéfense, en plus d’augmenter ses investissements en cybersécurité, a appris Radio-Canada.
+- Combattre le feu par le feu fait partie de la stratégie de la société d’État pour répondre aux nouvelles menaces de cyberattaque, notamment celles assistées par intelligence artificielle.
+- Une menace importante, particulièrement pour les infrastructures essentielles, qui inquiète déjà les experts en cybersécurité et le Centre canadien pour la cybersécurité.
 
-## [L'armée américaine victime d'une cyberattaque ? - Yahoo! Actualités](https://fr.news.yahoo.com/sport/l-armée-américaine-victime-d-163632936.html)  
-*Source : fr.news.yahoo.com | Publication : 2026-11-28*
+## [Megaport va acquérir une société de <b>cybersécurité</b> américaine pour un montant pouvant ...](https://ch.zonebourse.com/actualite-bourse/megaport-va-acquerir-une-societe-de-cybersecurite-americaine-pour-un-montant-pouvant-atteindre-84-mi-ce7851ded88ef425)  
+*Source : ch.zonebourse.com | Publication : 2026-11-29*
 
-- L’armée américaine victime d’une cyberattaque ?.
-- CYBERSECURITE - Le Pentagone n'a pas directement démenti, mais a assuré que ses systèmes informatiques étaient « sûrs et sécurisés » Le Pentagone s'est voulu rassurant.
-- L'armée américaine a affirmé ce vendredi que ses systèmes informatiques étaient « sûrs et sécurisés », en réponse à des informations de presse autour d'une cyberattaque, possiblement une de plus à viser des infrastructures numériques aux Etats-Unis.
-- Interrogé sur un éventuel piratage du service cloud de l'armée de l'air, le Pentagone n'a pas directement démenti. «.
+- Megaport va acquérir une société de cybersécurité américaine pour un montant pouvant atteindre 84 millions de dollars.
+- Publié le 29/11/2026 à 23:58.
 
-## [Fuite géante de 2 milliards de mots de passe : le chercheur alerte les Français - 01net.com](https://www.01net.com/actualites/fuite-geante-de-2-milliards-de-mots-de-passe-le-chercheur-alerte-les-francais-une-cible-plus-rentable-pour-les-pirates.html)  
-*Source : 01net.com | Publication : 2026-11-28*
+## [Noël, ski, chocolat… les pirates connaissent ces mots de passe aussi bien que le Père Noël](https://www.01net.com/actualites/noel-ski-chocolat-les-pirates-connaissent-ces-mots-de-passe-aussi-bien-que-le-pere-noel.html)  
+*Source : 01net.com | Publication : 2026-11-29*
 
-- Il y a quelques jours, le chercheur en cybersécurité Jeremiah Fowler a découvert près de 2 milliards d’identifiants dans une base de données géante, laissée sans la moindre protection sur Internet.
-- Le répertoire contient des adresses e-mail, des mots de passe, et des cookies de connexion.
-- À lire aussi : Fuite de données chez 1Password – faut-il changer vos mots de passe de toute urgence ?.
-- La France dans le viseur Dans son rapport, Jeremiah Fowler indiquait que certains des dossiers étaient classés par pays, avec des abréviations comme US, UK, DE ou encore FR.
+- À l’approche des fêtes, l’éditeur suédois Specops, spécialisé dans la sécurité des mots de passe, s’est intéressé la place de Noël dans nos identifiants.
+- Son équipe de recherche a passé au crible plus de 260 millions de mots de passe compromis identifiés en 2026, issus notamment d’infostealers, à la recherche de 26 termes liés aux fêtes et à l’hiver, ainsi que des variantes comme « nOe1 » ou « Or@nge ».
+- Le ski plus populaire que le sapin Le premier élément à retenir est que le mot « Noel » apparaît 45 026 fois dans cette base, loin derrière « Ski » (379 243).
+- Côté gourmandises, « Orange » (30 793) devance « Chocolat » (15 259) et « Caramel » (8 305).
 
-## [Chasse aux bugs à 1,2 million de dollars d'OpenAI, Grok Bot agit dans l'ombre et le malware ...](https://www.ibm.com/fr-fr/think/podcasts/security-intelligence/openai-vulnerability-hunt-grok-optimizely-malware)  
-*Source : ibm.com | Publication : 2026-11-28*
+## [Cylus. Nanolock Security. Des startups israéliennes discrètes de Station F (Paris).](https://israelvalley.com/2026/11/29/cylus-nanolock-security-des-startups-israeliennes-discretes-de-station-f-paris/)  
+*Source : israelvalley.com | Publication : 2026-11-29*
 
-- Dans l’épisode 61 de Security Intelligence, Nick Bradley, San Sanda Htyte et Kimmie Farrington rejoignent l’animateur Patrick Austin : Tout cela et bien plus sur Security Intelligence.
-- Chapitres : Les opinions exprimées dans ce podcast sont uniquement celles des participants et ne reflètent pas nécessairement les points de vue d’IBM ou de toute autre entreprise ou entité.
-- Des outils d’IA peuvent être utilisés pour transcrire cet épisode et faciliter certaines étapes du processus de production.
-- Tous les contenus assistés par l’IA sont examinés par l’équipe de production avant leur publication.
+- Cylus.
+- Nanolock Security.
+- Des startups israéliennes discrètes de Station F (Paris).
+- Station F ne publie pas la nationalité des fondateurs, donc les startups israéliennes se trouvent dans les listes générales.
 
-## [Le RAT Olympic arrive avec un faux contrôle Cloudflare - Pasquale Pillitteri](https://pasqualepillitteri.it/fr/news/37394/rat-olympic-faux-controle-cloudflare-clickfix)  
-*Source : pasqualepillitteri.it | Publication : 2026-11-28*
+## [Faux SMS de livraison : les arnaques avant Noël 2026 - Business Times](https://business-times.fr/faux-sms-livraison-arnaques-colis-noel/)  
+*Source : business-times.fr | Publication : 2026-11-29*
 
-- Le RAT Olympic arrive avec un faux contrôle Cloudflare Le CERT-AGID décrit Olympic, un nouveau RAT pour Windows diffusé par ClickFix, avec un faux contrôle Cloudflare sur un site scolaire qui fait coller une commande PowerShell.
-- Les plus lus Cybersécurité Multi-Agents & Orchestration Claude Actualités IA & Tendances Guides Gemini Tesla IA pour Professionnels Droit & Réglementation Matériel et PC Benchmarks et Comparatifs OpenAI Infrastructure Agents IA Tech Automobile Jeux Vidéo Big Tech Mistral Amazon Google Cloud et DevOps Outils IA & Avis Open Source xAI IoT Microsoft Anthropic ChatGPT Apple Finance Nvidia Télémédecine Robotique Meta.
+- « Colis en attente », adresse à confirmer, petits frais à régler ou remboursement promis : les escrocs profitent des commandes de fin d’année pour imiter les transporteurs et les vendeurs.
+- Ainsi, le lien d’un faux SMS peut conduire à une fausse page qui réclame vos coordonnées de carte.
+- Vérifier la commande par un autre chemin et agir vite après une saisie limite les risques.
+- Entre le Black Friday et Noël, attendre plusieurs paquets devient banal.
 
-## [Mise en garde contre un risque accru de cyberattaques utilisant l'IA pendant le Black Friday.](https://www.vietnam.vn/fr/canh-bao-nguy-co-gia-tang-cac-cuoc-tan-cong-mang-su-dung-ai-dip-black-friday)  
-*Source : vietnam.vn | Publication : 2026-11-28*
+## [Black Friday Bitdefender : 3 offres dès 59,99 € pour protéger toute la famille - L'Équipe](https://www.lequipe.fr/Guide-d-achat/High-tech-multimedia/Actualites/Black-friday-bitdefender-3-offres-des-59-99-et-8364-pour-proteger-toute-la-famille/1747271)  
+*Source : lequipe.fr | Publication : 2026-11-29*
 
-- Selon les dirigeants des compagnies d'assurance en cybersécurité, les détaillants sont confrontés à des risques accrus en matière de cybersécurité pendant la période des soldes du Black Friday, car la dépendance croissante à l'égard des fournisseurs de technologies tiers risque de perturber leurs activités.
-- Les experts du secteur estiment que les incidents affectant les systèmes de paiement, les services de cloud computing et les fournisseurs de logiciels peuvent paralyser les opérations de transaction même si le détaillant lui-même n'est pas une victime directe de la cyberattaque.
+- Total Security Family répond aux besoins essentiels de cybersécurité.
+- Premium Security Family renforce la confidentialité des connexions Internet.
 
-## [Plus de 120 communes belges touchées par une cyberattaque : voici quelles données ... - Le Soir](https://www.lesoir.be/785470/article/2026-11-28/plus-de-120-communes-belges-touchees-par-une-cyberattaque-voici-quelles-donnees)  
-*Source : lesoir.be | Publication : 2026-11-28*
+## [Quels agents de code envoient vos données par défaut et comment l'empêcher](https://pasqualepillitteri.it/fr/news/37783/agents-de-code-donnees-envoyees-par-defaut)  
+*Source : pasqualepillitteri.it | Publication : 2026-11-29*
 
-- La société de cybersécurité Secutec estime désormais que plus de 120 communes flamandes sont concernées par la cyberattaque visant des recyparcs.
+- Quels agents de code envoient vos données par défaut et comment l'empêcher Agents de code, qui envoie des données par défaut et comment couper télémétrie, journaux et entraînement.
+- Docs officielles vérifiées le 29 novembre 2026.
+- 1.Quels agents de code envoient des données par défaut ?.
+- - 2.Quatre flux de données à ne pas confondre - 3.Claude Code, comment désactiver la télémétrie - 4.Codex, analytics et entraînement se coupent à deux endroits - 5.Cursor, ce que change le Privacy Mode - 6.GitHub Copilot, l'entraînement se désactive depuis le profil - 7.Gemini CLI, ce qui reste après le 18 juin - 8.DeepSeek Harness et le journal de session - 9.T3 Code, une télémétrie sans prompts ni fichiers - 10.Grok Build, trois interrupteurs à ne pas confondre - 11.ZCode après l'affaire des snapshots - 12.DO_NOT_TRACK ne suffit pas pour tous - 13.Cinq vérifications avant d'ouvrir un dépôt confidentiel - 14.Questions fréquentes sur les données des agents de code - 15.Par où commencer - 16.Notez cet article - 17.Articles Connexes - 18.Recherchez-vous un Ingénieur Logiciel?.
 
-## [IA au tribunal, à qui incombent les erreurs des avocats et des juges - Pasquale Pillitteri](https://pasqualepillitteri.it/fr/news/37384/ia-tribunal-qui-repond-erreurs-avocats-juges)  
-*Source : pasqualepillitteri.it | Publication : 2026-11-28*
+## [TrojanPony, l'attaque cachée dans de fausses copies de Ponytail](https://pasqualepillitteri.it/fr/news/37769/trojanpony-fausses-skills-ponytail-github-malware)  
+*Source : pasqualepillitteri.it | Publication : 2026-11-29*
 
-- IA au tribunal, à qui incombent les erreurs des avocats et des juges Des avocats sanctionnés pour des jurisprudences inventées, des juges sous surveillance.
-- Ce que prévoient l'Angleterre, les États-Unis, l'Australie et l'Italie sur le contrôle humain de l'IA.
-- Celui qui signe l'acte répond de ce que l'intelligence artificielle a rédigé à sa place, et les juridictions le répètent désormais sans détour.
-- Un avocat qui cite des décisions inventées s'expose à des sanctions et à un signalement auprès de son ordre professionnel.
+- TrojanPony, l'attaque cachée dans de fausses copies de Ponytail De fausses copies de Ponytail sur GitHub installent un trojan sous Windows.
+- Les fichiers et tâches planifiées à vérifier, puis que faire en cas d'indice.
+- 1.Quelles copies sont fausses et quels projets n'ont rien à voir - 2.Ce qui se passe quand la copie est exécutée - 3.Comment savoir si vous l'avez installée ?.
+- - Vérifiez d'où vient l'add-on - Cherchez gup.xml et libcurl.dll dans un même dossier - Contrôlez RuntimeBroker.exe et les quatre tâches - Examinez les exclusions de Defender, le réseau et le registre - 4.Que faire si vous trouvez ne serait-ce qu'un indice - 5.Pourquoi trois PASS sur skills.sh ne suffisent pas - 6.En novembre, la campagne a changé d'appâts - 7.Avant d'installer la prochaine skill - 8.Questions fréquentes - 9.Notez cet article - 10.Articles Connexes - 11.Recherchez-vous un Ingénieur Logiciel?.
+
+## [DeepSeek Harness envoie vos sessions par défaut, comment couper l'envoi](https://pasqualepillitteri.it/fr/news/37741/deepseek-harness-journal-session-desactiver)  
+*Source : pasqualepillitteri.it | Publication : 2026-11-29*
+
+- DeepSeek Harness envoie vos sessions par défaut, comment couper l'envoi DeepSeek Harness envoie par défaut le journal de session aux modèles DeepSeek, avec messages, fichiers lus et résultats d'outils.
+- L'envoi se désactive.
+- 1.Comment désactiver l'envoi des logs dans DeepSeek Harness - 2.Ce que contient le champ dsh_session_log - 3.Clés API et secrets dans les résultats des outils - 4.Où aboutit le log avec une passerelle, un relais ou plusieurs modèles - 5.Couper les logs par fichier pour le terminal, le mode headless et le SDK - 6.Ce qui reste actif quand le journal de session est coupé - 7.Réactiver l'interrupteur fait aussi partir le passé - 8.Comment savoir si une session a déjà été envoyée - 9.Depuis quand l'envoi est actif et pourquoi DeepSeek le laisse activé - 10.Questions fréquentes - 11.Avant d'ouvrir un dépôt confidentiel - 12.Notez cet article - 13.Articles Connexes - 14.Recherchez-vous un Ingénieur Logiciel?.
+- - DeepSeek Harness joint aux requêtes destinées aux modèles DeepSeek le journal de session du travail en cours, avec l'option activée dès l'installation.
+
+## [21 cryptographes dévoilent le CIRG, en pleines rumeurs sur l'IA - Pasquale Pillitteri](https://pasqualepillitteri.it/fr/news/37707/cirg-21-cryptographes-rumeurs-ia)  
+*Source : pasqualepillitteri.it | Publication : 2026-11-29*
+
+- 21 cryptographes dévoilent le CIRG, en pleines rumeurs sur l'IA Le CIRG réunit 21 cryptographes pour examiner les avancées de la cryptanalyse.
+- Son communiqué n'est pas encore paru et aucun cassage n'est démontré.
+- 1.Qu'est-ce que le CIRG et que veut-il faire ?.
+- - 2.Qui sont les 21 cryptographes du CIRG ?.
+
+## [Tsahal a déjoué des milliers de cyberattaques contre des systèmes critiques en 3 ans](https://fr.timesofisrael.com/tsahal-a-dejoue-des-milliers-de-cyberattaques-contre-des-systemes-critiques-en-3-ans/amp/)  
+*Source : fr.timesofisrael.com | Publication : 2026-11-29*
+
+- cybersécurité aux États-Unis, le 29 novembre 2026.
+- (Crédit : Armée israélienne).
+- Le chef de la division de cyberdéfense de l'armée israélienne a.
+
+## [Tsahal a déjoué des milliers de cyberattaques contre des systèmes critiques en 3 ans](https://fr.timesofisrael.com/tsahal-a-dejoue-des-milliers-de-cyberattaques-contre-des-systemes-critiques-en-3-ans/)  
+*Source : fr.timesofisrael.com | Publication : 2026-11-29*
+
+- Plus d'une centaine d'experts en cybersécurité issus des deux armées ont participé à cet exercice.
+- Le général de brigade « Lamed », chef de la.
+
+## [<b>Cybersécurité</b> : 12 actualités majeures du 29 novembre 2026 (dont EU Sovereign Tech Equity Fund)](https://dcod.ch/2026/11/29/cybersecurite-12-actualites-majeures-du-29-novembre-2026-dont-eu-sovereign-tech-equity-fund/)  
+*Source : dcod.ch | Publication : 2026-11-29*
+
+- Faits marquants de la semaine La Commission européenne a dévoilé un plan pour un « Sovereign Tech Equity Fund » visant 50 milliards d’euros, avec des prises de participation directes de centaines de millions dans des entreprises technologiques européennes jugées critiques.
+- - Deux bases de données non sécurisées ont exposé des informations sensibles sur des centaines de millions de personnes, dont au total 3,5 milliards d’identifiants, mots de passe et documents, avec un risque de prise de contrôle de comptes.
+- - Au Royaume-Uni, une opération secrète menée pendant trois semaines a protégé des dizaines de milliers de frigos et congélateurs touchés par une faille, similaire à celle ayant permis le piratage de centaines de supermarchés en France.
+- - Aux États-Unis, des élus cherchent à réautoriser une capacité d’écoute sans mandat liée à la Section 702 de la loi FISA, en l’attachant potentiellement à une loi de financement militaire, alors que le calendrier parlementaire se resserre.
+
+## [Intelligence artificielle et <b>cybersécurité</b> : l'université d'El Tarf s'allie au géant chinois Huawei](https://algeriepatriotique.com/2026/11/29/intelligence-artificielle-et-cybersecurite-luniversite-del-tarf-sallie-au-geant-chinois-huawei/)  
+*Source : algeriepatriotique.com | Publication : 2026-11-29*
+
+- L’université Chadli-Bendjedid d’El Tarf et l’entreprise chinoise Huawei ont signé un mémorandum d’entente visant à renforcer leur coopération et leur partenariat dans les domaines des technologies, de l’innovation et de l’intelligence artificielle, a-t-on appris dimanche auprès de cette université.
+- Le vice-recteur chargé des relations extérieures, Sofiane Sassi, a précisé que ce mémorandum d’entente avait été signé en milieu de semaine dernière au siège du ministère de l’Enseignement supérieur et de la Recherche scientifique, par le recteur de l’université d’El Tarf, Pr Benchohra Choul, et le président-directeur général de Huawei Télécommunications Algérie, Tony Shi Xiaohua.
+- Il est prévu, au titre de ce mémorandum, l’organisation, au sein de l’université, de sessions de formation spécialisées dans les domaines de l’intelligence artificielle et de l’informatique, notamment la cybersécurité, le Big Data, les réseaux de données et les réseaux sans fil.
+- Ces formations, encadrées par des experts chinois, seront sanctionnées par des certifications internationales délivrées par l’entreprise Huawei, a-t-on indiqué, ajoutant que des formations à l’extérieur de l’université seront également organisées par l’entreprise au profit des étudiants et des chercheurs.
+
+## [Dénigrement en entreprise : le droit a aussi son mot à dire - Le Moniteur des pharmacies](https://www.lemoniteurdespharmacies.fr/legislation/justice/denigrement-en-entreprise-le-droit-a-aussi-son-mot-a-dire)  
+*Source : lemoniteurdespharmacies.fr | Publication : 2026-11-29*
+
+- Accueil › - Législation › - Justice › - Dénigrement en entreprise : le droit a aussi son mot à dire - Dénigrement en entreprise : le droit a aussi son mot à dire Par Anaïs Bayle Bernadou Le droit protège la vie privée des salariés.
+- Cette garantie ne constitue toutefois pas un blanc-seing.
+- Dans sa décision du 23 septembre 2026, la Cour de cassation rappelle que des propos injurieux tenus sur le lieu de travail, lorsqu’ils sont susceptibles d’être entendus par des collègues, ne peuvent être considérés comme strictement privés.
+- Employée depuis 1983 dans une entreprise, Mme C. a tenu, alors qu’elle se trouvait dans la salle de pause, des propos particulièrement graves, discriminants et haineux à l’encontre de plusieurs collaborateurs et dirigeants de la société.
+
+## [Philippines : Rodrigo Duterte, le «shérif» de la guerre antidrogue, dans le box des accusés à la CPI](https://www.liberation.fr/international/asie-pacifique/philippines-rodrigo-duterte-le-sherif-de-la-guerre-antidrogue-dans-le-box-des-accuses-a-la-cpi-20261129_NSLXBDENO5FMDLRQKMSHUMT2UU/)  
+*Source : liberation.fr | Publication : 2026-11-29*
+
+- PhilippinesCour pénale internationaleJustice internationaleRodrigo DuterteDrogues Cybercriminalité.
+- Dans la même rubrique.
+- Procès.
+- Philippines.
+
+## [Webz.io lance des API de <b>cybersécurité</b> en libre-service avec des crédits mensuels gratuits](https://mezha.net/fr/news/mezha-83873666c727c771f8e3618b_webz-io-lance-des-api-de/)  
+*Source : mezha.net | Publication : 2026-11-29*
+
+- Webz.io lance des API de cybersécurité en libre-service avec des crédits mensuels gratuits Les API 5 de Webz.io aident les organisations à repérer les comptes exposés, les sessions et identifiants volés, à surveiller l’activité du dark web et à obtenir des réponses sourcées à leurs questions.
+- Un mot de passe robuste et l’authentification multifacteur ne suffisent pas toujours à empêcher l’accès à un compte.
+- Un logiciel malveillant qui vole un cookie de session valide et réutilisable peut permettre à un attaquant d’accéder à une session déjà authentifiée.
+- Réinitialiser un mot de passe peut aussi laisser d’autres identifiants intacts, notamment des clés API volées sur le même appareil.
+
+## [L'article 702 de la FISA, cette loi américaine qui cible les étrangers - DCOD](https://dcod.ch/2026/11/29/article-702-loi-fisa/)  
+*Source : dcod.ch | Publication : 2026-11-29*
+
+- TL;DR : L’essentiel L’article 702 vise uniquement des personnes non américaines hors des États-Unis pour collecter des renseignements étrangers définis par l’exécutif.
+- - Le procureur général et le directeur du renseignement national identifient les sujets visés, comme le terrorisme international ou l’acquisition d’armes de destruction massive.
+- - Les communications entre une personne visée à l’étranger et des Américains peuvent être collectées dans le cadre de la surveillance.
+- - Des critiques dénoncent des contournements et l’achat de données d’Américains auprès de courtiers privés sans mandat judiciaire.
