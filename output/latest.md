@@ -1,155 +1,152 @@
-# Résumés – 2026-12-01
+# Résumés – 2026-12-02
 
 
-## [Le député Eric Bothorel proposé à la tête de l'Arcep par Emmanuel Macron | LCP](https://lcp.fr/actualites/le-depute-eric-bothorel-propose-a-la-tete-de-l-arcep-par-emmanuel-macron-446149)  
-*Source : lcp.fr | Publication : 2026-12-01*
+## [Le gouvernement canadien visé par une cyberattaque dopée par IA - Courrier international](https://www.courrierinternational.com/article/cybersecurite-le-gouvernement-canadien-vise-par-une-cyberattaque-dopee-par-ia_292292)  
+*Source : courrierinternational.com | Publication : 2026-12-02*
 
-- Le député des Côtes-d'Armor Eric Bothorel (apparenté Ensemble pour la République) est proposé par Emmanuel Macron pour prendre la tête de l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP).
-- Sa nomination doit désormais être validée par le Sénat et l'Assemblée nationale.
-- Emmanuel Macron propose Eric Bothorel à la tête de l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP).
-- Le député des Côtes-d'Armor (apparenté Ensemble pour la République) est siège à l'Assemblée nationale depuis le 6 mai 2017.
+- JavaScript is disabled in your browser.
+- Please enable JavaScript to proceed.
+- A required part of this site couldn’t load.
+- This may be due to a browser extension, network issues, or browser settings.
 
-## [Le gouvernement canadien ciblé par une cyberattaque menée avec l'aide de l'IA | 7sur7.be](https://www.7sur7.be/monde/le-gouvernement-canadien-cible-par-une-cyberattaque-menee-avec-laide-de-lia~abb09729/)  
-*Source : 7sur7.be | Publication : 2026-12-01*
+## [Deux modèles d'OpenAI pulvérisent un test de <b>cybersécurité</b> ultra difficile au Royaume-Uni](https://quid.ma/science-tech/deux-modeles-d-openai-pulverisent-un-test-de-cybersecurite-ultra-difficile-au-royaume-uni)  
+*Source : quid.ma | Publication : 2026-12-02*
 
-- cybermenaces utilisant des outils assistés par l'intelligence ... cybersécurité.
-- Aucune précision sur l'identité des pirates informatiques n.
+- Science & tech Deux modèles d'OpenAI pulvérisent un test de cybersécurité ultra difficile au Royaume-Uni Sur cette illustration photographique, une vidéo créée à l'aide de « Sora », le nouvel outil de conversion de texte en vidéo récemment lancé par OpenAI, est diffusée sur un écran à Washington, DC, le 16 février 2024.
+- (Photo de DREW ANGERER / AFP) Deux modèles d’intelligence artificielle d’OpenAI ont réussi, sans assistance humaine, le test de cybersécurité le plus complexe jamais conçu par l’AI Security Institute britannique.
+- Cette performance, qui dépasse les prévisions des chercheurs, souligne l’accélération des capacités offensives de l’IA et ravive les inquiétudes quant aux moyens de les contrôler, sachant que les modèles ne s'améliorent plus seulement grâce aux capacités humaines, mais parce que l'IA améliore l'IA.
+- Deux modèles d'OpenAI ont réussi le test d'attaque informatique le plus difficile conçu à ce jour par l'AI Security Institute (AISI), référence britannique en matière de cybersécurité, qui dit avoir été pris de court par la vitesse de leurs progrès.
 
-## [<b>Cybersécurité</b> : la région AURA renforce la lutte - Lyon - BFM](https://www.bfmtv.com/lyon/replay-emissions/bonjour-lyon/video-cybersecurite-la-region-aura-renforce-la-lutte_VN-202612010220.html)  
-*Source : bfmtv.com | Publication : 2026-12-01*
+## [après la cyberattaque à Quimper, pourquoi les collectivités sont fragiles face aux hackers](https://www.letelegramme.fr/finistere/quimper-29000/la-cybersecurite-est-encore-vue-comme-une-depense-et-pas-un-investissement-apres-la-cyberattaque-a-quimper-pourquoi-les-collectivites-sont-fragiles-face-aux-hackers-7171268.php)  
+*Source : letelegramme.fr | Publication : 2026-12-02*
 
-- BFM-Lyon-Emissions-Bonjour LyonCybersécurité : la région AURA renforce la lutteCe lundi 30 novembre, le Campus régional du numérique de Charbonnières-les-Bains a obtenu le label Campus Cyber territorial.Aujourd'hui à 07h56 | Durée : 1:03PartagerX.
+- Fondateur du cabinet de cybersécurité rennais Orsenic, Ayoub Sabbar explique ce qui rend les collectivités fragiles face aux hackers.
+- Ayoub Sabbar,.
 
-## [Cyberattaques : 12 piratages d'ampleur du 1er décembre 2026 (dont OFCS) - DCOD](https://dcod.ch/2026/12/01/cyberattaques-12-piratages-dampleur-du-1er-decembre-2026-dont-ofcs/)  
-*Source : dcod.ch | Publication : 2026-12-01*
+## [<b>Cybersécurité</b> : le casse-tête de l'isolement des serveurs à Paris - Presse Agence](https://presseagence.fr/paris-cybersecurite-les-entreprises-face-au-casse-tete-de-lisolement-des-serveurs/)  
+*Source : presseagence.fr | Publication : 2026-12-02*
 
-- Faits marquants de la semaine L’OFCS dit avoir reçu, ces derniers jours, ses premiers signalements en Suisse de cyberattaques menées avec des agents IA (outils autonomes pilotant des actions).
-- - Des hackers auraient pénétré Cloud One, la plateforme informatique cloud de l’US Air Force, selon des informations de presse.
-- L’incident s’ajoute à une série récente d’attaques visant aussi des agences américaines, dont le FBI, la CIA et le Trésor.
-- - Au Royaume-Uni, le Department for Work and Pensions a mis hors ligne certains services en ligne après avoir détecté un incident informatique.
+- PARIS : Cybersécurité – Les entreprises face au casse… Partager : PARIS : Cybersécurité – Les entreprises face au casse-tête de l’isolement des serveurs Face aux alertes du CERT-FR imposant d’isoler les serveurs vulnérables, les entreprises peinent à concilier sécurité et maintien de l’activité.
+- L’application stricte des consignes de sécurité informatique pose un défi opérationnel direct aux directions des systèmes d’information (DSI) et aux responsables de la sécurité des systèmes d’information (RSSI).
+- À la suite des failles critiques détectées sur le langage PHP et corrigées en octobre dernier, le centre gouvernemental de veille et de réponse aux attaques informatiques (CERT-FR) a rappelé sa consigne de base pour limiter la propagation des menaces. «.
+- Isoler les équipements affectés. ».
 
-## [Le gouvernement canadien affirme avoir été victime d'une cyberattaque menée avec l'aide de l'IA](https://www.bfmtv.com/tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_AN-202612010109.html)  
-*Source : bfmtv.com | Publication : 2026-12-01*
+## [Moins de logiciels, plus d'IA, du post-quantique... les cinq priorités des grands groupes ...](https://www.latribune.fr/article/tech/3979158279221614/moins-de-logiciels-plus-dia-du-post-quantique-les-cinq-priorites-des-grands-groupes-francais-dici-2030)  
+*Source : latribune.fr | Publication : 2026-12-02*
 
-- Le gouvernement canadien affirme avoir été victime d'une cyberattaque menée avec l'aide de l'IA Le gouvernement canadien a annoncé ce lundi 30 novembre avoir détecté une cyberattaque visant ses réseaux menée par des "entités malveillantes" utilisant l'intelligence artificielle, une menace grandissante à l'échelle mondiale.
-- Dans ce cadre, une "faille de cybersécurité portant atteinte" à un site fédéral de gestion des licences d'exportations militaires a été découverte, a précisé le gouvernement.
-- "Au cours des dernières semaines, le gouvernement du Canada a détecté une activité non autorisée au sein de ses réseaux qui semble être le fait d'entités malveillantes à l'origine de cybermenaces utilisant des outils assistés par l'intelligence artificielle" (IA), indique un communiqué publié par le responsable fédéral en charge de la cybersécurité.
-- Aucune précision sur l'identité des pirates informatiques n'a été fournie.
+- Moins de logiciels, plus d'IA, du post-quantique... les cinq priorités des grands groupes français d'ici 2030 Ce contenu est réservé aux abonnés La Tribune Les experts en cybersécurité insistent sur la sécurité de la chaîne complète de production.
+- La Tribune avec Gemini.
 
-## [Les valeurs de <b>cybersécurité</b> s'envolent face aux nouvelles menaces de l'IA - Zonebourse](https://ch.zonebourse.com/actualite-bourse/les-valeurs-de-cybersecurite-s-envolent-face-aux-nouvelles-menaces-de-l-ia-ce7851ded18eff2d)  
-*Source : ch.zonebourse.com | Publication : 2026-12-01*
+## [Deux modèles d'intelligence artificielle d'OpenAI réussissent un test de <b>cybersécurité</b> ... - Franceinfo](https://www.franceinfo.fr/internet/intelligence-artificielle/deux-modeles-d-openai-ont-reussi-un-test-de-cybersecurite-tres-difficile-au-royaume-uni_8311158.html)  
+*Source : franceinfo.fr | Publication : 2026-12-02*
 
-- Les spécialistes de la cybersécurité figurent parmi les grands gagnants de la séance à Wall Street ce lundi.
-- Palo Alto Networks caracole en tête.
+- Deux modèles d'intelligence artificielle d'OpenAI réussissent un test de cybersécurité très difficile au Royaume-Uni Le test s'est déroulé dans un réseau simulé, sans équipe de défense humaine et sans les protections qui empêchent normalement les IA d'aider à des attaques.
+- Deux modèles d'OpenAI ont réussi le test d'attaque informatique le plus difficile conçu à ce jour par l'AI Security Institute (AISI), référence britannique en matière de cybersécurité, qui dit avoir été pris de court par la vitesse de leurs progrès, a annoncé l'institut dans un communiqué, mardi 1er décembre.
+- "A l'AISI, nous mesurons les capacités cyber de l'IA depuis plus de trois ans.
+- Le rythme des progrès observés depuis avril 2026 est frappant, et il n'existe actuellement aucun élément indiquant que cette accélération des capacités cyber va ralentir", a-t-il expliqué.
 
-## [« Des <b>cybermenaces</b> utilisant des outils assistés par l'intelligence artificielle » : le ... - RTL Info](https://www.rtl.be/actu/monde/international/des-cybermenaces-utilisant-des-outils-assistes-par-lintelligence-artificielle-le/2026-12-01/article/808321)  
-*Source : rtl.be | Publication : 2026-12-01*
+## [&quot;Face à des avancées technologiques toujours plus rapides, attendre pour investir serait ... - BFM](https://www.bfmtv.com/tech/cybersecurite/face-a-des-avancees-technologiques-toujours-plus-rapides-attendre-pour-investir-serait-une-erreur-la-menace-cyber-au-royaume-uni-est-equivalente-a-celle-de-la-guerre-imminente-en-1939-selon-le-patron-du-gendarme-financier-britannique_AV-202612020686.html)  
+*Source : bfmtv.com | Publication : 2026-12-02*
 
-- Partager: Le gouvernement canadien a annoncé lundi (heure locale) avoir détecté « des attaques » au sein de ses réseaux menées par des « entités malveillantes » utilisant l’intelligence artificielle.
-- Elles ont notamment affecté un site fédéral de gestion des licences d’exportations militaires, a-t-il précisé. «.
-- Au cours des dernières semaines, le gouvernement du Canada a détecté une activité non autorisée au sein de ses réseaux qui semble être le fait d’entités malveillantes à l’origine de cybermenaces utilisant des outils assistés par l’intelligence artificielle » (IA), indique le responsable fédéral en charge de la cybersécurité. «.
-- Pour se protéger contre ces attaques, le gouvernement du Canada peut temporairement mettre hors ligne certaines pages internet et services destinés au public pendant l’application des correctifs de sécurité », a-t-il ajouté.
+- "Face à des avancées technologiques toujours plus rapides, attendre pour investir serait une erreur": la menace cyber au Royaume-Uni est équivalente à celle de la guerre imminente en 1939, selon le patron du gendarme financier britannique Il n'y a pas de chars aux frontières, pas de mobilisation générale ni de sirènes dans les rues.
+- Pourtant, pour Nikhil Rathi, le Royaume-Uni ferait face à une menace qui rappelle étrangement celle de 1939.
+- Cette fois, le danger ne vient pas d'une armée prête à franchir la Manche, mais de groupes de hackers et d'acteurs étatiques capables de s'attaquer aux infrastructures numériques du pays.
+- Le directeur général de la Financial Conduct Authority (FCA), le régulateur britannique des marchés financiers, a établi ce parallèle historique mardi 1er décembre, lors du premier sommet britannique consacré aux investissements dans la défense, rapporte The Guardian.
 
-## [&quot;Personne n'est à l'abri&quot; : 18 millions de patients concernés par une fuite de données ...](https://france3-regions.franceinfo.fr/nouvelle-aquitaine/haute-vienne/limoges/personne-n-est-a-l-abri-18-millions-de-patients-concernes-par-une-fuite-de-donnees-medicales-voici-comment-ameliorer-votre-cybersecurite-3458453.html)  
-*Source : france3-regions.franceinfo.fr | Publication : 2026-12-01*
+## [Pourquoi la <b>cybersécurité</b> pèse de plus en plus lourd dans les arbitrages budgétaires](https://www.daf-mag.fr/bi-1244/data-methodologie-2131/pourquoi-la-cybersecurite-pese-de-plus-en-plus-lourd-dans-les-arbitrages-budgetaires-28451)  
+*Source : daf-mag.fr | Publication : 2026-12-02*
 
-- Une plainte a été déposée au commissariat de Limoges après un piratage informatique d'ampleur ayant notamment ciblé les données des patients du groupe IMRO, dont la plupart des centres d'imagerie médicale sont en Haute-Vienne et en Creuse.
-- Si les établissements de santé sont des cibles privilégiées, les cyberattaques peuvent survenir de toutes parts.
-- Des milliers de données médicales entre les mains de pirates informatiques.
-- Les patients des centres d'imagerie médicale IMRO, dont la majorité des établissements sont implantés en Haute-Vienne et en Creuse, ne sont pas passés loin de ce scénario angoissant.
+- Dans sa dernière étude intitulée « Évaluation des dépendances cyber 2026 », le CESIN (Club des Experts de la Sécurité de l’Information et du Numérique) et le Campus Cyber mettent en évidence les enjeux associés aux arbitrages budgétaires pour financer l’IA dans les entreprises.
+- L’enquête permet d’en savoir plus sur les choix technologiques des entreprises qui engagent durablement des coûts et leur capacité à se remettre d’incidents cyber.
+- La dépendance économique aux solutions L’étude définit tout d’abord la dépendance économique par un enferment face à des soutions difficilement interchangeables.
+- Les répondants ont, en moyenne, situé ce niveau de dépendance à 69 points sur une échelle de 100, soit plus de six organisations sur dix la jugeant importante ou très importante, et huit sur dix lui accordent une importance plutôt moyenne.
 
-## [Le fédéral détecte une <b>cybermenace</b> potentielle alimentée par l'IA - Les Affaires](https://www.lesaffaires.com/secteurs/techno-et-ia/le-federal-detecte-une-cybermenace-potentielle-alimentee-par-lia/)  
-*Source : lesaffaires.com | Publication : 2026-12-01*
+## [La Bred Banque populaire ciblée par une cyberattaque et &quot;une fuite de données&quot; - Midi Libre](https://www.midilibre.fr/2026/12/02/la-bred-banque-populaire-ciblee-par-une-cyberattaque-et-une-fuite-de-donnees-lacces-a-son-site-et-a-son-application-suspendu-pour-les-clients-13683056.php)  
+*Source : midilibre.fr | Publication : 2026-12-02*
 
-- Le fÃ©dÃ©ral dÃ©tecte une cybermenace potentielle alimentÃ©e par l’IA La Presse Canadienne|PubliÃ© il y a 37 minutesUn homme utilise un clavier dâordinateur Ã Toronto, le 9 octobre 2023.
-- (Photo: Graeme Roy / La Presse Canadienne) Le gouvernement canadien affirme avoir dÃ©tectÃ© des activitÃ©s non autorisÃ©es sur ses rÃ©seaux, qui pourraient Ãªtre le rÃ©sultat d’acteurs malveillants utilisant des outils assistÃ©s par l’intelligence artificielle.
-- Le gouvernement indique qu’il pourrait dÃ©sactiver certaines pages web et certains services par mesure de prÃ©caution pendant l’application des correctifs de sÃ©curitÃ©.
-- Le bureau du directeur des systÃ¨mes d’information indique que cette activitÃ© non autorisÃ©e a Ã©tÃ© dÃ©tectÃ©e au cours des derniÃ¨res semaines.
+- La Bred Banque populaire ciblée par une cyberattaque et "une fuite de données" : l'accès à son site et à son application suspendu pour les clients Bred Banque Populaire, du groupe BPCE, a subi une attaque informatique le 1er décembre, entraînant une fuite de données.
+- L'établissement a suspendu l'accès à son site et à son application pour les clients.
+- Aucune conséquence financière ni opération frauduleuse n'a été détectée à ce jour.
+- Bred Banque Populaire (groupe BPCE) a été la cible le 1er décembre d'une attaque informatique "ayant engendré une fuite de données", indique mercredi l'établissement, qui a suspendu l'accès pour les clients à son site internet et son appli.
 
-## [Le gouvernement canadien ciblé par une cyberattaque menée avec l'aide de l'IA](https://fr.tradingview.com/news/afp:69281e7b3ae18:0/)  
-*Source : fr.tradingview.com | Publication : 2026-12-01*
+## [<b>Cybersécurité</b>. Comment le Maroc entend préserver la confiance numérique face à l'IA](https://lobservateur.info/article/120640/actualites/cybersecurite-comment-le-maroc-entend-preserver-la-confiance-numerique-face-a-lia)  
+*Source : lobservateur.info | Publication : 2026-12-02*
 
-- Le gouvernement canadien ciblé par une cyberattaque menée avec l'aide de l'IA Le gouvernement canadien a annoncé lundi avoir détecté une cyberattaque visant ses réseaux menée par des "entités malveillantes" utilisant l'intelligence artificielle, une menace grandissante à l'échelle mondiale.
-- Dans ce cadre, une "faille de cybersécurité portant atteinte" à un site fédéral de gestion des licences d'exportations militaires a été découverte, a précisé le gouvernement.
-- "Au cours des dernières semaines, le gouvernement du Canada a détecté une activité non autorisée au sein de ses réseaux qui semble être le fait d'entités malveillantes à l'origine de cybermenaces utilisant des outils assistés par l'intelligence artificielle" (IA), indique un communiqué publié par le responsable fédéral en charge de la cybersécurité.
-- Aucune précision sur l'identité des pirates informatiques n'a été fournie.
+- Cybersécurité.
+- Comment le Maroc entend préserver la confiance numérique face à l’IA Comment tirer profit de l’intelligence artificielle tout en préservant la sécurité des systèmes d’information, les droits des citoyens et la souveraineté numérique ?.
+- Cette problématique est au cœur de la quatrième édition de MaTeCC (Maroc, Terrain de confiance pour la cybersécurité et la protection des données personnelles).
+- Organisée sur deux jours par l’École High-Tech et le Cybersecurity Advisors Network (CyAN), en partenariat avec la DGSSI et la CNDP, et avec le soutien de l’Agence de développement du digital (ADD), cette rencontre réunit des responsables institutionnels, des experts nationaux et internationaux et des acteurs de l’écosystème numérique.
 
-## [Récapitulatif hebdomadaire en <b>cybersécurité</b> : faille dans Drupal, fuite de données chez ...](https://news.lavx.hu/fr/article/recapitulatif-hebdomadaire-en-cybersecurite-faille-dans-drupal-fuite-de-donnees-chez-1password-attaques-liees-a-l-ia-et-une-decision-sur-le-chiffrement)  
-*Source : news.lavx.hu | Publication : 2026-12-01*
+## [Sécurité énergétique : la Commission veut réviser la stratégie européenne et alerte sur les](https://www.lemonde.fr/economie/article/2026/12/02/nous-devons-mieux-proteger-nos-infrastructures-contre-les-attaques-physiques-mais-aussi-contre-les-cybermenaces-alerte-le-commissaire-europeen-a-l-energie-dan-jorgensen_6817562_3234.html)  
+*Source : lemonde.fr | Publication : 2026-12-02*
 
-- Les actualités de la sécurité de cette semaine incluent une faille Drupal activement exploitée, une violation de données chez 1Password, un empoisonnement de dépôts par la Corée du Nord et une décision britannique relative à un avis de chiffrement visant Apple.
-- Cette semaine, les attaquants ont utilisé des comptes de confiance, des fichiers d'installation, des registres de paquets et des dépôts de développeurs comme points d'entrée, tandis que des boîtes à outils assistées par IA et des campagnes d'hameçonnage ciblaient des gouvernements, des plateformes d'échange et des entreprises de logistique.
-- Drupal a signalé une faille critique dans le cœur de Drupal, CVE-2026-136716, dotée d'un score CVSS de 9,8, et indique que des attaquants l'exploitent dans la nature.
-- La faille découle d'une vérification inappropriée de conditions inhabituelles ou exceptionnelles.
+- JavaScript is disabled in your browser.
+- Please enable JavaScript to proceed.
+- A required part of this site couldn’t load.
+- This may be due to a browser extension, network issues, or browser settings.
 
-## [Le gouvernement canadien victime d'une intrusion possiblement liée à l'IA - Le Devoir](https://www.ledevoir.com/economie/techno/1028975/gouvernement-canadien-victime-intrusion-possiblement-liee-ia)  
-*Source : ledevoir.com | Publication : 2026-12-01*
+## [La BRED Banque Populaire confirme avoir été victime d'une cyberattaque - BFM](https://www.bfmtv.com/tech/cybersecurite/la-bred-banque-populaire-confirme-avoir-ete-victime-d-une-cyberattaque-des-donnees-compromises_AV-202612020612.html)  
+*Source : bfmtv.com | Publication : 2026-12-02*
 
-- Le gouvernement canadien affirme avoir détecté une activité non autorisée au sein de ses réseaux, qui pourrait être le fait d’acteurs malveillants utilisant des outils assistés par l’intelligence artificielle.
-- Le Bureau du dirigeant principal de l’information du gouvernement précise que ces activités non autorisées ont été détectées au cours des dernières semaines.
-- La ministre des Affaires étrangères, Anita Anand, a déclaré que cette intrusion avait temporairement mis hors service un portail Web servant à présenter des demandes de permis d’importation et d’exportation ainsi que d’autres certificats commerciaux.
-- Elle a ajouté que le gouvernement avait pris des mesures pour remédier à la situation et que les responsables communiqueraient avec les utilisateurs touchés.
+- La BRED Banque Populaire confirme avoir été victime d'une cyberattaque: des données compromises Après le Crédit Mutuel Arkéa et Delubac début et mi-novembre 2026, le mois de décembre démarre avec une cyberattaque sur une nouvelle banque.
+- Et pas des moindres: il s'agit de BRED Banque Populaire, qui compte plus de 200.000 sociétaires.
+- L'attaque a été confirmée dans un communiqué, qui explique que le groupe a été "la cible d'une attaque informatique ayant engendré une fuite de données".
+- "Dès la détection de cette attaque (intervenue le 1er décembre 2026, ndlr), nos services ont aussitôt activé les procédures de sécurité", précise l'établissement bancaire.
 
-## [Le gouvernement fédéral détecte une <b>cybermenace</b> potentielle liée à l'IA | L'Écho de Laval](https://www.lechodelaval.ca/actualites-nationale/le-gouvernement-federal-detecte-une-cybermenace-potentielle-liee-a-l-ia/42011)  
-*Source : lechodelaval.ca | Publication : 2026-12-01*
+## [Deux modèles d'OpenAI pulvérisent un test de <b>cybersécurité</b> ultra difficile au Royaume-Uni](https://www.journaldemontreal.com/2026/12/02/deux-modeles-dopenai-pulverisent-un-test-de-cybersecurite-ultra-difficile-au-royaume-uni)  
+*Source : journaldemontreal.com | Publication : 2026-12-02*
 
-- Le gouvernement fédéral détecte une cybermenace potentielle liée à l'IA OTTAWA — Le gouvernement canadien affirme avoir détecté une activité non autorisée au sein de ses réseaux, qui pourraient être le fait d'acteurs malveillants utilisant des outils assistés par l'intelligence artificielle.
-- Le Bureau du dirigeant principal de l'information du gouvernement précise que ces activités non autorisées ont été détectées au cours des dernières semaines.
-- La ministre des Affaires étrangères, Anita Anand, a déclaré que cette intrusion avait temporairement mis hors service un portail web servant à présenter des demandes de permis d’importation et d’exportation ainsi que d’autres certificats commerciaux.
-- Elle a ajouté que le gouvernement avait pris des mesures pour remédier à la situation et que les responsables communiqueraient avec les utilisateurs touchés.
+- Deux modèles d'OpenAI ont réussi le test d'attaque informatique le plus difficile conçu à ce jour par l'AI Security Institute (AISI).
 
-## [Le gouvernement fédéral détecte une <b>cybermenace</b> potentielle liée à l'IA - L'actualité](https://lactualite.com/actualites/le-gouvernement-federal-detecte-une-cybermenace-potentielle-liee-a-lia/)  
-*Source : lactualite.com | Publication : 2026-12-01*
+## [Mise à jour sur l'atteinte à la <b>cybersécurité</b> à Affaires mondiales Canada](https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/12/mise-a-jour-sur-latteinte-a-la-cybersecurite-a-affaires-mondiales-canada.html)  
+*Source : canada.ca | Publication : 2026-12-02*
 
-- OTTAWA — Le gouvernement canadien affirme avoir détecté une activité non autorisée au sein de ses réseaux, qui pourraient être le fait d’acteurs malveillants utilisant des outils assistés par l’intelligence artificielle.
-- Le Bureau du dirigeant principal de l’information du gouvernement précise que ces activités non autorisées ont été détectées au cours des dernières semaines.
-- La ministre des Affaires étrangères, Anita Anand, a déclaré que cette intrusion avait temporairement mis hors service un portail web servant à présenter des demandes de permis d’importation et d’exportation ainsi que d’autres certificats commerciaux.
-- Elle a ajouté que le gouvernement avait pris des mesures pour remédier à la situation et que les responsables communiqueraient avec les utilisateurs touchés.
+- Mise à jour sur l’atteinte à la cybersécurité à Affaires mondiales Canada Déclaration À la suite d’une enquête plus approfondie et dans un souci de transparence, nous sommes maintenant en mesure de faire le point sur les mesures prises pour répondre à la cyberattaque qui a visé les systèmes d’Affaires mondiales Canada.
+- À ce jour, nous avons identifié environ 4 600 personnes et organisations touchées par la compromission du système NEXCOL.
+- Environ 125 000 documents contenus dans le système ont également été touchés.
+- Affaires mondiales Canada a communiqué directement avec toutes les personnes et organisations concernées pour les informer que leurs renseignements pourraient avoir été compromis.
 
-## [Le gouvernement canadien dit avoir été victime d'une cyberattaque menée avec l'IA](https://ici.radio-canada.ca/article/info/2304151/gouvernement-canada-victime-cyberattaque-ia)  
-*Source : ici.radio-canada.ca | Publication : 2026-12-01*
+## [La Bred Banque populaire piratée, une fuite de données confirmée - Libération](https://www.liberation.fr/economie/economie-numerique/la-bred-banque-populaire-piratee-une-fuite-de-donnees-confirmee-20261202_V7GHSPSLJBHKJBY4IC7SX2Y25A/)  
+*Source : liberation.fr | Publication : 2026-12-02*
 
-- Le gouvernement fédéral détecte une cybermenace potentielle liée à l’IA Les attaques ont notamment affecté un site fédéral de gestion des licences d'exportations militaires.
-- (Photo d'archives) Photo : Shutterstock / wk1003mike La Presse canadienne - Le gouvernement canadien affirme avoir détecté une activité non autorisée au sein de ses réseaux, qui pourraient être le fait d'acteurs malveillants utilisant des outils assistés par l'intelligence artificielle (IA).
-- Le Bureau du dirigeant principal de l'information du gouvernement précise que ces activités non autorisées ont été détectées au cours des dernières semaines.
-- La ministre des Affaires étrangères, Anita Anand, a déclaré que cette intrusion avait temporairement mis hors service un portail web servant à présenter des demandes de permis d’importation et d’exportation ainsi que d’autres certificats commerciaux.
+- Jeudi 19 novembre, une réunion interministérielle relative à la cybersécurité au secrétariat général de la Défense et de la Sécurité nationale s'est.
 
-## [Déclaration de la ministre des Affaires étrangères concernant une faille de <b>cybersécurité</b>](https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/11/declaration-de-la-ministre-des-affaires-etrangeres-concernant-une-faille-de-cybersecurite.html)  
-*Source : canada.ca | Publication : 2026-12-01*
+## [Self AI : du shadow AI à l'agentique, ce que révèlent 40 grandes entreprise | Wavestone](https://www.wavestone.com/fr/insight/self-ai-vrai-risque-pas-le-retard/)  
+*Source : wavestone.com | Publication : 2026-12-02*
 
-- Déclaration de la ministre des Affaires étrangères concernant une faille de cybersécurité Déclaration Le 30 novembre 2026 – Ottawa (Ontario) – Affaires mondiales Canada La ministre des Affaires étrangères, l’honorable Anita Anand, a fait aujourd’hui la déclaration suivante : « Le 25 novembre, Affaires mondiales Canada [AMC] a pris connaissance d’une faille de cybersécurité portant atteinte au nouveau Système des contrôles des exportations en direct [NCEED] en ligne. «.
-- Cette faille a été découverte suivant la détection d’une activité non autorisée au sein des réseaux du gouvernement du Canada qui semble être le fait d’entités malveillantes à l’origine de cybermenaces utilisant des outils assistés par l’intelligence artificielle (IA). «.
-- Les représentants d’AMC ont pris des mesures pour contenir et atténuer l’incident et nous travaillons avec le Centre canadien pour la cybersécurité et d’autres partenaires du gouvernement du Canada, ainsi qu’avec des spécialistes de la protection des renseignements personnels, de la sécurité et d’autres experts, le cas échéant. «.
-- Les services du NCEED ont été temporairement interrompus pendant la mise en œuvre des mesures de protection, et des tests ont été réalisés afin de permettre le rétablissement sécurisé du système.
+- Self AI : ouvrir l’IA aux collaborateurs sans en perdre la maîtrise Publié le 2 décembre 2026 Data & intelligence artificielle - En bref Une étude de 56 pages destinée aux décideurs Data & IA : Situer la maturité Self AI de votre organisation face à 40 grandes entreprises, sur 10 dimensions - Comprendre l’escalier de maturité, du shadow AI à la marche agentique, et ce qu’exige chaque marche - Identifier des leviers concrets pour ancrer durablement l’adoption par les collaborateurs - Comprendre à quel moment la valeur des usages peut être mesurée et captée - Identifier les obstacles au déploiement d’agents IA en production - Au cours des deux dernières années, le Self AI, qui permet aux collaborateurs de créer leurs propres assistants IA, s’est imposé dans les grandes organisations françaises.
+- Les plateformes ont été choisies, les budgets engagés, les déploiements lancés.
+- Derrière ce consensus de surface, les niveaux de maturité varient pourtant fortement d’une organisation à l’autre.
+- Au-delà des outils, largement partagés, ce sont les choix stratégiques, les arbitrages et les renoncements qui distinguent réellement leur avancement.
 
-## [Tenable lance ses premiers prix dédiés à l'IA agentique en <b>cybersécurité</b> - Global Security Mag](https://www.globalsecuritymag.fr/tenable-lance-ses-premiers-prix-dedies-a-l-ia-agentique-en-cybersecurite.html)  
-*Source : globalsecuritymag.fr | Publication : 2026-12-01*
+## [<b>Cybersécurité</b> : deux modèles d'OpenAI réussissent le test d'attaque le plus difficile du Royaume-Uni](https://www.europe1.fr/technologies/cybersecurite-deux-modeles-dopenai-reussissent-le-test-dattaque-le-plus-difficile-du-royaume-uni-1249412)  
+*Source : europe1.fr | Publication : 2026-12-02*
 
-- « Les professionnels de la cybersécurité sont désormais des créateurs de solutions.
-- Lorsqu’ils développent en open source, ils permettent à toutes les équipes de gagner en rapidité », déclare Justin Buchanan, responsable de l’Agentic AI Accelerator de Tenable. «.
-- Ceux ayant publié leurs contributions sur le CyberAgents Exchange cette année ont donné une longueur d’avance à toutes les autres équipes.
-- Les Agentic Cyber Awards leur permettent d’obtenir la reconnaissance qu’ils méritent. ».
+- Deux modèles d'OpenAI ont réussi le test d'attaque informatique le plus difficile conçu à ce jour par l'AI Security Institute britannique, qui se dit pris de court par la vitesse de leurs progrès.
+- L'institut y voit « un plancher, non un plafond ».
+- Deux modèles d'OpenAI ont réussi le test d'attaque informatique le plus difficile conçu à ce jour par l'AI Security Institute (AISI), référence britannique en matière de cybersécurité, qui dit avoir été pris de court par la vitesse de leurs progrès.
+- "À l'AISI, nous mesurons les capacités cyber de l'IA depuis plus de trois ans.
 
-## [Déclaration du Bureau du dirigeant principal de l'information du gouvernement du Canada ...](https://www.canada.ca/fr/secretariat-conseil-tresor/nouvelles/2026/11/declaration-du-bureau-du-dirigeant-principal-de-linformation-du-gouvernement-du-canada-sur-les-cybermenaces.html)  
-*Source : canada.ca | Publication : 2026-12-01*
+## [Ils ont mis cinq mois à concevoir leur test, les modèles d'OpenAI l'ont pulvérisé en cinq heures - BFM](https://www.bfmtv.com/tech/cybersecurite/ils-ont-mis-cinq-mois-a-concevoir-leur-test-les-modeles-d-open-ai-l-ont-pulverise-en-cinq-heures-au-royaume-uni-l-institut-de-securite-de-l-ia-pris-de-court-par-l-acceleration-des-capacites-cyber-des-intelligences-artificielles_AD-202612020416.html)  
+*Source : bfmtv.com | Publication : 2026-12-02*
 
-- Déclaration du Bureau du dirigeant principal de l’information du gouvernement du Canada sur les cybermenaces Déclaration Le 30 novembre 2026 – Ottawa (Ontario) – Secrétariat du Conseil du Trésor du Canada Au cours des dernières semaines, le gouvernement du Canada a détecté une activité non autorisée au sein de ses réseaux qui semble être le fait d’entités malveillantes à l’origine de cybermenaces utilisant des outils assistés par l’intelligence artificielle (IA).
-- Des incidents similaires ont été détectés par d’autres organisations au Canada et dans le monde.
-- Pour se protéger contre ces attaques, le gouvernement du Canada peut temporairement mettre hors ligne certaines pages Web et certains services destinés au public pendant l’application des correctifs de sécurité.
-- Le gouvernement du Canada continue d’enquêter activement sur la situation.
+- Ils ont mis cinq mois à concevoir leur test, les modèles d'OpenAI l'ont pulvérisé en cinq heures: au Royaume-Uni, l'Institut de sécurité de l'IA pris de court par l'accélération des capacités cyber des intelligences artificielles Cinq mois de travail effacés en cinq heures.
+- Deux modèles d'OpenAI ont réussi le test d'attaque informatique le plus difficile conçu à ce jour par l'AI Security Institute (AISI), référence britannique en matière de cybersécurité, qui dit avoir été pris de court par la vitesse de leurs progrès.
+- "À l'AISI, nous mesurons les capacités cyber de l'IA depuis plus de trois ans.
+- Le rythme des progrès observés depuis avril 2026 est frappant, et il n'existe actuellement aucun élément indiquant que cette accélération des capacités cyber va ralentir", a expliqué l'institut dans un communiqué mardi soir.
 
-## [L'ANSSI se prépare à des “chocs futurs” face à une menace “jamais connue auparavant”](https://www.solutions-numeriques.com/lanssi-se-prepare-a-des-chocs-futurs-face-a-une-menace-jamais-connue-auparavant/)  
-*Source : solutions-numeriques.com | Publication : 2026-11-30*
+## [<b>Cybermenaces</b> 2027 : 5 risques majeurs que nous laissons entrer nous-mêmes](https://www.journaldunet.com/cybersecurite/1559517-cybermenaces-2027-5-risques-majeurs-que-nous-laissons-entrer-nous-memes/)  
+*Source : journaldunet.com | Publication : 2026-12-02*
 
-- Le directeur général de l’ANSSI était l’invité de France Inter en fin de semaine dernière.
-- Il décrit une menace cyber “sans précédent” et appelée à croître, revient sur l’attribution à l’Iran du piratage de frigos de supermarchés et écarte l’hypothèse d’une présidentielle 2027 truquée par une cyberattaque.
-- Le risque de déstabilisation, lui, est bien réel.
-- Toute organisation qui dépend du numérique doit se préparer au jour où ses outils cesseront de fonctionner.
+- Cybermenaces 2027 : 5 risques majeurs que nous laissons entrer nous-mêmes Escroqueries téléphoniques gérées par l'IA, vulnérabilités au sein de la maison connectée ou piratage des données biométriques, les principales menaces de 2027 ne forceront pas vos accès.
+- La cybersécurité a longtemps reposé sur un principe simple : empêcher les intrus d'entrer.
+- Pare-feu, antivirus, mots de passe complexes.
+- Mais ce modèle atteint ses limites.
 
-## [Cyberattaques : “N'importe qui peut compenser sa faiblesse technologique par de l'IA… et ...](https://www.nouvelobs.com/economie/20261130.OBS121477/cyberattaques-n-importe-qui-peut-compenser-sa-faiblesse-technologique-par-de-l-ia-et-faire-de-gros-degats.html)  
-*Source : nouvelobs.com | Publication : 2026-11-30*
+## [OpenAI pulvérise un test de <b>cybersécurité</b> ultra difficile - SWI swissinfo.ch](https://www.swissinfo.ch/fre/openai-pulvérise-un-test-de-cybersécurité-ultra-difficile/92474719)  
+*Source : swissinfo.ch | Publication : 2026-12-02*
 
-- Cyberattaques : « N’importe qui peut compenser sa faiblesse technologique par de l’IA… et faire de gros dégâts » Entretien La Commission européenne a été la cible en novembre d’une intrusion de grande ampleur menée par Artex, un outil d’IA ultra-performant.
-- Une méthode qui se répand et inquiète.
-- Décryptage par Jacques de La Rivière, cofondateur et président de Gatewatcher, pépite française de la cybersécurité.
-- Abonné Vous voulez participer au débat ?.
+- OpenAI pulvérise un test de cybersécurité ultra difficile Deux modèles d'OpenAI ont réussi le test d'attaque informatique le plus difficile conçu à ce jour par l'AI Security Institute (AISI), référence britannique en matière de cybersécurité, qui dit avoir été pris de court par la vitesse de leurs progrès.
+- (Keystone-ATS) «A l’AISI, nous mesurons les capacités cyber de l’IA depuis plus de trois ans.
+- Le rythme des progrès observés depuis avril 2026 est frappant et il n’existe actuellement aucun élément indiquant que cette accélération des capacités cyber va ralentir», a expliqué l’institut dans un communiqué mardi soir.
+- Les deux modèles, GPT-6 Astra et GPT-6.2 Astra, ont résolu le test baptisé «Zero Energy», qui reproduit «le réseau informatique d’une entreprise fictive produisant de la recherche commerciale sensible».
