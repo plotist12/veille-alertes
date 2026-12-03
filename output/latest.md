@@ -1,152 +1,145 @@
-# Résumés – 2026-12-02
+# Résumés – 2026-12-03
 
 
-## [Le gouvernement canadien visé par une cyberattaque dopée par IA - Courrier international](https://www.courrierinternational.com/article/cybersecurite-le-gouvernement-canadien-vise-par-une-cyberattaque-dopee-par-ia_292292)  
-*Source : courrierinternational.com | Publication : 2026-12-02*
+## [NÎMES <b>Cybersécurité</b> : une soirée gratuite pour mieux protéger son entreprise - Objectif Sud](https://www.objectifsud.fr/actualites/nimes-cybersecurite-une-soiree-gratuite-pour-mieux-proteger-son-entreprise-173126.php)  
+*Source : objectifsud.fr | Publication : 2026-12-03*
 
-- JavaScript is disabled in your browser.
-- Please enable JavaScript to proceed.
-- A required part of this site couldn’t load.
-- This may be due to a browser extension, network issues, or browser settings.
+- Face à l'augmentation des cyberattaques visant aussi bien les entreprises, collectivités que les particuliers, Integrity360 et ses partenaires Load Stations, le pôle cyber de la Gendarmerie du Gard et AB Print organisent la première édition de CyberConnect.
+- Un afterwork destiné aux professionnels et dédié à la sensibilisation, au partage d'expérience et à la découverte des bonnes pratiques en matière de cybersécurité.
+- Cet événement a pour ambition de rendre les enjeux cyber accessibles à tous, qu'il s'agisse d'acteurs publics, de TPE, PME ou de grandes organisations.
+- Il se déroulera le jeudi 10 décembre à 18h à l’Hôtel Restaurant Vatel.
 
-## [Deux modèles d'OpenAI pulvérisent un test de <b>cybersécurité</b> ultra difficile au Royaume-Uni](https://quid.ma/science-tech/deux-modeles-d-openai-pulverisent-un-test-de-cybersecurite-ultra-difficile-au-royaume-uni)  
-*Source : quid.ma | Publication : 2026-12-02*
+## [Solomon estime urgent de créer un conseil mondial pour la stabilité technologique - Le Devoir](https://www.ledevoir.com/economie/techno/1029998/solomon-estime-urgent-creer-conseil-mondial-stabilite-technologique)  
+*Source : ledevoir.com | Publication : 2026-12-03*
 
-- Science & tech Deux modèles d'OpenAI pulvérisent un test de cybersécurité ultra difficile au Royaume-Uni Sur cette illustration photographique, une vidéo créée à l'aide de « Sora », le nouvel outil de conversion de texte en vidéo récemment lancé par OpenAI, est diffusée sur un écran à Washington, DC, le 16 février 2024.
-- (Photo de DREW ANGERER / AFP) Deux modèles d’intelligence artificielle d’OpenAI ont réussi, sans assistance humaine, le test de cybersécurité le plus complexe jamais conçu par l’AI Security Institute britannique.
-- Cette performance, qui dépasse les prévisions des chercheurs, souligne l’accélération des capacités offensives de l’IA et ravive les inquiétudes quant aux moyens de les contrôler, sachant que les modèles ne s'améliorent plus seulement grâce aux capacités humaines, mais parce que l'IA améliore l'IA.
-- Deux modèles d'OpenAI ont réussi le test d'attaque informatique le plus difficile conçu à ce jour par l'AI Security Institute (AISI), référence britannique en matière de cybersécurité, qui dit avoir été pris de court par la vitesse de leurs progrès.
+- Le ministre de l’Intelligence artificielle (IA) et de l’Innovation numérique, Evan Solomon, estime qu’il est nécessaire d’agir rapidement pour mettre en place un organisme mondial chargé de la sécurité de l’IA.
+- Lors d’une conférence sur la cybersécurité, il a déclaré aux journalistes que le Canada estimait qu’il fallait mettre en place une telle instance très rapidement, car la sécurité de l’IA et la cybersécurité constituent une question urgente.
+- Le premier ministre Mark Carney et M. Solomon ont tous deux défendu l’idée d’un «conseil mondial pour la stabilité technologique» sur la scène internationale, mais M. Solomon n’a pas répondu directement à la question de savoir si la création de cet organisme était confirmée ou s’il s’agissait encore d’une hypothèse théorique.
+- Le ministre a précisé que le gouvernement travaille avec ses alliés.
 
-## [après la cyberattaque à Quimper, pourquoi les collectivités sont fragiles face aux hackers](https://www.letelegramme.fr/finistere/quimper-29000/la-cybersecurite-est-encore-vue-comme-une-depense-et-pas-un-investissement-apres-la-cyberattaque-a-quimper-pourquoi-les-collectivites-sont-fragiles-face-aux-hackers-7171268.php)  
-*Source : letelegramme.fr | Publication : 2026-12-02*
+## [Wall Street sous pression avec les craintes de <b>cybersécurité</b> - Boursier.com](https://www.boursier.com/indices/actualites/news/wall-street-sous-pression-avec-les-craintes-de-cybersecurite-999542.html)  
+*Source : boursier.com | Publication : 2026-12-03*
 
-- Fondateur du cabinet de cybersécurité rennais Orsenic, Ayoub Sabbar explique ce qui rend les collectivités fragiles face aux hackers.
-- Ayoub Sabbar,.
+- Le Nasdaq grappille en revanche 0,25% à 24.750 pts avec Anthropic et les acteurs de la cybersécurité.
+- Le bitcoin chute pour sa part de 7,5% à 54.465$.
 
-## [<b>Cybersécurité</b> : le casse-tête de l'isolement des serveurs à Paris - Presse Agence](https://presseagence.fr/paris-cybersecurite-les-entreprises-face-au-casse-tete-de-lisolement-des-serveurs/)  
-*Source : presseagence.fr | Publication : 2026-12-02*
+## [Le chiffrement de nos données et des communications sur internet est menacé par l'IA - BFM](https://www.bfmtv.com/tech/cybersecurite/le-chiffrement-de-nos-donnees-et-des-communications-sur-internet-est-menace-par-l-ia-la-nsa-appelle-a-accelerer-les-efforts-pour-le-renforcer-soutenue-par-huit-geants-de-la-tech_AD-202612030392.html)  
+*Source : bfmtv.com | Publication : 2026-12-03*
 
-- PARIS : Cybersécurité – Les entreprises face au casse… Partager : PARIS : Cybersécurité – Les entreprises face au casse-tête de l’isolement des serveurs Face aux alertes du CERT-FR imposant d’isoler les serveurs vulnérables, les entreprises peinent à concilier sécurité et maintien de l’activité.
-- L’application stricte des consignes de sécurité informatique pose un défi opérationnel direct aux directions des systèmes d’information (DSI) et aux responsables de la sécurité des systèmes d’information (RSSI).
-- À la suite des failles critiques détectées sur le langage PHP et corrigées en octobre dernier, le centre gouvernemental de veille et de réponse aux attaques informatiques (CERT-FR) a rappelé sa consigne de base pour limiter la propagation des menaces. «.
-- Isoler les équipements affectés. ».
+- Le chiffrement de nos données et des communications sur internet est menacé par l'IA: la NSA appelle à accélérer les efforts pour le renforcer, soutenue par huit géants de la tech Transactions bancaires, messageries, mots de passe: ces systèmes reposent sur un cadenas de chiffrement que l'intelligence artificielle pourrait, selon des rumeurs persistantes, faire voler en éclats.
+- La résolution récente par l'IA de centaines de problèmes mathématiques alimente les inquiétudes, la cryptographie moderne reposant entièrement sur les maths.
+- Une percée sur les algorithmes RSA Depuis plusieurs semaines, certains spécialistes du milieu rapportent que les protocoles cryptographiques qui protègent actuellement nos communications et données auraient déjà pu être compromis grâce aux progrès fulgurants de l'IA.
+- Des rumeurs ont notamment fait état de percées sur les algorithmes dits RSA, très utilisés pour les courriels ou l'authentification d'un site internet avant connexion, par exemple pour l'accès en ligne à un compte bancaire.
 
-## [Moins de logiciels, plus d'IA, du post-quantique... les cinq priorités des grands groupes ...](https://www.latribune.fr/article/tech/3979158279221614/moins-de-logiciels-plus-dia-du-post-quantique-les-cinq-priorites-des-grands-groupes-francais-dici-2030)  
-*Source : latribune.fr | Publication : 2026-12-02*
+## [AVIS D'EXPERT – IA agentique et agents IA : deux réalités, deux défis de <b>cybersécurité</b>](https://www.solutions-numeriques.com/avis-dexpert-ia-agentique-et-agents-ia-deux-realites-deux-defis-de-cybersecurite/)  
+*Source : solutions-numeriques.com | Publication : 2026-12-03*
 
-- Moins de logiciels, plus d'IA, du post-quantique... les cinq priorités des grands groupes français d'ici 2030 Ce contenu est réservé aux abonnés La Tribune Les experts en cybersécurité insistent sur la sécurité de la chaîne complète de production.
-- La Tribune avec Gemini.
+- L’intelligence artificielle ne se contente plus d’assister les utilisateurs dans leurs tâches quotidiennes : elle commence à agir et à prendre des décisions à leur place.
+- Accéder à des applications, échanger des données, déclencher des opérations ou coordonner des processus sans intervention humaine devient possible.
+- Si cette autonomie ouvre de nouvelles perspectives pour les entreprises, elle soulève aussi des questions inédites en matière de cybersécurité, rappelle Pierre Codis, AVP Sales Nordics & Southern Europe de Keyfactor.
+- Comment garder la maîtrise d’un système auquel on délègue une partie de ses décisions ?.
 
-## [Deux modèles d'intelligence artificielle d'OpenAI réussissent un test de <b>cybersécurité</b> ... - Franceinfo](https://www.franceinfo.fr/internet/intelligence-artificielle/deux-modeles-d-openai-ont-reussi-un-test-de-cybersecurite-tres-difficile-au-royaume-uni_8311158.html)  
-*Source : franceinfo.fr | Publication : 2026-12-02*
+## [L'association aDRI agrée une vingtaine de cabinets, dont le français Atos, pour noter les ...](https://itsocial.fr/cybersecurite/cybersecurite-articles/lassociation-adri-agree-une-vingtaine-de-cabinets-dont-le-francais-atos-pour-noter-les-dependances-numeriques-des-entreprises/)  
+*Source : itsocial.fr | Publication : 2026-12-03*
 
-- Deux modèles d'intelligence artificielle d'OpenAI réussissent un test de cybersécurité très difficile au Royaume-Uni Le test s'est déroulé dans un réseau simulé, sans équipe de défense humaine et sans les protections qui empêchent normalement les IA d'aider à des attaques.
-- Deux modèles d'OpenAI ont réussi le test d'attaque informatique le plus difficile conçu à ce jour par l'AI Security Institute (AISI), référence britannique en matière de cybersécurité, qui dit avoir été pris de court par la vitesse de leurs progrès, a annoncé l'institut dans un communiqué, mardi 1er décembre.
-- "A l'AISI, nous mesurons les capacités cyber de l'IA depuis plus de trois ans.
-- Le rythme des progrès observés depuis avril 2026 est frappant, et il n'existe actuellement aucun élément indiquant que cette accélération des capacités cyber va ralentir", a-t-il expliqué.
+- La mesure des dépendances numériques sort du déclaratif avec l’agrément, par l’association Digital Resilience Initiative (aDRI), d’une vingtaine de cabinets de conseil chargés d’évaluer les organisations selon son indice de résilience numérique (IRN).
+- Atos et Wavestone en font partie.
+- Le DSI peut désormais faire noter ses dépendances par un tiers et en tirer un plan d’investissement, à condition de séparer celui qui mesure de celui qui vend la correction.
+- L’association Digital Resilience Initiative (aDRI), qui gère l’indice de résilience numérique (IRN), a présenté le 2 décembre à Paris-La Défense, au Digital Resilience Europe Summit, les premiers cabinets de conseil agréés pour conduire des évaluations fondées sur son indice.
 
-## [&quot;Face à des avancées technologiques toujours plus rapides, attendre pour investir serait ... - BFM](https://www.bfmtv.com/tech/cybersecurite/face-a-des-avancees-technologiques-toujours-plus-rapides-attendre-pour-investir-serait-une-erreur-la-menace-cyber-au-royaume-uni-est-equivalente-a-celle-de-la-guerre-imminente-en-1939-selon-le-patron-du-gendarme-financier-britannique_AV-202612020686.html)  
-*Source : bfmtv.com | Publication : 2026-12-02*
+## [Les valeurs de la <b>cybersécurité</b> progressent face aux appels à agir contre le piratage du chiffrement](https://www.zonebourse.com/actualite-bourse/les-valeurs-de-la-cybersecurite-progressent-face-aux-appels-a-agir-contre-le-piratage-du-chiffrement-ce7851dddd80f521)  
+*Source : zonebourse.com | Publication : 2026-12-03*
 
-- "Face à des avancées technologiques toujours plus rapides, attendre pour investir serait une erreur": la menace cyber au Royaume-Uni est équivalente à celle de la guerre imminente en 1939, selon le patron du gendarme financier britannique Il n'y a pas de chars aux frontières, pas de mobilisation générale ni de sirènes dans les rues.
-- Pourtant, pour Nikhil Rathi, le Royaume-Uni ferait face à une menace qui rappelle étrangement celle de 1939.
-- Cette fois, le danger ne vient pas d'une armée prête à franchir la Manche, mais de groupes de hackers et d'acteurs étatiques capables de s'attaquer aux infrastructures numériques du pays.
-- Le directeur général de la Financial Conduct Authority (FCA), le régulateur britannique des marchés financiers, a établi ce parallèle historique mardi 1er décembre, lors du premier sommet britannique consacré aux investissements dans la défense, rapporte The Guardian.
+- Par Rebecca Feng Les actions des entreprises de cybersécurité progressent lors des échanges électroniques de pré-ouverture, portées par de.
 
-## [Pourquoi la <b>cybersécurité</b> pèse de plus en plus lourd dans les arbitrages budgétaires](https://www.daf-mag.fr/bi-1244/data-methodologie-2131/pourquoi-la-cybersecurite-pese-de-plus-en-plus-lourd-dans-les-arbitrages-budgetaires-28451)  
-*Source : daf-mag.fr | Publication : 2026-12-02*
+## [Commission européenne : une maintenance réseau met des milliers d'agents à l'arrêt, sur ...](https://www.solutions-numeriques.com/commission-europeenne-une-maintenance-reseau-met-des-milliers-dagents-a-larret-sur-fond-de-cyberattaque-non-resolue/)  
+*Source : solutions-numeriques.com | Publication : 2026-12-03*
 
-- Dans sa dernière étude intitulée « Évaluation des dépendances cyber 2026 », le CESIN (Club des Experts de la Sécurité de l’Information et du Numérique) et le Campus Cyber mettent en évidence les enjeux associés aux arbitrages budgétaires pour financer l’IA dans les entreprises.
-- L’enquête permet d’en savoir plus sur les choix technologiques des entreprises qui engagent durablement des coûts et leur capacité à se remettre d’incidents cyber.
-- La dépendance économique aux solutions L’étude définit tout d’abord la dépendance économique par un enferment face à des soutions difficilement interchangeables.
-- Les répondants ont, en moyenne, situé ce niveau de dépendance à 69 points sur une échelle de 100, soit plus de six organisations sur dix la jugeant importante ou très importante, et huit sur dix lui accordent une importance plutôt moyenne.
+- Jeudi matin, une bonne partie des outils internes de la Commission européenne, VPN en tête, est restée inaccessible pendant plusieurs heures.
+- Bruxelles évoque une maintenance nocturne qui a mal tourné et assure que l’incident n’a rien à voir avec la cyberattaque d’octobre.
+- Un VPN coupé et des agents sans outils Ce jeudi matin, les agents de la Commission européenne ont commencé leur journée sans accès à leur environnement de travail.
+- Le réseau privé virtuel de l’institution, qui donne accès aux applications, aux réseaux et aux données internes, n’a pas fonctionné pendant plusieurs heures.
 
-## [La Bred Banque populaire ciblée par une cyberattaque et &quot;une fuite de données&quot; - Midi Libre](https://www.midilibre.fr/2026/12/02/la-bred-banque-populaire-ciblee-par-une-cyberattaque-et-une-fuite-de-donnees-lacces-a-son-site-et-a-son-application-suspendu-pour-les-clients-13683056.php)  
-*Source : midilibre.fr | Publication : 2026-12-02*
+## [L'Europe veut muscler la <b>cybersécurité</b> face aux craintes liées à l'IA et au quantique](https://information.tv5monde.com/economie/leurope-veut-muscler-la-cybersecurite-face-aux-craintes-liees-lia-et-au-quantique-2847803)  
+*Source : information.tv5monde.com | Publication : 2026-12-03*
 
-- La Bred Banque populaire ciblée par une cyberattaque et "une fuite de données" : l'accès à son site et à son application suspendu pour les clients Bred Banque Populaire, du groupe BPCE, a subi une attaque informatique le 1er décembre, entraînant une fuite de données.
-- L'établissement a suspendu l'accès à son site et à son application pour les clients.
-- Aucune conséquence financière ni opération frauduleuse n'a été détectée à ce jour.
-- Bred Banque Populaire (groupe BPCE) a été la cible le 1er décembre d'une attaque informatique "ayant engendré une fuite de données", indique mercredi l'établissement, qui a suspendu l'accès pour les clients à son site internet et son appli.
+- L'Union européenne et plusieurs de ses pays membres, dont l'Allemagne, ont appelé jeudi à renforcer la sécurité des systèmes informatiques les plus sensibles L'Union européenne et plusieurs de ses pays membres, dont l'Allemagne, ont appelé jeudi à renforcer la sécurité des systèmes informatiques les plus sensibles, en écho aux appels émanant des autorités américaines, face aux menaces émergentes liées à l'intelligence artificielle (IA) et aux technologies quantiques.
+- Au cœur de ces inquiétudes se trouvent certains protocoles de chiffrement sur lesquels reposent de nombreuses technologies, du traitement des transactions bancaires aux messageries instantanées.
+- Certains spécialistes en cybersécurité ont rapporté ces dernières semaines que ces protocoles cryptographiques, qui permettent de sécuriser les données les plus confidentielles, auraient déjà pu être compromis grâce aux progrès fulgurants de l'IA.
+- Ces craintes sont alimentées par la résolution récente, grâce à l'IA, de certains problèmes mathématiques particulièrement avancés, dont celle de l'hypothèse de Riemann, revendiquée par le chercheur et employé d'Anthropic Levent Alpöge.
 
-## [<b>Cybersécurité</b>. Comment le Maroc entend préserver la confiance numérique face à l'IA](https://lobservateur.info/article/120640/actualites/cybersecurite-comment-le-maroc-entend-preserver-la-confiance-numerique-face-a-lia)  
-*Source : lobservateur.info | Publication : 2026-12-02*
+## [SMART BOURSE - Le Bitcoin en difficulté, la <b>cybersécurité</b> en profite - Vidéo Dailymotion](https://www.dailymotion.com/video/xc244lm)  
+*Source : dailymotion.com | Publication : 2026-12-03*
 
-- Cybersécurité.
-- Comment le Maroc entend préserver la confiance numérique face à l’IA Comment tirer profit de l’intelligence artificielle tout en préservant la sécurité des systèmes d’information, les droits des citoyens et la souveraineté numérique ?.
-- Cette problématique est au cœur de la quatrième édition de MaTeCC (Maroc, Terrain de confiance pour la cybersécurité et la protection des données personnelles).
-- Organisée sur deux jours par l’École High-Tech et le Cybersecurity Advisors Network (CyAN), en partenariat avec la DGSSI et la CNDP, et avec le soutien de l’Agence de développement du digital (ADD), cette rencontre réunit des responsables institutionnels, des experts nationaux et internationaux et des acteurs de l’écosystème numérique.
+- B SMARTSMART BOURSE - Le Bitcoin en difficulté, la cybersécurité en profite.
 
-## [Sécurité énergétique : la Commission veut réviser la stratégie européenne et alerte sur les](https://www.lemonde.fr/economie/article/2026/12/02/nous-devons-mieux-proteger-nos-infrastructures-contre-les-attaques-physiques-mais-aussi-contre-les-cybermenaces-alerte-le-commissaire-europeen-a-l-energie-dan-jorgensen_6817562_3234.html)  
-*Source : lemonde.fr | Publication : 2026-12-02*
+## [« Dès que possible » : la NSA, Apple, Google et OpenAI lancent un avertissement commun ...](https://www.01net.com/actualites/des-que-possible-nsa-apple-google-et-openai-lancent-avertissement-commun-chiffrement-dinternet.html)  
+*Source : 01net.com | Publication : 2026-12-03*
 
-- JavaScript is disabled in your browser.
-- Please enable JavaScript to proceed.
-- A required part of this site couldn’t load.
-- This may be due to a browser extension, network issues, or browser settings.
+- Les géants de la tech font front commun.
+- Dans une déclaration commune publiée le 2 décembre, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle appellent les organisations à passer au chiffrement post-quantique sans tarder.
+- Les géants de la technologie indiquent soutenir les recommandations des autorités américaines, qui poussent à « accélérer la transition dès que possible » pour résister aux ordinateurs quantiques.
+- Selon eux, les machines quantiques pourraient un jour compromettre le chiffrement d’Internet. «.
 
-## [La BRED Banque Populaire confirme avoir été victime d'une cyberattaque - BFM](https://www.bfmtv.com/tech/cybersecurite/la-bred-banque-populaire-confirme-avoir-ete-victime-d-une-cyberattaque-des-donnees-compromises_AV-202612020612.html)  
-*Source : bfmtv.com | Publication : 2026-12-02*
+## [Wall Street corrige avec les craintes de <b>cybersécurité</b> - Boursier.com](https://www.boursier.com/indices/actualites/news/wall-street-corrige-avec-les-craintes-de-cybersecurite-999525.html)  
+*Source : boursier.com | Publication : 2026-12-03*
 
-- La BRED Banque Populaire confirme avoir été victime d'une cyberattaque: des données compromises Après le Crédit Mutuel Arkéa et Delubac début et mi-novembre 2026, le mois de décembre démarre avec une cyberattaque sur une nouvelle banque.
-- Et pas des moindres: il s'agit de BRED Banque Populaire, qui compte plus de 200.000 sociétaires.
-- L'attaque a été confirmée dans un communiqué, qui explique que le groupe a été "la cible d'une attaque informatique ayant engendré une fuite de données".
-- "Dès la détection de cette attaque (intervenue le 1er décembre 2026, ndlr), nos services ont aussitôt activé les procédures de sécurité", précise l'établissement bancaire.
+- (Boursier.com) — Wall Street retombe avant bourse ce jeudi, miné surtout par les craintes relatives à la cybersécurité , qui plombent aussi bien le.
 
-## [Deux modèles d'OpenAI pulvérisent un test de <b>cybersécurité</b> ultra difficile au Royaume-Uni](https://www.journaldemontreal.com/2026/12/02/deux-modeles-dopenai-pulverisent-un-test-de-cybersecurite-ultra-difficile-au-royaume-uni)  
-*Source : journaldemontreal.com | Publication : 2026-12-02*
+## [Menace quantique : panique sur les cryptos, ruée sur la <b>cybersécurité</b> - BFM](https://www.bfmtv.com/economie/video-menace-quantique-panique-sur-les-cryptos-ruee-sur-la-cybersecurite_VN-202612030698.html)  
+*Source : bfmtv.com | Publication : 2026-12-03*
 
-- Deux modèles d'OpenAI ont réussi le test d'attaque informatique le plus difficile conçu à ce jour par l'AI Security Institute (AISI).
+- Menace quantique : panique sur les cryptos, ruée sur la cybersécurité Menace quantique : panique sur les cryptos, ruée sur la cybersécurité "Ce sont des sujets de souveraineté.
+- Il faut aussi que l'Europe soit capable de s'adapter à ces nouvelles données".
+- @MathieUDetouchE @GuillSommerer "Ce sont des sujets de souveraineté.
+- Il faut aussi que l'Europe soit capable de s'adapter à ces nouvelles données".
 
-## [Mise à jour sur l'atteinte à la <b>cybersécurité</b> à Affaires mondiales Canada](https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/12/mise-a-jour-sur-latteinte-a-la-cybersecurite-a-affaires-mondiales-canada.html)  
-*Source : canada.ca | Publication : 2026-12-02*
+## [Menace quantique : panique sur les cryptos, ruée sur la <b>cybersécurité</b> - Facebook](https://www.facebook.com/BFMBusiness/videos/menace-quantique-panique-sur-les-cryptos-ruée-sur-la-cybersécurité/1633217267997061/)  
+*Source : facebook.com | Publication : 2026-12-03*
 
-- Mise à jour sur l’atteinte à la cybersécurité à Affaires mondiales Canada Déclaration À la suite d’une enquête plus approfondie et dans un souci de transparence, nous sommes maintenant en mesure de faire le point sur les mesures prises pour répondre à la cyberattaque qui a visé les systèmes d’Affaires mondiales Canada.
-- À ce jour, nous avons identifié environ 4 600 personnes et organisations touchées par la compromission du système NEXCOL.
-- Environ 125 000 documents contenus dans le système ont également été touchés.
-- Affaires mondiales Canada a communiqué directement avec toutes les personnes et organisations concernées pour les informer que leurs renseignements pourraient avoir été compromis.
+- A sidebar graphic titled ' CYBERSÉCURITÉ - Cap sur le quantique' reinforces this, mentioning Cloudflare's CEO judging current systems vulnerable.
 
-## [La Bred Banque populaire piratée, une fuite de données confirmée - Libération](https://www.liberation.fr/economie/economie-numerique/la-bred-banque-populaire-piratee-une-fuite-de-donnees-confirmee-20261202_V7GHSPSLJBHKJBY4IC7SX2Y25A/)  
-*Source : liberation.fr | Publication : 2026-12-02*
+## [Cinq géants de la tech alertent sur la menace quantique pour la sécurité des données, le ...](https://www.lorientlejour.com/article/1556539/cinq-geants-de-la-tech-alertent-sur-la-menace-quantique-pour-la-securite-des-donnees-le-bitcoin-en-panique.html)  
+*Source : lorientlejour.com | Publication : 2026-12-03*
 
-- Jeudi 19 novembre, une réunion interministérielle relative à la cybersécurité au secrétariat général de la Défense et de la Sécurité nationale s'est.
+- Une coalition d'entreprises technologiques américaines a lancé, dans un appel exceptionnel diffusé tard dans la nuit de mercredi à jeudi, un avertissement exhortant les organisations à adopter « dès que possible » une forme avancée de chiffrement, selon une information reprise par plusieurs médias et l'agence Reuters.
+- Dans le sillage de cette information, les cryptomonnaies ont dégringolé, le bitcoin tombant notamment à son plus bas niveau en deux ans.
+- OpenAI, Anthropic, Cloudflare et Google, filiale d'Alphabet, ont indiqué dans des messages quasiment identiques faire partie d'un groupe appelant les organisations à adopter la cryptographie post-quantique, une norme conçue pour résister aux tentatives de déchiffrement de données protégées par des ordinateurs quantiques avancés, et à « accélérer cette transition dès que possible ».
+- Microsoft et Apple ont confirmé être aussi signataires de cette déclaration.
 
-## [Self AI : du shadow AI à l'agentique, ce que révèlent 40 grandes entreprise | Wavestone](https://www.wavestone.com/fr/insight/self-ai-vrai-risque-pas-le-retard/)  
-*Source : wavestone.com | Publication : 2026-12-02*
+## [Haute-Saône. Premier salon du numérique : la <b>cybersécurité</b>, un enjeu majeur pour les collectivités](https://www.estrepublicain.fr/societe/2026/12/03/premier-salon-du-numerique-la-cybersecurite-un-enjeu-majeur-pour-les-collectivites)  
+*Source : estrepublicain.fr | Publication : 2026-12-03*
 
-- Self AI : ouvrir l’IA aux collaborateurs sans en perdre la maîtrise Publié le 2 décembre 2026 Data & intelligence artificielle - En bref Une étude de 56 pages destinée aux décideurs Data & IA : Situer la maturité Self AI de votre organisation face à 40 grandes entreprises, sur 10 dimensions - Comprendre l’escalier de maturité, du shadow AI à la marche agentique, et ce qu’exige chaque marche - Identifier des leviers concrets pour ancrer durablement l’adoption par les collaborateurs - Comprendre à quel moment la valeur des usages peut être mesurée et captée - Identifier les obstacles au déploiement d’agents IA en production - Au cours des deux dernières années, le Self AI, qui permet aux collaborateurs de créer leurs propres assistants IA, s’est imposé dans les grandes organisations françaises.
-- Les plateformes ont été choisies, les budgets engagés, les déploiements lancés.
-- Derrière ce consensus de surface, les niveaux de maturité varient pourtant fortement d’une organisation à l’autre.
-- Au-delà des outils, largement partagés, ce sont les choix stratégiques, les arbitrages et les renoncements qui distinguent réellement leur avancement.
+- Haute-Saône Premier salon du numérique : la cybersécurité, un enjeu majeur pour les collectivités C’est la première fois qu’un salon du numérique se tenait en Haute-Saône.
+- Le syndicat mixte Haute-Saône numérique s’est greffé au Smart city tour, cet événement itinérant qui se déplace un peu partout en France, pour promouvoir les outils du numérique dans les collectivités.
+- Ce mardi, plusieurs stands ont pris place au parc des expositions de Vesoul, avec plusieurs tables rondes thématiques.
+- Au Département, 35 salariés travaillent au sein de l’entité Haute-Saône Numérique.
 
-## [<b>Cybersécurité</b> : deux modèles d'OpenAI réussissent le test d'attaque le plus difficile du Royaume-Uni](https://www.europe1.fr/technologies/cybersecurite-deux-modeles-dopenai-reussissent-le-test-dattaque-le-plus-difficile-du-royaume-uni-1249412)  
-*Source : europe1.fr | Publication : 2026-12-02*
+## [Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026) – Global ...](https://www.globalsecuritymag.fr/vulnerabilite-dans-splunk-observability-synthetic-monitoring-03-decembre-2026.html)  
+*Source : globalsecuritymag.fr | Publication : 2026-12-03*
 
-- Deux modèles d'OpenAI ont réussi le test d'attaque informatique le plus difficile conçu à ce jour par l'AI Security Institute britannique, qui se dit pris de court par la vitesse de leurs progrès.
-- L'institut y voit « un plancher, non un plafond ».
-- Deux modèles d'OpenAI ont réussi le test d'attaque informatique le plus difficile conçu à ce jour par l'AI Security Institute (AISI), référence britannique en matière de cybersécurité, qui dit avoir été pris de court par la vitesse de leurs progrès.
-- "À l'AISI, nous mesurons les capacités cyber de l'IA depuis plus de trois ans.
+- Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring.
+- Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.
+- 3 décembre 2026 Multiples vulnérabilités dans les produits Mitel (03 décembre 2026) De multiples vulnérabilités ont été découvertes dans les produits Mitel.
+- Elles permettent à un (…).
 
-## [Ils ont mis cinq mois à concevoir leur test, les modèles d'OpenAI l'ont pulvérisé en cinq heures - BFM](https://www.bfmtv.com/tech/cybersecurite/ils-ont-mis-cinq-mois-a-concevoir-leur-test-les-modeles-d-open-ai-l-ont-pulverise-en-cinq-heures-au-royaume-uni-l-institut-de-securite-de-l-ia-pris-de-court-par-l-acceleration-des-capacites-cyber-des-intelligences-artificielles_AD-202612020416.html)  
-*Source : bfmtv.com | Publication : 2026-12-02*
+## [Une PME de Sherbrooke surfe sur les craintes d'une IA plus puissante que le quantique](https://www.lapresse.ca/affaires/techno/2026-12-03/cybersecurite-ia-et-quantique/une-pme-de-sherbrooke-surfe-sur-les-craintes-d-une-ia-plus-puissante-que-le-quantique.php)  
+*Source : lapresse.ca | Publication : 2026-12-03*
 
-- Ils ont mis cinq mois à concevoir leur test, les modèles d'OpenAI l'ont pulvérisé en cinq heures: au Royaume-Uni, l'Institut de sécurité de l'IA pris de court par l'accélération des capacités cyber des intelligences artificielles Cinq mois de travail effacés en cinq heures.
-- Deux modèles d'OpenAI ont réussi le test d'attaque informatique le plus difficile conçu à ce jour par l'AI Security Institute (AISI), référence britannique en matière de cybersécurité, qui dit avoir été pris de court par la vitesse de leurs progrès.
-- "À l'AISI, nous mesurons les capacités cyber de l'IA depuis plus de trois ans.
-- Le rythme des progrès observés depuis avril 2026 est frappant, et il n'existe actuellement aucun élément indiquant que cette accélération des capacités cyber va ralentir", a expliqué l'institut dans un communiqué mardi soir.
+- JavaScript is disabled In order to continue, we need to verify that you're not a robot.
+- This requires JavaScript.
+- Enable JavaScript and then reload the page.
 
-## [<b>Cybermenaces</b> 2027 : 5 risques majeurs que nous laissons entrer nous-mêmes](https://www.journaldunet.com/cybersecurite/1559517-cybermenaces-2027-5-risques-majeurs-que-nous-laissons-entrer-nous-memes/)  
-*Source : journaldunet.com | Publication : 2026-12-02*
+## [Menace quantique : panique sur les cryptos, ruée sur la <b>cybersécurité</b> &quot;Ce sont des sujets ...](https://www.facebook.com/BFMBusiness/posts/menace-quantique-panique-sur-les-cryptos-ruée-sur-la-cybersécurité-ce-sont-des-s/1629412499232959/)  
+*Source : facebook.com | Publication : 2026-12-03*
 
-- Cybermenaces 2027 : 5 risques majeurs que nous laissons entrer nous-mêmes Escroqueries téléphoniques gérées par l'IA, vulnérabilités au sein de la maison connectée ou piratage des données biométriques, les principales menaces de 2027 ne forceront pas vos accès.
-- La cybersécurité a longtemps reposé sur un principe simple : empêcher les intrus d'entrer.
-- Pare-feu, antivirus, mots de passe complexes.
-- Mais ce modèle atteint ses limites.
+- Menace quantique : panique sur les cryptos, ruée sur la cybersécurité "Ce sont des sujets de souveraineté.
+- Il faut aussi que l'Europe soit.
 
-## [OpenAI pulvérise un test de <b>cybersécurité</b> ultra difficile - SWI swissinfo.ch](https://www.swissinfo.ch/fre/openai-pulvérise-un-test-de-cybersécurité-ultra-difficile/92474719)  
-*Source : swissinfo.ch | Publication : 2026-12-02*
+## [Désinformation : comment le business mondial du mensonge est devenu une industrie à ...](https://www.ladepeche.fr/2026/12/03/desinformation-comment-le-business-mondial-du-mensonge-est-devenu-une-industrie-a-pres-de-700-milliards-de-dollars-13682166.php)  
+*Source : ladepeche.fr | Publication : 2026-12-03*
 
-- OpenAI pulvérise un test de cybersécurité ultra difficile Deux modèles d'OpenAI ont réussi le test d'attaque informatique le plus difficile conçu à ce jour par l'AI Security Institute (AISI), référence britannique en matière de cybersécurité, qui dit avoir été pris de court par la vitesse de leurs progrès.
-- (Keystone-ATS) «A l’AISI, nous mesurons les capacités cyber de l’IA depuis plus de trois ans.
-- Le rythme des progrès observés depuis avril 2026 est frappant et il n’existe actuellement aucun élément indiquant que cette accélération des capacités cyber va ralentir», a expliqué l’institut dans un communiqué mardi soir.
-- Les deux modèles, GPT-6 Astra et GPT-6.2 Astra, ont résolu le test baptisé «Zero Energy», qui reproduit «le réseau informatique d’une entreprise fictive produisant de la recherche commerciale sensible».
+- Désinformation : comment le business mondial du mensonge est devenu une industrie à près de 700 milliards de dollars l'essentiel Longtemps considérée sous le seul prisme de la manipulation politique, la désinformation est devenue un véritable business mondial.
+- Selon une étude de Sopra Steria, son impact économique a atteint 688 milliards de dollars en 2025.
+- L’intelligence artificielle accélère désormais son industrialisation.
+- Faux avis sur Internet, contrefaçons vendues comme produits authentiques, arnaques aux cryptomonnaies, manipulations des cours de Bourse, campagnes de dénigrement d’entreprises ou de déstabilisation des démocraties… La désinformation aux multiples visages est devenue une industrie mondiale dont l’intelligence artificielle (IA) démultiplie aujourd’hui les capacités de nuisance.
