@@ -1,141 +1,149 @@
-# Résumés – 2026-12-04
+# Résumés – 2026-12-05
 
 
-## [<b>Cybersécurité</b> : la plus grosse entreprise du secteur, Palo Alto Networks, pèse maintenant ... - Investir](https://investir.lesechos.fr/actu-des-valeurs/la-vie-des-actions/cybersecurite-la-plus-grosse-entreprise-du-secteur-palo-alto-networks-pese-maintenant-plus-de-350-milliards-de-dollars-en-bourse-2266163)  
-*Source : investir.lesechos.fr | Publication : 2026-12-04*
+## [La <b>cybersécurité</b> en danger face à l'IA - franceinfo](https://www.franceinfo.fr/internet/intelligence-artificielle/la-cybersecurite-en-danger-face-a-l-ia_8314887.html)  
+*Source : franceinfo.fr | Publication : 2026-12-05*
 
-- Portée par une ruée boursière vers les valeurs de la cybersécurité ─ qui a également profité à Crowdstrike, Cloudflare, Fortinet, Zscaler, Okta ─ la.
+- La cybersécurité en danger face à l'IA La NSA, l’agence de sécurité nationale américaine, a émis une alerte sur les dangers de l'IA face à la sécurité de nos données personnelles.
+- Avec la vitesse de sa progression, elle pourrait rapidement craquer le cryptage de nos données sensibles comme nos données médicales ou bancaires.
+- Huit géants de la tech, dont OpenAI, Google et Amazon, ont relayé ce communiqué.
+- Vous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google.
 
-## [La <b>cybersécurité</b> profite de la débâcle des cryptomonnaies - Zonebourse](https://www.zonebourse.com/actualite-bourse/la-cybersecurite-profite-de-la-debacle-des-cryptomonnaies-ce7851d2d889ff25)  
-*Source : zonebourse.com | Publication : 2026-12-04*
+## [La cryptographie face aux progrès de l'IA et du quantique, la migration vers ... - Global Security Mag](https://www.globalsecuritymag.fr/la-cryptographie-face-aux-progres-de-l-ia-et-du-quantique-la-migration-vers-le.html)  
+*Source : globalsecuritymag.fr | Publication : 2026-12-04*
 
-- A l'origine de ces mouvements, un avertissement des agences américaines de sécurité nationale (NSA) et de cybersécurité (CISA).
-- Ces dernières.
+- Les récents travaux d’Anthropic, portant notamment sur la cryptographie à base de réseaux euclidiens et sur l’algorithme de chiffrement AES, illustrent le potentiel de l’IA dans le domaine de la cryptanalyse, sans pour autant remettre en cause la sécurité des systèmes actuellement déployés. «.
+- Les attaques récemment publiées par les acteurs majeurs de l’intelligence artificielle restent, à ce stade, théoriques.
+- Elles ne modifient donc pas, dans l’immédiat, le niveau de sécurité des communications actuelles », souligne Antoine Gicquel.
+- La communication des autorités américaines traduit en réalité davantage une volonté d’anticiper l’incertitude croissante liée aux progrès scientifiques, que la matérialisation d’une nouvelle menace opérationnelle.
 
-## [Cloudflare avance sa bascule postquantique de deux ans, faute de pouvoir dater la menace](https://itsocial.fr/cybersecurite/cybersecurite-actualites/cloudflare-avance-sa-bascule-postquantique-de-deux-ans-faute-de-pouvoir-dater-la-menace/)  
-*Source : itsocial.fr | Publication : 2026-12-04*
+## [&quot;On a eu un sous-investissement en <b>cybersécurité</b> pendant des années&quot;, explique un ... - franceinfo](https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/on-a-eu-un-sous-investissement-en-cybersecurite-pendant-des-annees-explique-un-specialiste-apres-le-piratage-du-chu-de-bordeaux_8315175.html)  
+*Source : franceinfo.fr | Publication : 2026-12-04*
 
-- Cloudflare achèvera fin 2027 sa bascule vers la cryptographie postquantique, deux ans avant l’échéance qu’il s’était fixée.
-- Les appels concordants de la NSA, de la présidence américaine et des grands fournisseurs du secteur attestent l’existence d’une menace sur une partie de la cryptographie en usage, dont nul ne connaît le délai.
-- Le 2 décembre, la NSA, l’agence américaine du renseignement électronique, a demandé aux exploitants et aux fournisseurs des systèmes de sécurité nationale d’accélérer « immédiatement » le passage à la cryptographie postquantique, la semaine de publication travaux d’Anthropic sur les réseaux euclidiens.
-- Huit fournisseurs américains, dont Cloudflare, Google, Microsoft et OpenAI, ont soutenu cette consigne le jour même.
+- "On a eu un sous-investissement en cybersécurité pendant des années", explique un spécialiste après le piratage du CHU de Bordeaux Les données de plus de quatre millions de patients ont été piratées le 23 novembre 2026.
+- Gérôme Billois précise que ces attaques permettent aux voleurs de gagner de l'argent de plusieurs manières.
+- Il donne également des conseils pour se protéger des escroqueries.
+- Les données de plus de quatre millions de patients ont été piratées le 23 novembre 2026.
 
-## [Accélérer dans l'IA, la robotique, la <b>cybersécurité</b> : après le plan France 2030, Emmanuel ...](https://www.usinenouvelle.com/eco-social/economie/accelerer-dans-lia-la-robotique-la-cybersecurite-apres-le-plan-france-2030-emmanuel-macron-dessine-les-contours-dun-france-2050-a-quelques-mois-de-lelection-presidentielle.4YSP643CIVB2PAAJ7M4MPFFCWQ.html)  
-*Source : usinenouvelle.com | Publication : 2026-12-04*
-
-- Accélérer dans l'IA, la robotique, la cybersécurité : après le plan France 2030, Emmanuel Macron dessine les contours d'un «France 2050» à quelques.
-
-## [Nouveaux développements en IA | Un « risque significatif » pour la protection de données ...](https://www.lapresse.ca/affaires/techno/2026-12-03/nouveaux-developpements-en-ia/un-risque-significatif-pour-la-protection-de-donnees-sensibles-dit-la-nsa.php)  
-*Source : lapresse.ca | Publication : 2026-12-04*
-
-- JavaScript is disabled In order to continue, we need to verify that you're not a robot.
-- This requires JavaScript.
-- Enable JavaScript and then reload the page.
-
-## [Pas de nouvelle violation liée à une cyberattaque, selon le centre de <b>cybersécurité</b>](https://www.noovo.info/nouvelles/politique/article/solomon-estime-urgent-de-creer-un-conseil-mondial-pour-la-stabilite-technologique/)  
-*Source : noovo.info | Publication : 2026-12-04*
-
-- Le Centre fédéral pour la cybersécurité a indiqué qu’à l’exception d’une violation grave concernant des données relatives au contrôle des exportations, aucun autre incident n’a entraîné la compromission d’informations lors d’une cyberattaque apparente visant les réseaux fédéraux.
-- Dans un communiqué, le Centre canadien pour la cybersécurité a mentionné qu’aucune donnée n’a été perdue après la mise hors ligne, par mesure de précaution, du portail de recrutement des Forces armées canadiennes en raison d’une activité en ligne suspecte.
-- Le gouvernement a indiqué mardi qu’au moins 4600 personnes et organisations ainsi que quelque 125 000 documents ont été touchés par une cyberattaque dans un système en ligne de contrôle des exportations.
-- Cette attaque présumée contre le système s’inscrit dans un schéma plus large que le gouvernement affirme avoir détecté sur les réseaux fédéraux au cours des dernières semaines: des intrusions qui semblaient être l’œuvre d’acteurs malveillants utilisant des outils assistés par l’intelligence artificielle.
-
-## [Après une cyberattaque, Macompta.fr coupe l'accès à son logiciel de comptabilité et de facturation](https://www.01net.com/actualites/apres-une-cyberattaque-macompta-fr-coupe-lacces-a-son-logiciel-de-comptabilite-et-de-facturation.html)  
-*Source : 01net.com | Publication : 2026-12-04*
-
-- Cadenas Cybersécurité © Unsplash.
-- Ajoutez 01net à vos sources ... Cadenas Cybersécurité.
-- Après une cyberattaque, Macompta.fr coupe l'accès.
-
-## [Comment SoSafe rend la formation à la <b>cybersécurité</b> accessible à tous](https://www.solutions-numeriques.com/comment-sosafe-rend-la-formation-a-la-cybersecurite-accessible-a-tous/)  
-*Source : solutions-numeriques.com | Publication : 2026-12-04*
-
-- Dans la dernière étude annuelle menée par SoSafe sur l’ingénierie sociale, 76 % des responsables sécurité français ont constaté des attaques alimentées par l’intelligence artificielle, avec une part des attaques multicanales utilisant l’IA passée de 35 % à 80 % en un an.
-- Phishing et vishing ciblés, deepfakes vidéo : ces attaques visent l’ensemble des collaborateurs, quels que soient leur poste et leur aisance avec le numérique. «.
-- Face à ces menaces, la sensibilisation n’est efficace que si elle atteint tout le monde. ».
-- Une formation en ligne pensée pour un seul profil d’utilisateur laisse de côté une partie des équipes.
-
-## [DoorDash : des données de clients consultées à la suite d'une faille de <b>cybersécurité</b>](https://ici.radio-canada.ca/article/info/2304953/doordash-donnees-personnelles-clients-consultees-faille-cybersecurite)  
+## [Panique dans le monde de la <b>cybersécurité</b> - Radio-Canada](https://ici.radio-canada.ca/videos/1-10827713/panique-dans-monde-cybersecurite)  
 *Source : ici.radio-canada.ca | Publication : 2026-12-04*
 
-- DoorDash : des données de clients consultées à la suite d’une faille de cybersécurité Aucune information relative aux cartes de crédit, aux pièces d'identité officielles ou aux mots de passe n'aurait été compromise.
-- (Photo d'archives) Photo : Associated Press Radio-Canada - DoorDash indique que des données personnelles de ses clients ont été consultées à la suite d'une faille de cybersécurité impliquant l'intelligence artificielle.
-- La société de livraison de repas précise qu'aucune information relative aux cartes de crédit, aux comptes bancaires, aux pièces d'identité officielles ou aux mots de passe n'a été compromise.
-- DoorDash indique que certaines données personnelles de ses clients – notamment leurs numéros de téléphone, adresses courriel et adresses de livraison – ont été consultées lors d’une faille de cybersécurité survenue cet automne.
+- 1:14:24 Panique dans le monde de la cybersécurité Au programme cette semaine : le Canada visé par une cyberattaque assistée par IA; la cryptographie soi-disant menacée par l’IA; témoignage de Jensen Huang au Congrès; Steam inondé par des jeux générés par IA; Slopaganda, mot de l’année du dictionnaire Oxford; l’avenir des mathématiques est-il menacé par l’IA?.
 
-## [Roche: Cyberattaque massive contre le géant suisse de la pharma - Blick](https://www.blick.ch/fr/economie/roche-cyberattaque-massive-contre-le-geant-suisse-de-la-pharma/rm8qfz9)  
-*Source : blick.ch | Publication : 2026-12-04*
+## [CyberSEE soutient la coopération en matière de <b>cybercriminalité</b> et de <b>cybersécurité</b> dans la ...](https://www.coe.int/fr/web/cybercrime/-/cybersee-supports-co-operation-on-cybercrime-and-cybersecurity-in-the-western-balkans-region)  
+*Source : coe.int | Publication : 2026-12-04*
 
-- En bref Le groupe de hackers Inception affirme avoir volé près de trois millions de données de Roche - Le groupe menace de publier les données le 4 décembre; un fichier ferait 169 gigaoctets - Roche enquête sur l'incident potentiel et assure l'approvisionnement en médicaments et en solutions diagnostiques - Lourd soupçon de cyberattaque visant le géant pharmaceutique Roche.
-- Le groupe de pirates informatiques Inception affirme avoir dérobé quelque trois millions de jeux de données appartenant au groupe bâlois.
-- Seraient concernés des patients, des collaborateurs ainsi que du personnel médical, des soignants et des partenaires commerciaux.
-- Selon les journaux de CH Media, le groupe a publié mercredi une annonce sur son site mentionnant une fuite sur le darknet – un incident également relevé par plusieurs plateformes spécialisées en cybersécurité.
+- Les 3 et 4 décembre 2026, à Vienne, en Autriche, le projet conjoint de l'Union européenne et du Conseil de l'Europe, CyberSEE, a participé à la.
 
-## [Les géants de la technologie et la NSA appellent à accélérer la modernisation de l'chiffrement](https://www.malwarebytes.com/fr/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades)  
-*Source : malwarebytes.com | Publication : 2026-12-04*
+## [Panique dans le monde de la <b>cybersécurité</b> | OHdio - Radio-Canada](https://ici.radio-canada.ca/ohdio/balados/11099/decrypteurs/1294208/panique-dans-le-monde-de-la-cybersecurite)  
+*Source : ici.radio-canada.ca | Publication : 2026-12-04*
 
-- Dans cet article Apple, Google et d'autres entreprises technologiques soutiennent l'appel lancé par la NSA en faveur d'une accélération de la mise à niveau des systèmes « chiffrement » - Les pirates collectent déjà des données chiffrées qu'ils espèrent déchiffrer ultérieurement - Veillez à mettre à jour régulièrement vos appareils et vos applications, et méfiez-vous des fausses alertes prétendant que votre chiffrement ne fonctionne plus.
-- - Apple, Google, Microsoft et OpenAI font partie des entreprises qui souhaitent que les fournisseurs d’accès à Internet mettent à jour dès maintenant leur protocole « chiffrement ».
-- Les plus grands noms du secteur technologique demandent aux organisations d’agir rapidement afin qu’elles aient le temps d’effectuer cette mise à jour avant que des pirates ne puissent exploiter ces failles.
-- Le 2 décembre, l’Agence nationale de sécurité (NSA) a demandé aux opérateurs des systèmes de sécurité nationale américains d’« accélérer immédiatement » leur transition vers la cryptographie post-quantique (PQC).
+- Une cyberattaque assistée par l’IA visant le Canada; la cryptographie prétendument menacée par l’IA; le témoignage de l’entrepreneur Jensen Huang au Congrès; la plateforme Steam inondée de jeux générés par l’IA; Slopaganda, le mot de l’année du dictionnaire Oxford; et la menace que l’IA fait peser sur l’avenir des mathématiques.
+- Avec Alexis De Lancer (animation), Nicholas De Rosa, Fanny Tan, Jeff Yates et Philippe Robitaille-Grou (invités), et Guillaume Comtois (réalisation).
 
-## [Pas de nouvelle violation liée à une cyberattaque, selon le centre de <b>cybersécurité</b>](https://lactualite.com/actualites/solomon-estime-urgent-de-creer-un-conseil-mondial-pour-la-stabilite-technologique/)  
-*Source : lactualite.com | Publication : 2026-12-04*
+## [Qu'est-ce que la cryptographie postquantique, et pourquoi une telle panique ?](https://www.courrierinternational.com/article/cybersecurite-qu-est-ce-que-la-cryptographie-postquantique-et-pourquoi-une-telle-panique_292746)  
+*Source : courrierinternational.com | Publication : 2026-12-04*
 
-- OTTAWA — Le Centre fédéral pour la cybersécurité a indiqué qu’à l’exception d’une violation grave concernant des données relatives au contrôle des exportations, aucun autre incident n’a entraîné la compromission d’informations lors d’une cyberattaque apparente visant les réseaux fédéraux.
-- Dans un communiqué, le Centre canadien pour la cybersécurité a mentionné qu’aucune donnée n’a été perdue après la mise hors ligne, par mesure de précaution, du portail de recrutement des Forces armées canadiennes en raison d’une activité en ligne suspecte.
-- Le gouvernement a indiqué mardi qu’au moins 4600 personnes et organisations ainsi que quelque 125 000 documents ont été touchés par une cyberattaque dans un système en ligne de contrôle des exportations.
-- Cette attaque présumée contre le système s’inscrit dans un schéma plus large que le gouvernement affirme avoir détecté sur les réseaux fédéraux au cours des dernières semaines: des intrusions qui semblaient être l’œuvre d’acteurs malveillants utilisant des outils assistés par l’intelligence artificielle.
+- JavaScript is disabled in your browser.
+- Please enable JavaScript to proceed.
+- A required part of this site couldn’t load.
+- This may be due to a browser extension, network issues, or browser settings.
 
-## [The Globe and Mail | Des renseignements de clients compromis après une faille de <b>cybersécurité</b>](https://www.lapresse.ca/affaires/entreprises/2026-12-03/the-globe-and-mail/des-renseignements-de-clients-compromis-apres-une-faille-de-cybersecurite.php)  
-*Source : lapresse.ca | Publication : 2026-12-04*
+## [Le bitcoin et les cryptos menacés par l'IA ? En Bourse, les actions de la <b>cybersécurité</b> «ont ...](https://www.capital.fr/crypto/le-bitcoin-et-les-cryptos-menaces-par-l-ia-en-bourse-les-actions-de-la-cybersecurite-ont-de-nouvelles-perspectives-1532423)  
+*Source : capital.fr | Publication : 2026-12-04*
 
-- JavaScript is disabled In order to continue, we need to verify that you're not a robot.
-- This requires JavaScript.
-- Enable JavaScript and then reload the page.
+- Le bitcoin et l’ethereum (ether) ont plongé de façon verticale cette semaine.
+- Il aura suffi d’un avertissement des autorités américaines sur les progrès de l’intelligence artificielle et les risques liés à l’informatique quantique pour effacer plusieurs dizaines de milliards de dollars de capitalisation sur le marché des cryptomonnaies.
+- Pourtant, «à ce stade, aucune signature cryptographique du Bitcoin n’a été falsifiée et la blockchain continue de fonctionner», relève Cité Gestion, qui juge toutefois que «la rapidité des progrès technologiques constitue incontestablement une menace pour les systèmes de protection actuels».
+- La National Security Agency (NSA) américaine a appelé à accélérer immédiatement la transition vers la cryptographie post-quantique, après que plusieurs entreprises spécialisées dans l’IA ont communiqué aux autorités des découvertes susceptibles de fragiliser certains systèmes cryptographiques actuellement utilisés.
 
-## [<b>Cybersécurité</b> : comment protéger votre entreprise ? - Bpifrance Création](https://bpifrance-creation.fr/entrepreneur/actualites/cybersecurite-comment-proteger-votre-entreprise)  
-*Source : bpifrance-creation.fr | Publication : 2026-12-03*
+## [franceinfo on X: &quot;&quot;On a eu un sous-investissement en <b>cybersécurité</b> pendant des années ...](https://x.com/franceinfo/status/2128903932386980114)  
+*Source : x.com | Publication : 2026-12-04*
 
-- Ce webinaire, organisé le 17 décembre prochain par FranceNum, permettra aux entrepreneurs de découvrir les mesures essentielles à mettre en place pour protéger leur activité, adopter les bons réflexes en cas d’incident et faire de la cybersécurité un atout commercial.
-- 03/12/2026.
+- franceinfo@franceinfoShow translation"On a eu un sous-investissement en cybersécurité pendant des années", explique un spécialiste après le piratage du CHU de Bordeaux"On a eu un sous-investissement en cybersécurité pendant des années", explique un spécialiste après...From franceinfo.fr5:27 PM · Dec 4, 2026·6,482Views757.
 
-## [Cyberattaques : les IA des entreprises, nouvelle cible privilégiée des pirates, selon AWS](https://fr.finance.yahoo.com/actualites/cyberattaques-ia-entreprises-nouvelle-cible-230837883.html)  
-*Source : fr.finance.yahoo.com | Publication : 2026-12-03*
+## [&quot;Arrêtez de rêver, vous allez être attaqués&quot; : l'IA, nouvelle menace pour la sécurité de notre argent](https://actu.orange.fr/societe/arretez-de-rever-vous-allez-etre-attaques-l-ia-nouvelle-menace-pour-la-securite-de-notre-argent-l-express-CNT000002uctLP.html)  
+*Source : actu.orange.fr | Publication : 2026-12-04*
 
-- Les pirates informatiques attaquent de plus en plus les programmes d'intelligence artificielle (IA) des entreprises, avec des tentatives multipliées par neuf en six mois cette année, selon une étude publiée jeudi par Amazon Web Services (AWS).
-- Ces outils d'IA sont une nouvelle aubaine pour les pirates car ils détiennent souvent des mots de passe donnant accès à d'autres systèmes.
-- Ils fournissent eux-mêmes la puissance de calcul que les pirates exploitent aux frais de leurs victimes, explique AWS, numéro un mondial de l'informatique à distance.
-- Ces chiffres proviennent de faux serveurs installés par le groupe sur internet pour attirer et observer les pirates.
+- "Arrêtez de rêver, vous allez être attaqués" : l'IA, nouvelle menace pour la sécurité de notre argent © Plusieurs banques françaises ont été la cible de cyberattaques retentissantes ces dernières semaines.
+- (Photo d’illustration) Cyber.
+- Les progrès de l'intelligence artificielle mettent en péril tous les systèmes informatiques, y compris ceux, pourtant très protégés, des banques.
+- Les signaux d'alerte s'accumulent, jusqu'au chiffrement qui protège les paiements ou encore les cryptoactifs.
 
-## [L'IA sonne-t-elle le glas de la sécurité informatique telle qu'on la connait? - Le Devoir](https://www.ledevoir.com/actualites/societe/1029992/est-ce-ia-annonce-fin-standards-actuels-chiffrement-internet)  
-*Source : ledevoir.com | Publication : 2026-12-03*
+## [<b>Cybersécurité</b> : le gouvernement détaille son plan de 200 millions d'euros - KultureGeek](https://kulturegeek.fr/news-365508/cybersecurite-gouvernement-detaille-plan-200-millions-deuros)  
+*Source : kulturegeek.fr | Publication : 2026-12-04*
 
-- Dans une rare sortie commune, des géants du monde de la technologie — OpenAI, Google, Microsoft, Apple, Amazon, Cloudflare, Oracle et Anthropic — ont enjoint aux entreprises et aux organisations partout sur la planète de migrer vers un nouveau système de chiffrement pour faire face aux nouvelles capacités théoriques de l’intelligence artificielle (IA).
-- Cela sonne-t-il le glas des technologies de chiffrement moderne ?.
-- Le Devoir décortique la question avec Eric Parent, expert en cybersécurité et p.-d.g.
-- d’EVA Technologies.
+- Sept mois après avoir annoncé une enveloppe de 200 millions d’euros pour renforcer la cybersécurité en France, le gouvernement en précise enfin la répartition.
+- L’intelligence artificielle sera la principale bénéficiaire avec 130 millions d’euros, tandis que les 70 millions restants serviront à développer des technologies souveraines et à renforcer la résilience des infrastructures.
+- Le communiqué du le ministère de l’Économie confirme que cette enveloppe s’inscrit dans le programme France 2030 et dans la stratégie nationale de cybersécurité 2026-2030.
+- L’objectif est double : mieux protéger les administrations et les services essentiels contre les cyberattaques, mais aussi développer une filière française capable de maîtriser ses propres technologies de sécurité.
 
-## [Wall Street mitigé, les valeurs de <b>cybersécurité</b> bondissent de 15 % | IDNFinancials](https://www.idnfinancials.com/fr/news/72701/wall-street-mitigé-les-valeurs-de-cybersécurité-bondissent-de-15)  
-*Source : idnfinancials.com | Publication : 2026-12-03*
+## [Présidentielle 2027 : former 20 millions de salariés, souveraineté numérique, <b>cybersécurité</b> ...](https://www.lamontagne.fr/france-monde/actualites/presidentielle-2027-former-20-millions-de-salaries-souverainete-numerique-cybersecurite-les-5-candidats-debattent-de-lia_15100432/)  
+*Source : lamontagne.fr | Publication : 2026-12-04*
 
-- Wall Street mitigé, les valeurs de cybersécurité bondissent de 15 % JAKARTA - Les marchés boursiers américains évoluent de manière mitigée lors de la séance du jeudi 3/12.
-- Les investisseurs suivent le témoignage du PDG de Nvidia, Jensen Huang, devant le Sénat américain, tandis que les actions des entreprises de cybersécurité grimpent fortement dans un contexte de préoccupations croissantes face aux menaces pesant sur le chiffrement.
-- Selon Reuters, l'indice S&P 500 recule de 0,02 % à 7 399,43 points.
-- En revanche, le Nasdaq Composite progresse de 0,20 % à 24 738,96, tandis que le Dow Jones Industrial Average perd 0,23 % à 51 139,80.
+- Écouter l'article Réunis au Grand Palais pour un débat organisé par BFMTV en marge du sommet Adopt AI ce vendredi 4 décembre 2026, Édouard Philippe, Marine Le Pen, Gabriel Attal, Raphaël Glucksmann et Bruno Retailleau ont confronté leurs visions de l’intelligence artificielle.
+- Souveraineté, formation, compétitivité, investissements et cybersécurité ont dominé les échanges.
+- Édouard Philippe estime : “Nous sommes trop lents” Édouard Philippe estime que la France doit accélérer son adaptation à l’IA pour ne pas décrocher.
+- Il plaide pour davantage de centres de données, des investissements européens massifs et une formation des travailleurs aux métiers de demain.
 
-## [Une fuite de données d'une ampleur historique révélée - 20 Minuten](https://www.20min.ch/fr/story/on-parle-de-2-milliards-une-fuite-de-donnees-d-une-ampleur-historique-revelee-103678440)  
-*Source : 20min.ch | Publication : 2026-12-03*
+## [<b>Cybersécurité</b> : les 200 millions d'euros affectés à l'IA et à la résilience technologique](https://www.banquedesterritoires.fr/cybersecurite-les-200-millions-deuros-affectes-lia-et-la-resilience-technologique?pk_campaign=newsletter_quotidienne&pk_kwd=2026-12-04&pk_source=Actualités_Localtis&pk_medium=newsletter_quotidienne)  
+*Source : banquedesterritoires.fr | Publication : 2026-12-04*
 
-- On parle de 2 milliardsUne fuite de données d'une ampleur historique révélée Selon un article publié le 24 novembre, près de 2 milliards de données de connexion, de Google à Amazon, ont été découvertes dans une base non sécurisée.
-- Près de 2 milliards de données de connexion étaient en libre accès sur internet: le chercheur en cybersécurité Jeremiah Fowler, de Black Hills Information Security, a découvert une base qui n’était ni protégée par un mot de passe ni chiffrée, rapporte le magazine américain «Wired».
-- La collection contenait des adresses e-mail, des identifiants, des mots de passe, mais aussi des cookies de navigation, des jetons de session et des informations sur les appareils utilisés.
-- De nombreux services en ligne sont concernés: plus de 114 millions d’entrées liées à Google, 88 millions à Facebook, près de 42 millions à Roblox, 36,6 millions à Amazon et environ 33 millions à X.
+- Cybersécurité : les 200 millions d'euros affectés à l'IA et à la résilience technologique Le Premier ministre avait annoncé en avril 200 millions d'euros pour la cybersécurité après l'attaque de l'ANTS.
+- Mentionnés à nouveau le 19 novembre 2026 (voir notre article du 20 novembre), leur affectation a été détaillée le 4 décembre.
+- Prélevés sur France 2030, ils n'iront pas directement aux administrations, mais sont destinés à l'écosystème de la cybersécurité, avec la publication de deux premiers appels à projets.
+- 130 millions sont consacrés à l'usage de l'IA pour renforcer la cyberdéfense : automatisation de centres opérationnels, recherche autonome de vulnérabilités et sécurisation des chaînes de développement logiciel.
 
-## [IA et <b>cybersécurité</b> : dans les outils comme dans le travail, quelles perspectives d'avenir](https://www.zdnet.fr/publicite/ia-et-cybersecurite-dans-les-outils-comme-dans-le-travail-quelles-perspectives-davenir-509197.htm)  
-*Source : zdnet.fr | Publication : 2026-12-03*
+## [Depuis la campagne du Libournais, il veille sur la <b>cybersécurité</b> des hôpitaux et des mairies](https://www.sudouest.fr/gironde/libourne/depuis-la-campagne-du-libournais-il-veille-sur-la-cybersecurite-des-hopitaux-et-des-mairies-31772043.php)  
+*Source : sudouest.fr | Publication : 2026-12-04*
 
-- En quoi l’intelligence artificielle a-t-elle changé la nature des cyberattaques ?.
-- Vincent Strubel, le directeur général de l’ANSSI, l’a rappelé aux Assises de la cybersécurité : l’IA ne rend pas possibles des attaques qui ne l’étaient pas, mais elle rend quasi certaines toutes celles qui l’étaient déjà.
-- Autrement dit, des attaques qui échouaient souvent réussissent désormais presque à coup sûr.
-- Les volumes explosent et les attaquants conçoivent de nouveaux variants de menaces bien plus vite qu’auparavant.
+- Depuis Bayas, Christophe Maillet dirige Adacis, une trentaine de collaborateurs répartis entre Bordeaux, Cenon et des zones plus rurales comme le Nord-Gironde ou le Médoc.
+- Face aux menaces numériques et à l’essor de l’IA, il mise sur le bon sens, la proximité humaine et l’éducation à la protection des données sensibles À Bayas, au cœur du Libournais, le siège social d’Adacis ne ressemble guère aux tours de verre des métropoles technologiques.
+- Pourtant, c’est bien depuis ce coin de campagne girondine que Christophe Maillet dirige l’une des rares structures de cybersécurité de Nouvelle-Aquitaine qui soient habilitées par l’État à sécuriser des acteurs sensibles, de la défense aux banques, en passant par les collectivit.
+- À Bayas, au cœur du Libournais, le siège social d’Adacis ne ressemble guère aux tours de verre des métropoles technologiques.
+
+## [<b>Cybersécurité</b> : NordVPN généralise le chiffrement post-quantique pour anticiper les ... - La Tribune](https://www.latribune.fr/article/l-instant-selection/l-instant-selection/high-tech/2684769279484/cybersecurite-nordvpn-generalise-le-chiffrement-post-quantique-pour-anticiper-les-menaces-de-demain)  
+*Source : latribune.fr | Publication : 2026-12-04*
+
+- Cybersécurité : NordVPN généralise le chiffrement post-quantique pour anticiper les menaces de demain NordVPN généralise le chiffrement post-quantique afin d'anticiper les risques liés aux futures capacités de calcul des ordinateurs quantiques.
+- interne.
+
+## [Au Royaume-Uni, certaines organisations n'auront plus de droit de céder aux rançongiciels](https://www.lemagit.fr/actualites/366655716/Au-Royaume-Uni-certaines-organisations-nauront-plus-de-droit-de-ceder-aux-rancongiciels)  
+*Source : lemagit.fr | Publication : 2026-12-04*
+
+- Patryk Kosmider - stock.adobe.co Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels Les opérateurs d’infrastructures critiques, les hôpitaux, les conseils municipaux et les écoles seront parmi ceux à qui il sera interdit de céder aux demandes des cybercriminels.
+- Le gouvernement du Royaume-Uni introduit une législation dans le cadre d’un plan national de cyber-action visant à interdire aux organismes du secteur public et aux exploitants d’infrastructures nationales critiques, y compris les hôpitaux, les écoles, les conseils locaux, les centrales électriques et les compagnies ferroviaires, de payer les demandes de ransomware.
+- Cette initiative, décrite comme une première au monde, vise à saper le modèle économique des cybercriminels et à renforcer la résilience nationale en matière de cybersécurité, en faisant du Royaume-Uni la cible la plus difficile au monde pour les gangs de ransomwares.
+- En outre, le plan exige que les moyennes et grandes entreprises privées signalent les incidents de ransomware au gouvernement.
+
+## [Lutte avec les États-Unis et la Chine, investissements massifs et souveraineté… Ce qu'il faut ...](https://www.bfmtv.com/tech/intelligence-artificielle/lutte-avec-les-etats-unis-et-la-chine-investissements-massifs-et-souverainete-ce-qu-il-faut-retenir-du-debat-sur-l-ia-entre-les-candidats-a-l-election-presidentielle_AV-202612040638.html)  
+*Source : bfmtv.com | Publication : 2026-12-04*
+
+- Lutte avec les États-Unis et la Chine, investissements massifs et souveraineté… Ce qu’il faut retenir du débat sur l'IA entre les candidats à l'élection présidentielle Édouard Philippe, Marine Le Pen, Gabriel Attal, Raphaël Glucksmann et Bruno Retailleau étaient réunis au Grand Palais pour un débat organisé par BFMTV, en marge du sommet Adopt AI.
+- Souveraineté technologique, production française, investissements, place de l’Europe dans la course mondiale à l’IA ou encore cybersécurité : les candidats ont confronté leurs visions et leurs propositions face aux grands enjeux de cette révolution technologique.
+- Voici ce qu’il faut retenir de leurs principales interventions.
+- • Édouard Philippe : "On a des atouts, mais nous sommes trop lents" Pour Édouard Philippe, le développement de l’intelligence artificielle est une transformation inévitable à laquelle la France doit se préparer.
+
+## [Alois Wolff, Watt &amp; Well : Cyber Resilience Act : la <b>cybersécurité</b>, de la surcouche à la clé de voûte](https://www.zdnet.fr/tribune/alois-wolff-watt-well-cyber-resilience-act-la-cybersecurite-de-la-surcouche-a-la-cle-de-voute-508839.htm)  
+*Source : zdnet.fr | Publication : 2026-12-04*
+
+- En octobre dernier, plusieurs centaines de supermarchés français ont été victimes d'une cyberattaque visant leurs systèmes de réfrigération.
+- En modifiant à distance les paramètres de régulation et de dégivrage, les attaquants ont provoqué une hausse anormale des températures, entraînant la destruction de quantités importantes de marchandises.
+- Au-delà des pertes économiques, cet épisode illustre une réalité encore trop souvent sous-estimée : une cyberattaque peut désormais perturber directement le fonctionnement d'équipements physiques, y compris ceux dont nous dépendons au quotidien.
+- Pendant longtemps, concevoir un équipement industriel consistait à trouver le meilleur équilibre entre performance, fiabilité, coût et durée de vie.
+
+## [KnowBe4 passe au tout agentique - L'INFORMATICIEN &amp; L'INFO CYBER-RISQUES](https://www.linformaticien.com/magazine/cybersecurite/65572-knowbe4-passe-au-tout-agentique.html)  
+*Source : linformaticien.com | Publication : 2026-12-04*
+
+- L’éditeur de solutions de cybersécurité annonce la nouvelle version de sa plate-forme entièrement agentique.
+- Grâce à AIDA (agents de défense par intelligence artificielle), la plateforme automatise la simulation d'attaques, la création de contenus, le coaching face aux menaces et l'orchestration administrative.
+- Elle inclut deux nouveaux agents de défense IA.
+- Le premier est un agent de détection des menaces e-mail et aux outils de collaboration qui apprend le contexte de l’entreprise ses habitudes, son implantation géographique et les vecteurs de menace liés à l'usurpation de marque afin de créer des modèles de détection personnalisés.
+
+## [Cyber : l'État répartit 200 millions € sur l'IA et le post-quantique - Silicon.fr](https://www.silicon.fr/cybersecurite-1371/cybersecurite-letat-mise-200-millions-sur-lia-et-la-filiere-230893)  
+*Source : silicon.fr | Publication : 2026-12-04*
+
+- L’essentiel L’État a détaillé le 4 décembre 2026 l’emploi de 200 millions € supplémentaires de France 2030 consacrés à la cybersécurité.
+- 130 millions € pour l’IA : selon l’État, ils financeront des centres de cyberdéfense automatisés, la recherche de vulnérabilités par l’IA et la sécurité des ministères.
+- - Une offre souveraine visée : l’État veut faire émerger des solutions de cybersécurité à déployer largement dans les administrations.
+- - 70 millions € pour la filière : ils iront au post-quantique, aux réseaux télécom, aux startups et au Campus Cyber.
