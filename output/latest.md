@@ -1,154 +1,151 @@
-# Résumés – 2026-12-06
+# Résumés – 2026-12-07
 
 
-## [Mooney confirme le piratage et dit n'avoir payé aucune rançon - Pasquale Pillitteri](https://pasqualepillitteri.it/fr/news/39744/mooney-confirme-cyberattaque-sans-payer-rancon)  
+## [Les valeurs australiennes du secteur de la <b>cybersécurité</b> poursuivent leur remontée, les ...](https://fr.tradingview.com/news/reuters.com,2026:newsml_L8N47H0CO:0/)  
+*Source : fr.tradingview.com | Publication : 2026-12-06*
+
+- Les valeurs australiennes du secteur de la cybersécurité poursuivent leur remontée, les craintes liées à la sécurité des données stimulant les investissements dans le chiffrement Lire l'article complet Obtenez un accès illimité aux articles de Reuters et à toutes les autres sources d'actualités sur TradingView.
+
+## [Les valeurs australiennes de la <b>cybersécurité</b> prolongent leur hausse, les craintes liées aux ...](https://ch.zonebourse.com/actualite-bourse/les-valeurs-australiennes-de-la-cybersecurite-prolongent-leur-hausse-les-craintes-liees-aux-donnees-ce7851d2d08bf224)  
+*Source : ch.zonebourse.com | Publication : 2026-12-06*
+
+- Les valeurs australiennes de la cybersécurité ont prolongé leur hausse lundi, les investisseurs misant sur le fait que les piratages très.
+
+## [Nestlé : un groupe <b>ransomware</b> réclame 80 millions de dollars et menace de diffuser des ...](https://www.cyberattaque.org/nestle-un-groupe-ransomware-reclame-80-millions-de-dollars-et-menace-de-diffuser-des-donnees-internes/)  
+*Source : cyberattaque.org | Publication : 2026-12-06*
+
+- Le géant suisse de l’agroalimentaire Nestlé est visé par une revendication de cyberattaque d’une ampleur potentiellement considérable.
+- Ce dimanche 6 décembre 2026, le groupe ransomware Emperador a annoncé détenir plusieurs centaines de milliers de fichiers internes et réclame une rançon de 80 millions de dollars, payable en Bitcoin ou en Monero.
+- Les hackers ont lancé un compte à rebours de 20 jours, faisant peser une menace de publication des données aux alentours du 26 décembre.
+- Cyberattaque.org s’est procuré et a analysé les échantillons diffusés par le groupe cybercriminel.
+
+## [<b>Cybersécurité</b> : l'État mobilise 200 millions d'euros de France 2030, dont 130 pour l'IA](https://refrance.fr/cybersecurite-letat-mobilise-200-millions-deuros-de-france-2030-dont-130-pour-lia/)  
+*Source : refrance.fr | Publication : 2026-12-06*
+
+- L’État annonce vendredi 4 décembre 200 millions d’euros supplémentaires de France 2030 pour la cybersécurité, dont 130 millions pour l’intelligence artificielle.
+- Deux appels à projets sont publiés le jour même.
+- Explications.
+- Le gouvernement mobilise 200 millions d’euros supplémentaires, dans le cadre de France 2030, pour renforcer la cybersécurité du pays, apprend-on dans le communiqué n° 1286 du ministère de l’Économie, publié vendredi 4 décembre.
+
+## [<b>Cybersécurité</b> : Google Chrome cessera de faire confiance aux certificats HTTPS utilisant ...](https://www.thd.tn/cybersecurite-google-chrome-cessera-de-faire-confiance-aux-certificats-https-utilisant-ecdsa-p-256-des-mars-2027/)  
+*Source : thd.tn | Publication : 2026-12-06*
+
+- Google accélère la transition vers la cryptographie post-quantique.
+- À partir du 15 mars 2027, son navigateur Chrome cessera de faire confiance aux certificats TLS dont la chaîne de certification repose sur des clés ECDSA P-256, une technologie largement utilisée pour sécuriser les connexions HTTPS.
+- Cette décision intervient dans un contexte d’alertes émises par plusieurs agences de cybersécurité et de révélations non confirmées concernant une possible faiblesse de cet algorithme.
+- Dans une annonce publiée le 3 décembre 2026, l’équipe de sécurité de Google Chrome a confirmé qu’elle prévoyait de retirer sa confiance aux clés d’autorités de certification (CA) utilisant l’algorithme ECDSA P-256, également connu sous le nom de secp256r1.
+
+## [&quot;Un truc de fou&quot; : un patron se fait dépouiller de 10 000 euros à cause d'un &quot;sim swapping ...](https://www.midilibre.fr/2026/12/06/un-truc-de-fou-un-patron-se-fait-depouiller-de-10-000-euros-a-cause-dun-sim-swapping-la-banque-refuse-de-le-rembourser-13689674.php)  
+*Source : midilibre.fr | Publication : 2026-12-06*
+
+- "Un truc de fou" : un patron se fait dépouiller de 10 000 euros à cause d’un "sim swapping", la banque refuse de le rembourser Emmanuel Lecouf, buraliste à La Bassée, a été victime d’un "sim swapping" le 19 septembre, entraînant un prélèvement frauduleux de 10 980 euros sur les comptes de sa société.
+- Un pirate a usurpé son identité pour accéder à ses comptes bancaires.
+- Une seconde tentative de 13 000 euros a été bloquée par la banque.
+- "Un truc de fou" : c’est ce qui est arrivé à Emmanuel Lecouf, qui tient avec sa femme un tabac-presse à La Bassée, dans le département du Nord.
+
+## [<b>Cybersécurité</b> : l'IA relance l'alerte sur le chiffrement - Dosya Haber](https://dosyahaber.com/post/cybersecurite-l-ia-relance-l-alerte-sur-le-chiffrement-17537384596551)  
+*Source : dosyahaber.com | Publication : 2026-12-06*
+
+- PARIS — La robustesse des systèmes actuels de protection des données fait l'objet d'une nouvelle attention dans le secteur numérique.
+- Plusieurs signaux convergents venus des États-Unis ont récemment ravivé les inquiétudes quant à la capacité de l'intelligence artificielle à fragiliser les mécanismes de chiffrement existants.
+- La publication par l'entreprise Anthropic de travaux consacrés à la cryptographie, suivie d'un message d'alerte diffusé par l'agence de sécurité nationale américaine NSA le mercredi 2 décembre 2026, a provoqué un vif émoi au sein de l'écosystème technologique.
+- Face à ces développements, des acteurs du secteur appellent à ne plus différer la transition vers des standards dits « post-quantiques », conçus pour résister à des capacités de calcul beaucoup plus élevées.
+
+## [Reynolds estime qu'une loi britannique visant à ralentir l'IA de pointe serait contre-productive](https://www.unite.ai/fr/reynolds-says-uk-law-to-slow-frontier-ai-would-be-counterproductive/)  
+*Source : unite.ai | Publication : 2026-12-06*
+
+- Réglementation Reynolds estime qu’une loi britannique visant à ralentir l’IA de pointe serait contre-productive Ajouter Unite.AI à vos sources préférées sur GooglePoints clésReynolds soutient que des restrictions unilatérales sur l'IA de pointe laisseraient la… Voir plus Reynolds soutient que des restrictions unilatérales sur l'IA de pointe laisseraient la Grande-Bretagne réglementer des modèles auxquels elle n'aurait plus accès.
+- - Metreweli affirme que les modèles publiés ne peuvent pas être rappelés et qualifie l'accès des évaluateurs avant publication de porte à sens unique.
+- - Le véritable défi de la Grande-Bretagne est de convertir des principes et des évaluations volontaires en une surveillance exécutoire sans sacrifier l'accès à la pointe.
+- - Le secrétaire britannique aux Entreprises, Jonathan Reynolds, a rejeté l’idée d’une loi nationale visant à ralentir le développement de l’IA de pointe lors d’un entretien avec la BBC le 6 décembre 2026.
+
+## [ANALYSE – <b>Cybersécurité</b> : L'alerte de la NSA et l'entrée de l'IA dans la cryptanalyse](https://lediplomate.media/cybersecurite-alerte-nsa-entree-ia-cryptanalyse/)  
+*Source : lediplomate.media | Publication : 2026-12-06*
+
+- ANALYSE – Cybersécurité : L’alerte de la NSA et l’entrée de l’IA dans la cryptanalyse Par Angélique Bouchard Le 2 décembre, la NSA a demandé aux opérateurs des systèmes de sécurité nationale d’accélérer « immédiatement » leur passage à la cryptographie post-quantique, en invoquant des découvertes faites par des laboratoires d’intelligence artificielle.
+- Deux jours plus tôt, Anthropic avait annoncé un résultat théorique sur les treillis structurés, sans attaque pratique démontrée contre les paramètres normalisés.
+- Les deux événements ont été lus comme un seul.
+- Ils sont distincts, a indiqué l’agence britannique de cybersécurité : l’un est public et sans conséquence pratique, l’autre reste secret et touche des systèmes « actuellement en usage ».
+
+## [Le Canada presse les organisations d'accélérer leur transition vers la cryptographie post-quantique](https://moncarnet.com/2026/12/06/le-canada-presse-les-organisations-daccelerer-leur-transition-vers-la-cryptographie-post-quantique/)  
+*Source : moncarnet.com | Publication : 2026-12-06*
+
+- Après les États-Unis, c’est au tour du Canada de s’inquiéter des conséquences des progrès de l’intelligence artificielle sur la sécurité des systèmes de chiffrement.
+- Le Centre canadien pour la cybersécurité a publié samedi un bulletin demandant aux organisations d’accélérer leurs préparatifs en vue du passage à la cryptographie post-quantique.
+- L’organisme fédéral, qui relève du Centre de la sécurité des télécommunications, s’inquiéterait notamment de la capacité des modèles d’intelligence artificielle les plus avancés à découvrir plus rapidement des faiblesses dans les mécanismes cryptographiques actuellement utilisés.
+- Il n’existerait toutefois, à ce jour, aucune preuve que ces avancées aient compromis à grande échelle les systèmes de chiffrement modernes.
+
+## [Les risques liés à l'IA sont à l'origine d'une transformation de la sécurité internet.](https://www.vietnam.vn/fr/rui-ro-tu-ai-thuc-day-chuyen-doi-bao-mat-internet)  
+*Source : vietnam.vn | Publication : 2026-12-06*
+
+- Lors du Forum de Doha au Qatar, la directrice du renseignement britannique, Blaise Metreweli, a averti que l'intelligence artificielle (IA) pourrait accroître considérablement les risques en matière de cybersécurité.
+- Selon elle, l'IA contribue à détecter les failles de sécurité, obligeant les agences de défense à agir rapidement pour les corriger avant qu'elles ne soient exploitées.
+- La cybersécurité est confrontée à de nouveaux défis, l'intelligence artificielle ( IA ) étant de plus en plus capable de détecter et d'exploiter les failles de sécurité.
+- Les récentes mises en garde de la NSA américaine, des services de renseignement britanniques et l'accélération des mises à niveau du chiffrement par les grandes entreprises technologiques indiquent que la transformation nécessaire pour protéger Internet contre les nouvelles menaces s'opère plus rapidement que prévu.
+
+## [<b>Cybersécurité</b> : Anthropic et OpenAI accélèrent sur le chiffrement post-quantique](https://www.lesechos.fr/tech-medias/intelligence-artificielle/anthropic-et-openai-accelerent-sur-le-chiffrement-post-quantique-2266439)  
+*Source : lesechos.fr | Publication : 2026-12-06*
+
+- Les créateurs de Claude et ChatGPT ont annoncé samedi une accélération spectaculaire en matière de cybersécurité.
+- Leur migration vers la cryptographie.
+
+## [Cyberattaques impliquant l'IA: 12 signalements reçus jusqu'ici | Radio Lac](https://www.radiolac.ch/actualite/suisse/cyberattaques-impliquant-lia-12-signalements-recus-jusquici/)  
+*Source : radiolac.ch | Publication : 2026-12-06*
+
+- Economie Cyberattaques impliquant l'IA: 12 signalements reçus jusqu'ici Publié Il y a 17 heures, le 6 décembre 2026 De ATS KEYSTONE Les cyberattaques recourant à l'IA se sont multipliées ces dernières semaines en Suisse, avertit la Confédération.
+- Certaines ont abouti (illustration).
+- (© KEYSTONE/DPA/PHILIP DULIAN) Share Tweet Les cyberattaques recourant à l'IA se sont multipliées ces dernières semaines en Suisse, avertit la Confédération.
+- L'Office fédéral de la cybersécurité (OFCS) a reçu douze signalements visant des infrastructures critiques.
+
+## [L'attaque contre Infomaniak, nouvel épisode d'une vertigineuse série noire en <b>cybersécurité</b>](https://www.letemps.ch/opinions/chroniques/l-attaque-contre-infomaniak-nouvel-episode-d-une-vertigineuse-serie-noire-en-cybersecurite)  
+*Source : letemps.ch | Publication : 2026-12-06*
+
+- C’est une double crise qui affecte aujourd’hui l’univers numérique.
+- D’un côté, un nombre colossal d’entreprises et d’administrations publiques se font voler des données.
+- Et en parallèle, les craintes que l’intelligence artificielle casse plus rapidement que prévu certains protocoles de chiffrement sont de plus en plus fortes.
+- Sur le terrain des cyberattaques, nous avions déjà parlé de Roche, Salt, Planzer ou Ricardo, qui s’étaient fait voler des données.
+
+## [Rakuten Securities dévoile la cause de sa fuite de 4,4 millions de données](https://pasqualepillitteri.it/fr/news/39778/rakuten-securities-cause-fuite-donnees-non-masquees)  
 *Source : pasqualepillitteri.it | Publication : 2026-12-06*
 
-- Mooney confirme le piratage et dit n'avoir payé aucune rançon La fintech italienne Mooney confirme une cyberattaque après la revendication de h4x0r LAaB, qui affirme avoir dérobé environ 66 Go de données.
-- Le groupe h4x0r LAaB, apparu depuis peu parmi les gangs qui monnaient les données volées sous la menace, a revendiqué le 4 décembre 2026 le vol d'environ 66 Go de données chez Mooney, la fintech italienne des paiements de proximité.
-- Les échantillons publiés contiennent des codes fiscaux, des IBAN et des documents antiblanchiment concernant plus de 100 000 particuliers et commerçants.
-- Le 5 décembre, Mooney a confirmé avoir subi une attaque informatique et n'avoir pas cédé aux demandes de rançon.
+- Rakuten Securities dévoile la cause de sa fuite de 4,4 millions de données Rakuten Securities explique comment 4,41 millions d'enregistrements ont fuité : données clients réelles non masquées en préproduction et règle WAF manquante.
+- Les plus lus Cybersécurité Gemini Tech Automobile Open Source Échecs Applis Mobiles Infrastructure Agents IA Matériel et PC Finance Économie & Business Big Tech Développement Logiciel Cloud et DevOps Benchmarks et Comparatifs IA en local Actualités IA & Tendances OpenAI Nvidia Droit & Réglementation Réseaux sociaux et plateformes UI/UX Design Jeux Vidéo Google Microsoft Robotique Claude Multi-Agents & Orchestration ChatGPT Anthropic Meta Tesla Outils IA & Avis Grok Amazon Apple Électronique IA chinoise Mistral Médecine.
 
-## [<b>Cybersécurité</b> : les TPE-PME françaises face aux cyberattaques - Presse Agence](https://presseagence.fr/paris-jerome-notin-pres-de-6-tpe-pme-sur-10-ne-sauraient-toujours-pas-evaluer-les-consequences-dune-cyberattaque/)  
-*Source : presseagence.fr | Publication : 2026-12-06*
+## [Sécurité des applications mobiles, pourquoi elle compte et quoi vérifier - Pasquale Pillitteri](https://pasqualepillitteri.it/fr/news/39875/securite-des-applications-mobiles-pourquoi-elle-compte-et-quoi)  
+*Source : pasqualepillitteri.it | Publication : 2026-12-06*
 
-- PARIS : Jérôme NOTIN : « Près de 6 TPE-PME sur 10 ne saurai… Partager : PARIS : Jérôme NOTIN : « Près de 6 TPE-PME sur 10 ne sauraient toujours pas évaluer les conséquences d’une cyberattaque » Le baromètre Cybermalveillance.gouv.fr montre une prise de conscience des TPE face aux cyberattaques malgré un manque de préparation.
-- La transformation numérique des très petites et moyennes entreprises s’accompagne d’une exposition accrue aux menaces informatiques.
-- Les résultats de la 2ème édition du baromètre national de la maturité cyber des TPE-PME, menée par OpinionWay pour le dispositif gouvernemental avec le MEDEF, la CPME et l’U2P, dressent un panorama contrasté du tissu entrepreneurial français.
-- L’enquête a été réalisée auprès d’un échantillon représentatif de 588 entreprises de moins de 250 salariés.
+- Sécurité des applications mobiles, pourquoi elle compte et quoi vérifier Comment protéger une application mobile, les risques OWASP et les contrôles selon votre profil, avec le cas Tea et ses 72 000 images exposées.
+- 1.Qu'est-ce que la sécurité d'une application mobile ?.
+- - 2.Pourquoi les applications sont une cible - 3.Les familles de risques selon OWASP - 4.Si vous utilisez des applications, quoi vérifier - 5.Si vous achetez ou faites développer une application - 6.Si vous développez une application - Secrets et données sur l'appareil - Le réseau - Le pinning, avec ses pièges - Le serveur décide - SDK et dépendances - Protection du code et vie privée - Tests avant la mise en production - 7.Ce que ces contrôles ne font pas - 8.Les contrôles en bref - 9.Questions fréquentes sur la sécurité des applications - 10.Notez cet article - 11.Articles Connexes - 12.Recherchez-vous un Ingénieur Logiciel?.
+- - En juillet 2025, Tea, une application de rencontres qui demande à l'inscription un selfie et la photo d'une pièce d'identité, a confirmé un accès non autorisé à l'un de ses systèmes.
 
-## [<b>Cybercriminalité</b> : un individu déféré au parquet pour chantage, sextorsion et diffusion de ...](https://senego.com/cybercriminalite-un-individu-defere-au-parquet-pour-chantage-sextorsion-et-diffusion-de-donnees-intimes_2031895.html)  
-*Source : senego.com | Publication : 2026-12-06*
+## [Espresso dévoile PQSB, un Bitcoin à l'épreuve du quantique sans fork - Pasquale Pillitteri](https://pasqualepillitteri.it/fr/news/40017/pqsb-espresso-bitcoin-quantique-sans-fork)  
+*Source : pasqualepillitteri.it | Publication : 2026-12-06*
 
-- La Division spéciale de lutte contre la cybercriminalité (DSC) a procédé à l’interpellation et au déferrement au parquet d’un individu poursuivi pour plusieurs infractions, notamment association de malfaiteurs, diffusion de données à caractère personnel, diffamation, menaces, chantage, incitation à la débauche et tentative d’extorsion de fonds.
-- Selon le communiqué de la Police nationale, l’enquête a été ouverte à la suite du signalement d’une femme victime de harcèlement en ligne depuis mai 2025.
-- Le mis en cause aurait gagné sa confiance « sous couvert d’une fausse identité professionnelle et d’un prétexte commercial », avant d’exercer sur elle une pression constante pour obtenir des vidéos à caractère intime.
-- Une fois en possession des fichiers, il se serait livré à des actes de chantage, de menaces et de tentatives d’extorsion financière.
+- Espresso dévoile PQSB, un Bitcoin à l'épreuve du quantique sans fork PQSB, la méthode d'Espresso Systems, signe des transactions Bitcoin résistantes aux ordinateurs quantiques en 17 secondes sur un portable, sans fork.
+- Aucun audit indépendant pour l'instant.
+- Les plus lus Finance Cybersécurité Gemini Tech Automobile Open Source Échecs Applis Mobiles Infrastructure Agents IA Matériel et PC Économie & Business Big Tech Développement Logiciel Cloud et DevOps Benchmarks et Comparatifs IA en local Actualités IA & Tendances OpenAI Nvidia Droit & Réglementation Réseaux sociaux et plateformes UI/UX Design Jeux Vidéo Google Microsoft Robotique Claude Multi-Agents & Orchestration ChatGPT Anthropic Meta Tesla Outils IA & Avis Grok Amazon Apple Électronique IA chinoise Mistral Médecine.
 
-## [Anthropic et OpenAI affirment que leurs modèles d'IA ont détecté des failles cryptographiques](https://fr.finance.yahoo.com/actualites/anthropic-openai-affirment-modèles-d-184744344.html)  
-*Source : fr.finance.yahoo.com | Publication : 2026-12-05*
+## [<b>Cybersécurité</b> : 12 actualités majeures du 6 décembre 2026 (dont Bank of Ghana) - DCOD](https://dcod.ch/2026/12/06/cybersecurite-12-actualites-majeures-du-6-decembre-2026-dont-bank-of-ghana/)  
+*Source : dcod.ch | Publication : 2026-12-06*
 
-- Investing.com - Anthropic (NASDAQ:ANT) et OpenAI (NASDAQ:OAI) ont annoncé samedi que des chercheurs des deux entreprises, travaillant de manière indépendante, ont découvert des failles dans certains algorithmes cryptographiques protégeant les communications sur internet, lors de tests effectués sur des modèles d'IA non encore publiés.
-- Les deux entreprises ont publié un communiqué conjoint indiquant que ces failles « sont inhérentes aux fondements mathématiques et ont toujours existé », et qu'elles « n'affectent pas les normes post-quantiques du NIST et ne constituent pas une menace immédiate pour le grand public ».
-- Les deux laboratoires ont précisé qu'ils ont « rapidement signalé ces failles au gouvernement américain » et ont depuis travaillé en étroite collaboration avec lui, « notamment en concertation étroite sur ce qui devait être divulgué et à quel moment ».
-- Le communiqué ajoute : « Le gouvernement a fait référence à ces découvertes dans son annonce du 02/12. ».
+- Faits marquants de la semaine Huit grands acteurs technologiques américains, dont Apple, Google, Microsoft et OpenAI, appellent les organisations à basculer « au plus vite » vers le chiffrement post-quantique, dans une déclaration commune soutenant de nouvelles recommandations du gouvernement américain.
+- - La banque centrale du Ghana a plafonné temporairement les retraits en banque et via mobile money après des cyberattaques ayant perturbé les paiements numériques.
+- Les autorités évoquent des attaques « agent swarm » (plusieurs agents d’IA en parallèle), datées du 27 au 29 novembre.
+- - Le gouvernement britannique va interdire au secteur public et à d’autres opérateurs d’infrastructures critiques de payer des rançons.
 
-## [Des pirates auraient utilisé l'IA contre la CIA et le FBI - Clubic.com](https://www.clubic.com/actualite-642919-des-pirates-auraient-utilise-l-ia-contre-la-cia-et-le-fbi.html)  
-*Source : clubic.com | Publication : 2026-12-05*
+## [Israël accélère sa préparation à l'ère post-quantique - IsraJ - MediaJ](https://israj.media-j.com/article/76568/israel-accelere-sa-preparation-a-lere-post-quantique)  
+*Source : israj.media-j.com | Publication : 2026-12-06*
 
-- Des pirates liés à la Chine sont très probablement à l'origine de plusieurs intrusions récentes dans des réseaux utilisés par la CIA et le FBI, selon des responsables américains cités par le New York Times.
-- Ils se seraient servis d'Artex, un outil d'intelligence artificielle capable d'automatiser plusieurs étapes d'une cyberattaque.
-- La CIA et d'autres agences de renseignement américaines ont découvert récemment une intrusion dans un système non classifié.
-- Les agences l'utilisent pour analyser des informations publiques, ce que les services appellent le renseignement en sources ouvertes.
+- La Direction nationale israélienne de la cybersécurité a annoncé une accélération de la préparation du pays à l’ère post-quantique.
+- Les récentes avancées de l’intelligence artificielle dans la résolution de problèmes mathématiques complexes, sur lesquels reposent les systèmes de chiffrement actuels, pourraient précipiter l’apparition de nouvelles menaces.
+- Si aucune menace immédiate et généralisée n’a été identifiée, les autorités israéliennes estiment nécessaire d’accélérer la transition vers des technologies de chiffrement plus résistantes.
+- Le directeur de l’organisme, Yossi Karadi, mène actuellement une série d’évaluations afin d’élaborer un plan d’action immédiat pour les infrastructures critiques, les ministères et les organisations essentielles au fonctionnement du pays.
 
-## [<b>Cybercriminalité</b> : un individu interpellé et déféré pour chantage et extorsion, la Police ...](https://www.pressafrik.com/Cybercriminalite-un-individu-interpelle-et-defere-pour-chantage-et-extorsion-la-Police-nationale-appelle-a-la-vigilance_a315606.html)  
-*Source : pressafrik.com | Publication : 2026-12-05*
+## [le nombre de patients concernés par la cyberattaque du CHU de Bordeaux revu à la hausse - Actu](https://actu.fr/nouvelle-aquitaine/bordeaux_33063/c-est-du-jamais-vu-en-france-le-nombre-de-patients-concernes-par-la-cyberattaque-du-chu-de-bordeaux-revu-a-la-hausse-2_65123063.html)  
+*Source : actu.fr | Publication : 2026-12-06*
 
-- Réseau social Activités Membres (19) Connectez-vous S'inscrire Rapatriement depuis Dakhla : le MIAAESE annonce l’arrivée de 497 Sénégalais par deux convois d’autocars Liga : Le FC Barcelone surclasse le Celta Vigo et prend neuf points d'avance sur le Real Madrid Yoff : Guy Marius Sagna réclame la suspension des responsables de l’intervention ayant coûté la vie à Chérif D. États-Unis: l'auteur de la tuerie de la base de Fort Hood a été exécuté par un peloton de l'armée, une première depuis 1961 Cybercriminalité : un individu interpellé et déféré pour chantage et extorsion, la Police nationale appelle à la vigilance Manchester United-Coventry : après une journée noire, les Red Devils retrouvent le goût de la victoire De Ceuta à Bargny, combien de tragédies faudra-t-il encore ?.
-- Par Mamadou Diop « Decroix », ancien ministre du Commerce du Sénégal Premier League : Ibrahim Mbaye en héros, un but et une passe décisive pour offrir un nul à Aston Villa (3-3) Emigration irrégulière : 1 162 arrivées à El Hierro depuis le 1er décembre Partenariats politiques pour les échéances futures : L’APR reste ouverte (Par ABC) Politique Politique Procès Khalifa Sall Société Sport Dossiers Economie Afrique Monde People People People Mode Amour Videos Gallerie Publicité Cybercriminalité : un individu interpellé et déféré pour chantage et extorsion, la Police nationale appelle à la vigilance Accueil Envoyer à un ami Version imprimable Partager La Division spéciale de lutte contre la cybercriminalité (DSC) a interpellé et déféré au parquet un individu poursuivi pour « association de malfaiteurs et/ou complicité, diffusion de données à caractère personnel, diffamation, menaces, chantage, incitation à la débauche, tentative d’extorsion de fonds et atteinte à l’image et à l’honorabilité ».
-- Selon la Police nationale, l’enquête a été ouverte après le signalement d’une victime victime de harcèlement en ligne depuis mai 2025.
-- Sous couvert d’une fausse identité professionnelle et d’un prétexte commercial, le mis en cause avait gagné la confiance de la plaignante avant de la soumettre à une pression constante pour obtenir des vidéos à caractère intime.
-
-## [IA: Anthropic et OpenAI trouvent des failles dans la sécurité d'internet - Blick](https://www.blick.ch/fr/monde/ia-anthropic-et-openai-trouvent-des-failles-dans-la-securite-dinternet/g14n486)  
-*Source : blick.ch | Publication : 2026-12-05*
-
-- En bref OpenAI et Anthropic ont annoncé samedi avoir identifié des failles dans les protocoles de cryptographie actuels, sans signaler de menace immédiate pour le public.
-- Les deux entreprises collaborent avec le gouvernement américain pour gérer ces découvertes de manière responsable.
-- - La NSA aurait demandé à ces start-up de suspendre leurs recherches sur la cryptographie, ce qu'elles réfutent en continuant leurs tests.
-- Ces travaux concernent notamment les algorithmes post-quantiques pour contrer les futurs ordinateurs quantiques attendus vers 2035.
-
-## [Anthropic et OpenAI ont découvert des &quot;faiblesses&quot; dans la cryptographie, mais écartent une ...](https://fr.tradingview.com/news/afp:a0ef072661689:0/)  
-*Source : fr.tradingview.com | Publication : 2026-12-05*
-
-- Anthropic et OpenAI ont découvert des "faiblesses" dans la cryptographie, mais écartent une "menace immédiate" Les deux acteurs les plus avancés de l'intelligence artificielle (IA), OpenAI et Anthropic, ont indiqué conjointement samedi avoir identifié séparément des "faiblesses" dans les protocoles de cryptographie actuellement utilisés, mais ont écartent une "menace immédiate" pour le grand public.
-- Depuis une série de publications par les deux start-up montrant la résolution d'importants problèmes mathématiques, ces derniers mois, l'inquiétude grandit autour d'une possible déstabilisation des systèmes de chiffrement qui protègent données et communications en ligne.
-- Lundi, Anthropic a publié plusieurs travaux concernant la cryptographie, mais liés à la prochaine génération de protections, appelés algorithmes post-quantiques.
-- Ils sont destinés à empêcher les ordinateurs quantiques, beaucoup plus puissants que les machines actuelles mais pas attendus avant 2035, de casser les cadenas de chiffrement.
-
-## [Panique dans l'univers de la <b>cybersécurité</b> avec la découverte d'une faille - 19h30 - RTS](https://www.rts.ch/play/tv/19h30/video/panique-dans-lunivers-de-la-cybersecurite-avec-la-decouverte-dune-faille?urn=urn:rts:video:ceda8e1b-9e11-3144-a71b-90e0b639e782)  
-*Source : rts.ch | Publication : 2026-12-05*
-
-- Sauter le contenu Accueil Info et Société 19h30 Panique dans l'univers de la cybersécurité avec la découverte d'une faille.
-- Plus tard Page de l’émission 19h30 Derniers épisodes Les tendances Télécharger l’app Play RTS sur smartphone S'abonner à nos newsletters Paramètres de personnalisation Aide Contact et suggestions Audio et podcast Charte de confidentialité Gérer les paramètres relatifs aux cookies RTS Radio Télevision Suisse, succursale de la Société suisse de radiodiffusion et télévision.
-- Play Suisse.
-
-## [Les Européens renforcent leur sanctions contre la flotte fantôme russe - 19h30 - Play RTS](https://www.rts.ch/play/tv/19h30/video/les-europeens-renforcent-leur-sanctions-contre-la-flotte-fantome-russe?urn=urn:rts:video:019f6a9d-cead-32ab-989c-a5648933e38c)  
-*Source : rts.ch | Publication : 2026-12-05*
-
-- Sauter le contenu Accueil Info et Société 19h30 Les Européens renforcent leur sanctions contre la flotte fantôme russe.
-- Plus tard Page de l’émission 19h30 Derniers épisodes Les tendances Télécharger l’app Play RTS sur smartphone S'abonner à nos newsletters Paramètres de personnalisation Aide Contact et suggestions Audio et podcast Charte de confidentialité Gérer les paramètres relatifs aux cookies RTS Radio Télevision Suisse, succursale de la Société suisse de radiodiffusion et télévision.
-- Play Suisse.
-
-## [Piratage lié à l'IA : les grandes banques canadiennes se veulent rassurantes](https://ici.radio-canada.ca/article/info/2305273/piratage-ia-banques-canadiennes-cybersecurite)  
-*Source : ici.radio-canada.ca | Publication : 2026-12-05*
-
-- Piratage assisté par l’IA : les grandes banques canadiennes se veulent rassurantes Les grandes banques canadiennes affirment renforcer leur cybersécurité.
-- (Photos d'archives) Photo : CBC Radio-Canada - Les grandes banques canadiennes tentent de rassurer leurs clients face à la récente vague d'attaques informatiques visant des gouvernements et des entreprises, en vantant la solidité de leur cybersécurité.
-- L’IA rehausse les enjeux en matière de cybersécurité, et nous avons l'intention de garder une longueur d'avance , a déclaré jeudi Harry Culham, PDG de la CIBC, lors de la conférence téléphonique trimestrielle de la banque.
-- Nous renforçons nos défenses, modernisons nos capacités et maintenons une gouvernance rigoureuse afin de préserver la confiance qui est le fondement de notre activité : Dave McKay, PDG de la Banque Royale, a tenu des propos similaires.
-
-## [Les responsables de la <b>cybersécurité</b> cartographient l'évolution vers une défense pilotée ...](https://news.lavx.hu/fr/article/les-responsables-de-la-cybersecurite-cartographient-l-evolution-vers-une-defense-pilotee-par-l-ia-dans-un-nouveau-rapport-sectoriel)  
-*Source : news.lavx.hu | Publication : 2026-12-05*
-
-- Un article de Hacker News passe en revue dix entreprises qui s’attaquent à la sécurité des identités, à la gouvernance de l’IA agentique, à la vérification formelle et à la protection du cloud, alors que les attaquants exploitent les identifiants et que les systèmes autonomes élargissent la surface d’attaque.
-- L’industrie de la cybersécurité se réorganise autour d’une nouvelle réalité : les attaquants évoluent à la vitesse de l’IA, les identités ont remplacé les périmètres comme cible principale, et des agents autonomes opèrent désormais au sein des environnements d’entreprise, où ils ont accès aux données et peuvent agir.
-- Un rapport publié jeudi par The Hacker News décrit la manière dont dix entreprises réagissent dans les domaines de la vérification formelle, des opérations de sécurité, de la gouvernance des identités, de la sécurité de l’IA agentique, de la détection des menaces et de la protection du cloud.
-- Le rapport paraît alors que les organisations déploient des agents IA capables d’accéder aux systèmes, d’interagir avec des applications et d’exécuter des tâches sans supervision humaine directe.
-
-## [<b>Cybersécurité</b> : l'État débloque 200 millions d'euros pour l'IA et la souveraineté numérique](https://www.sophianet.com/article/cybersecurite-etat-200-millions-euros-ia-souverainete-numerique)  
-*Source : sophianet.com | Publication : 2026-12-05*
-
-- Cybersécurité : l'État débloque 200 millions d'euros pour l'IA et la souveraineté numérique Présenté par le Premier ministre, le plan de renforcement de la cybersécurité consacre 130 millions d'euros à l'intelligence artificielle et 70 millions à la filière française.
-- Deux premiers appels à projets sont déjà ouverts.
-- Face à la multiplication des cyberattaques, le Premier ministre a présenté un plan gouvernemental de renforcement de la cybersécurité, dans le prolongement de la Stratégie nationale de cybersécurité 2026-2030.
-- Le plan poursuit trois objectifs : mieux protéger les données des Français et les systèmes d'information de l'État, sécuriser les services essentiels et la résilience de l'économie, et investir dans les capacités technologiques et industrielles dont dépend la souveraineté numérique.
-
-## [Anthropic et OpenAI confirment des failles dans la cryptographie d'Internet](https://pasqualepillitteri.it/fr/news/39652/anthropic-openai-failles-cryptographie-internet)  
-*Source : pasqualepillitteri.it | Publication : 2026-12-05*
-
-- Anthropic et OpenAI confirment des failles dans la cryptographie d'Internet Anthropic et OpenAI ont découvert des faiblesses dans la cryptographie en testant des modèles inédits.
-- Ce qui est dit, ce qui est tu, l'échéance 2027.
-- 1.Que dit le communiqué commun d'Anthropic et OpenAI ?.
-- - 2.Quels systèmes sont menacés ?.
-
-## [Les présidentiables passent l'oral de l'IA : fulgurances, bons mots et grosses bêtises](https://actu.orange.fr/politique/les-presidentiables-passent-l-oral-de-l-ia-fulgurances-bons-mots-et-grosses-betises-l-express-CNT000002udrs4.html)  
-*Source : actu.orange.fr | Publication : 2026-12-05*
-
-- Les présidentiables passent l'oral de l'IA : fulgurances, bons mots et grosses bêtises © Les candidats à l’élection présidentielle (de gauche à droite) Marine Le Pen (Rassemblement national), Bruno Retailleau (Les Républicains), Gabriel Attal (Renaissance), Edouard Philippe (Horizons) et Raphaël Glucksmann (Place Publique) participent à un débat sur l’intelligence artificielle lors du sommet Adopt AI au Grand Palais à Paris, le vendredi 4 décembre 2026.
-- Tech.
-- Marine Le Pen cite Draghi, Gabriel Attal multiplie les questions pièges, Bruno Retailleau alerte sur la cyber.
-- Le grand débat présidentiel sur l’IA a réservé de bonnes surprises.
-
-## [Anthropic et OpenAI accélèrent la migration post-quantique après des découvertes liées à l'IA](https://www.unite.ai/fr/anthropic-and-openai-move-up-post-quantum-migration-after-ai-discoveries/)  
-*Source : unite.ai | Publication : 2026-12-05*
-
-- Cybersécurité Anthropic et OpenAI accélèrent la migration post-quantique après des découvertes liées à l’IA Ajouter Unite.AI à vos sources préférées sur GooglePoints clésAnthropic et OpenAI avancent la migration post-quantique à la première moitié de 2027… Voir plus Anthropic et OpenAI avancent la migration post-quantique à la première moitié de 2027 après que des modèles non publiés ont exposé des faiblesses cryptographiques.
-- - Les entreprises ont gardé secrètes leurs méthodes et leurs calendriers tout en exhortant à une adoption plus rapide de normes fondées sur des mathématiques différentes.
-- - Les évaluations publiques ne voient aucun danger immédiat généralisé, mais la NSA avertit que des données chiffrées sont déjà collectées pour être déchiffrées plus tard.
-- - Dans une déclaration commune publiée le 5 décembre 2026, Anthropic et OpenAI ont indiqué que des chercheurs testant des modèles non encore commercialisés avaient découvert indépendamment des faiblesses dans certains systèmes cryptographiques qui protègent Internet.
-
-## [Des pirates liés à la Chine auraient utilisé l'IA pour s'introduire dans des agences US](https://fr.timesofisrael.com/des-pirates-lies-a-la-chine-auraient-utilise-lia-pour-sintroduire-dans-des-agences-us/amp/)  
-*Source : fr.timesofisrael.com | Publication : 2026-12-05*
-
-- Les responsables occidentaux et les entreprises de cybersécurité accusent régulièrement les pirates chinois d'être à l'origine de vastes campagnes de.
-
-## [Panique dans le monde de la <b>cybersécurité</b> | Décrypteurs - YouTube](https://www.youtube.com/watch?v=A7j4geNMLxI)  
-*Source : youtube.com | Publication : 2026-12-05*
-
-- About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC.
-
-## [Vers une «apocalypse numérique» ? Tout comprendre à la cryptographie postquantique ... - CNews](https://www.cnews.fr/vie-numerique/2026-12-05/vers-une-apocalypse-numerique-tout-comprendre-la-cryptographie)  
-*Source : cnews.fr | Publication : 2026-12-05*
-
-- Les autorités américaines ont appelé cette semaine à moderniser rapidement les systèmes de chiffrements face aux craintes alimentées par les travaux sur les ordinateurs quantiques.
-- Un sujet que les Etats doivent prendre très au sérieux.
-- L’essor fulgurant de l’intelligence artificielle engendre nombre de préoccupations nouvelles en matière de cybersécurité, lesquelles se font particulièrement ressentir dans le monde de la cryptographie.
-- Ces inquiétudes ont pris un tournant alarmant ces derniers jours, avec la publication simultanée d’avertissements publics émis par des entreprises d’intelligence artificielle et d’agences de sécurité.
-
-## [Cette faille Linux est passée inaperçue pendant 20 ans, voici ce qu'elle permet aux pirates](https://www.phonandroid.com/cette-faille-linux-est-passee-inapercue-pendant-20-ans-voici-ce-quelle-permet-aux-pirates.html)  
-*Source : phonandroid.com | Publication : 2026-12-05*
-
-- Cette faille Linux est passée inaperçue pendant 20 ans, voici ce qu’elle permet aux pirates Des chercheurs en cybersécurité viennent de découvrir une faille critique touchant Linux.
-- Vieille de plus de 20 ans, celle-ci permettrait à des pirates de contourner les protections des pare-feu pour accéder à certains systèmes.
-- Avec plus d’un milliard d’utilisateurs dans le monde, Windows est sans aucun doute le système d’exploitation le plus populaire du marché.
-- Toutefois, celui-ci n’est pas parfait, loin de là.
+- La hausse de la valeur des données médicales en fait la nouvelle cible privilégiée des hackers.
+- C’est ce que nous explique Mohammed Boumediane, expert en cybersécurité offensive et en cryptologie, alors qu’une cyberattaque d’ampleur inédite en France a ciblé le CHU de Bordeaux dimanche 22 novembre 2026.
+- Mais d’où vient leur valeur ? «.
+- C’est vendu et revendu » « Cette donnée de santé, elle coûte très très cher.
