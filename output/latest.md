@@ -1,145 +1,157 @@
-# Résumés – 2026-12-08
+# Résumés – 2026-12-09
 
 
-## [Des hackers liés à la Chine soupçonnés d'être responsables du piratage de la CIA, du FBI ...](https://www.bfmtv.com/tech/cybersecurite/des-hackers-lies-a-la-chine-soupconnes-d-etre-responsables-du-piratage-de-la-cia-du-fbi-et-d-autres-reseaux-americains-sensibles_AN-202612080031.html)  
-*Source : bfmtv.com | Publication : 2026-12-08*
+## [Des outils avancés d'intelligence artificielle ont permis d'attaquer Infomaniak - Le Temps](https://www.letemps.ch/cyber/cybersecurite/des-outils-avances-d-intelligence-artificielle-ont-permis-d-attaquer-infomaniak)  
+*Source : letemps.ch | Publication : 2026-12-08*
 
-- Des hackers liés à la Chine soupçonnés d'être responsables du piratage de la CIA, du FBI et d'autres réseaux américains sensibles FBI, CIA.
-- En novembre, plusieurs agences et départements américains ont été victimes d'intrusions informatiques.
-- Et après quelques semaines d'enquêtes, les États-Unis semblent avoir trouvé le coupable: la Chine, d'après le New York Times.
-- Alors que des responsables américains soupçonnaient déjà des hackers affiliés à Pékin d'être à l'origine de l'attaque contre la CIA et d'autres agences de renseignement, ils en sont désormais davantage convaincus.
+- Ce n’est plus une menace lointaine, mais la réalité.
+- L’intelligence artificielle (IA) est de plus en plus utilisée pour mener des cyberattaques, et Infomaniak vient d’en faire l’expérience.
+- La semaine passée, la firme genevoise concédait un incident de sécurité.
+- Samedi, elle annonçait que la veille, soit le 4 décembre, ses «systèmes de sécurité ont détecté un téléchargement non autorisé portant sur une partie des copies de sauvegarde des bases de données de sites web de clients».
 
-## [Nestlé enquête sur un incident de <b>cybersécurité</b> présumé - Zonebourse](https://ch.zonebourse.com/actualite-bourse/nestle-enquete-sur-un-incident-de-cybersecurite-presume-ce7851d3d189f320)  
-*Source : ch.zonebourse.com | Publication : 2026-12-08*
+## [Congo-Brazzaville : la <b>cybersécurité</b> comme défi pour garantir la souveraineté numérique](http://french.xinhuanet.com/20261209/955d95d7612e4a219ec51dc88a3f0752/c.html)  
+*Source : french.xinhuanet.com | Publication : 2026-12-08*
 
-- Nestlé a mandaté des experts externes afin d'examiner des « indices » d'un incident de cybersécurité , a rapporté Reuters lundi, citant un.
+- BRAZZAVILLE, 8 décembre (Xinhua) -- Le Premier ministre congolais Anatole Collinet Makosso a ouvert mardi la première édition de la "Congo Cybersecurity Week", qui vise à mobiliser les acteurs des secteurs public et privé ainsi que les citoyens autour des enjeux de la cybersécurité, afin de mieux prévenir les cyberattaques et de protéger l'espace numérique national.
+- Organisée à l'initiative de l'Agence nationale de sécurité des systèmes d'information (ANSSI), cette rencontre a pour thème "Sensibilisation à la cybersécurité : comprendre le cadre juridique, se conformer aux exigences pour mieux se protéger face aux cybermenaces".
+- Elle vise à sensibiliser les entreprises, les entrepreneurs, les institutions et les étudiants aux risques numériques et aux bonnes pratiques en matière de sécurité informatique.
+- Les participants aborderont notamment la confiance numérique comme fondement de la transformation numérique de l'administration publique, la sécurisation des paiements mobiles et numériques au Congo, ainsi que le renforcement de la coopération entre les pouvoirs publics, les institutions financières et les opérateurs dans la lutte contre la fraude.
 
-## [Côte d'Ivoire – <b>Cybercriminalité</b> : 29 personnes interpellées avec le concours du FBI](https://www.ouestaf.com/cote-divoire-cybercriminalite-29-personnes-interpellees-avec-le-concours-du-fbi/)  
-*Source : ouestaf.com | Publication : 2026-12-08*
-
-- Au total, 29 personnes soupçonnées d’implication dans des activités de cybercriminalité et de sextorsion ont été interpellées depuis août 2026 en Côte d’Ivoire, selon un communiqué du Procureur national financier près le Pôle pénal économique et financier (PPEF), publié le lundi 7 décembre.
-- Ce bilan fait suite à une nouvelle opération menée samedi 5 décembre dans la commune d’Abobo, à Abidjan, qui a permis l’arrestation de 17 personnes.
-- Parmi les personnes interpellées figure un buraliste, propriétaire d’un cybercafé, recherché depuis longtemps.
-- L’opération fait suite à plusieurs plaintes et dénonciations enregistrées depuis juillet 2026 par le Parquet, notamment de victimes étrangères, particulièrement américaines, ciblées par des cybercriminels opérant depuis la Côte d’Ivoire.
-
-## [La diplomatie américaine reconnaît une faille de <b>cybersécurité</b> dans un outil de paiement](https://www.lefigaro.fr/international/la-diplomatie-americaine-reconnait-une-faille-de-cybersecurite-dans-un-outil-de-paiement-20261208)  
-*Source : lefigaro.fr | Publication : 2026-12-08*
-
-- La diplomatie américaine reconnaît une faille de cybersécurité dans un outil de paiement Selon NBC News, la plateforme piratée permet aux diplomates et fonctionnaires américains en poste à l’étranger de régler leurs loyers, frais de scolarité et autres dépenses courantes.
-- Passer la publicité Passer la publicitéLe département d'État des États-Unis a confirmé lundi l'existence d'une faille de cybersécurité, après des informations de NBC News selon lesquelles l'outil de paiement utilisé par les diplomates et fonctionnaires américains postés à l'étranger avait été piraté.
-- «Des activités potentiellement inappropriées ont été identifiées», a reconnu dans une déclaration à l'AFP un porte-parole du département d'État, ajoutant avoir «pris des mesures proactives pour protéger les informations sensibles».
-- «Le département renforce activement la cybersécurité de l'ensemble de notre écosystème technologique grâce à l'identification et à la correction rapides des vulnérabilités, ainsi qu'à un renforcement de la surveillance et de la segmentation», d'après ce communiqué.
-
-## [9 postes en <b>cybersécurité</b>, immobilier et finance à pourvoir chez Groupe BCP à Casablanca](https://www.dreamjob.ma/emploi/9-postes-en-cybersecurite-immobilier-et-finance-a-pourvoir-chez-groupe-bcp-a-casablanca/)  
-*Source : dreamjob.ma | Publication : 2026-12-08*
-
-- Le Groupe BCP (Banque Centrale Populaire) recrute 9 profils à Casablanca: 6 postes confirmés en cybersécurité , continuité informatique et.
-
-## [TeamViewer bloque des connexions par précaution : une faille critique en cause](https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/)  
-*Source : it-connect.fr | Publication : 2026-12-08*
-
-- TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique Une faille de sécurité critique a été découverte dans les clients TeamViewer : elle permettrait d'exécuter du code à distance sur une machine, sans compte ni action de l'utilisateur.
-- Par précaution, l'éditeur va jusqu'à bloquer, depuis ses serveurs, une partie des connexions vers les appareils vulnérables.
-- Voici comment vous protéger de cette faille estampillée CVE-2026-125690.
-- Le 7 décembre 2026, TeamViewer a publié un bulletin de sécurité à propos de la CVE-2026-125690, une vulnérabilité présente dans les clients TeamViewer et signalée à l'éditeur via son programme de bug bounty.
-
-## [Message de la SM/CEMD : Renforcer la responsabilisation en matière de <b>cybersécurité</b> ...](https://www.canada.ca/fr/ministere-defense-nationale/feuille-derable/defense/2026/12/message-de-la-sm-cemd.html)  
-*Source : canada.ca | Publication : 2026-12-08*
-
-- Message de la SM/CEMD : Renforcer la responsabilisation en matière de cybersécurité dans l’ensemble de la Défense Le 7 décembre 2026 - Nouvelles de la Défense Temps de lecture estimé – 1:49 La capacité de la Défense à s’acquitter de sa mission repose de plus en plus sur l’utilisation de capacités numériques sécuritaires, résilientes, interopérables et défendables.
-- Qu’il s’agisse d’appuyer les opérations militaires ou de faciliter le travail quotidien, les systèmes numériques, les données et les réseaux sont essentiels au fonctionnement de l’Équipe de la Défense.
-- D’ailleurs, l’environnement des cybermenaces continue de se complexifier.
-- Le récent incident de cybersécurité qui a touché les sites Web de recrutement de la Défense nous rappelle à quel point nous dépendons de services numériques sécurisés et résilients.
-
-## [Des dizaines d'arrestations et de condamnations pour &quot;sextorsion&quot; en Côte d'Ivoire et au Nigeria](https://actu.orange.fr/societe/high-tech/des-dizaines-d-arrestations-et-de-condamnations-pour-quot-sextorsion-quot-en-cote-d-ivoire-et-au-nigeria-CNT000002ueJKe.html)  
+## [Anthropic bride son IA face aux craintes pour le chiffrement sur internet - Orange Actu](https://actu.orange.fr/economie/anthropic-bride-son-ia-face-aux-craintes-pour-le-chiffrement-sur-internet-CNT000002uffUc.html)  
 *Source : actu.orange.fr | Publication : 2026-12-08*
 
-- Des dizaines d'arrestations et de condamnations pour "sextorsion" en Côte d'Ivoire et au Nigeria © ISSOUF SANOGO, AFP - Une trentaine de personnes ont été arrêtées en Côte d'Ivoire dans le cadre de la lutte contre la "sextorsion", le chantage sexuel en ligne suivi d'extorsion Des dizaines de personnes ont été arrêtées et condamnées ces derniers mois en Côte d'Ivoire et au Nigeria, pour des faits de "sextorsion", du chantage sexuel en ligne suivi d'extorsion, qui a dans certains cas entraîné la mort de mineurs américains, a annoncé lundi l'ambassade américaine à Abidjan.
-- La Côte d'Ivoire et le Nigeria sont connus pour être des foyers en Afrique de l'ouest de cyberescrocs qui soutirent par divers moyens de l'argent à des internautes, souvent occidentaux.
-- Les enquêtes ont été menées par les autorités des deux pays, en collaboration avec le FBI (Federal Bureau of Investigation, police fédérale américaine), les faits concernant notamment des victimes américaines.
-- Dans un communiqué, l'ambassade américaine précise que ces individus condamnés ou arrêtés ont ciblé "des milliers de victimes, dont des mineurs, aux États-Unis, au Canada, au Royaume-Uni, en France, en Espagne et en Italie".
+- Anthropic bride son IA face aux craintes pour le chiffrement sur internet © Kirill KUDRYAVTSEV, AFP - La start-up américaine d'intelligence artificielle Anthropic a bloqué l'usage de ses modèles Claude pour chercher de nouvelles failles dans le chiffrement La start-up américaine d'intelligence artificielle (IA) Anthropic a bloqué mardi l'usage de ses modèles Claude pour chercher de nouvelles failles dans le chiffrement, ce cadenas mathématique qui protège paiements, messageries et mots de passe.
+- La nouvelle règle interdit d'utiliser l'IA d'Anthropic pour "résoudre les problèmes mathématiques" dont dépend la sécurité du chiffrement, domaine dans lequel les modèles de pointe ont effectué des avancées majeures depuis quelques semaines.
+- Elle vaut pour "tous les clients", y compris les spécialistes de la cybersécurité accrédités par l'entreprise, et des filtres automatiques la font respecter sur ses modèles les plus puissants (Opus, Fable et Mythos), a précisé Anthropic sur son site.
+- L'annonce intervient trois jours après qu'Anthropic et OpenAI ont confirmé avoir découvert des "faiblesses" dans les protocoles de cryptographie actuellement utilisés, tout en écartant toute "menace immédiate" pour le grand public.
 
-## [Côte d'Ivoire : 29 personnes arrêtées dans une affaire de <b>cybercriminalité</b> et de sextorsion ...](https://news.abidjan.net/articles/750313/cote-divoire-29-personnes-arretees-dans-une-affaire-de-cybercriminalite-et-de-sextorsion-en-collaboration-avec-le-fbi)  
-*Source : news.abidjan.net | Publication : 2026-12-08*
+## [FamilyWall : 14,3 millions de parents et leurs enfants menacés par un <b>ransomware</b>](https://www.cyberattaque.org/familywall-143-millions-de-parents-et-leurs-enfants-revendiques/)  
+*Source : cyberattaque.org | Publication : 2026-12-08*
 
-- Une opération policière menée dans la commune d’Abobo, ce samedi, a permis l’interpellation de 17 personnes soupçonnées d’appartenir à un réseau de cybercriminalité et de sextorsion.
-- Cette intervention porte à 29 le nombre de personnes arrêtées depuis août 2026 dans le cadre de la lutte contre ces infractions, selon un communiqué du Procureur national financier près le Pôle pénal économique et financier (PPEF), publié le lundi 7 décembre 2026.
-- Parmi les personnes interpellées figure un buraliste réputé, propriétaire d’un cybercafé et recherché depuis longtemps.
-- Cette opération fait suite à plusieurs plaintes et dénonciations enregistrées depuis juillet 2026 par le Parquet.
+- L’application française FamilyWall, spécialisée dans l’organisation de la vie familiale, est visée par une revendication de cyberattaque ce mardi 8 décembre 2026.
+- Le groupe cybercriminel Kotik affirme avoir dérobé les données de plus de 14,3 millions d’utilisateurs.
+- Les premiers échantillons diffusés contiennent des informations particulièrement sensibles, notamment des adresses de domicile, des dates de naissance et des références à des photographies personnelles, y compris de mineurs.
+- Fondée en 2011 par Nicolas Frattaroli et Eric Vieillevigne, FamilyWall est une application française permettant aux familles de centraliser leur quotidien : agendas partagés, messagerie privée, albums photo, documents personnels, gestion du budget ou encore géolocalisation en temps réel des enfants et des proches.
 
-## [200 millions d'euros » pour la <b>cybersécurité</b> : on connaît enfin les grandes lignes du plan de l'Etat](https://www.zdnet.fr/actualites/200-millions-deuros-pour-la-cybersecurite-on-connait-enfin-les-grandes-lignes-du-plan-de-letat-509316.htm?utm_campaign=Nonli&utm_content=zdnet.fr&utm_source=Facebook_Nonli&utm_medium=Social)  
-*Source : zdnet.fr | Publication : 2026-12-07*
+## [&quot;La Martinique ne va pas être à l'abri&quot;...Face à des entreprises à la traîne et des attaques qui ...](https://la1ere.franceinfo.fr/martinique/la-martinique-ne-va-pas-etre-a-l-abri-face-a-des-entreprises-a-la-traine-et-des-attaques-qui-se-multiplient-un-expert-en-cybersecurite-lance-l-alerte-1764428.html)  
+*Source : la1ere.franceinfo.fr | Publication : 2026-12-08*
 
-- « 200 millions d’euros » en plus pour la cybersécurité française.
-- Depuis le mois de mai dernier, après le piratage de l’Agence nationale des titres sécurisés (ANTS), le Premier ministre Sébastien Lecornu martèle ce chiffre.
-- Il l’a encore rappelé il y a quelques semaines, à l’occasion d’une nouvelle conférence de presse.
-- Vendredi dernier, plusieurs mois après la première annonce, le gouvernement a enfin commencer à détailler la ventilation de ce gros chèque.
+- C'est la dernière cyberattaque en date, La BRED a été victime d'un vol de données.
+- "Selon les dernières informations que j'ai, ça concerne uniquement les virements instantanés pour certains clients" annonce David Touche, expert en cybersécurité.
+- Il tire la sonnette d'alarme : "Tout le monde va y passer.
+- C'est triste à dire.
 
-## [<b>Cybersécurité</b> : l'OTAN prend «très au sérieux» les menaces liées à l'IA, assure le chef de l'Alliance](https://www.qub.ca/article/cybersecurite-l-otan-prend-tres-au-serieux-les-menaces-liees-a-l-ia-assure-le-chef-de-l-alliance-1833055832)  
-*Source : qub.ca | Publication : 2026-12-07*
+## [Après OpenAI et Anthropic, des acteurs chinois de l'IA contraints de repousser la sortie de ... - BFM](https://www.bfmtv.com/tech/intelligence-artificielle/apres-open-ai-et-anthropic-des-acteurs-chinois-de-l-ia-contraints-de-repousser-la-sortie-de-modeles-d-ia-de-pointe-ils-pourraient-eux-aussi-menacer-la-securite-d-internet_AD-202612080518.html)  
+*Source : bfmtv.com | Publication : 2026-12-08*
 
-- L’OTAN prend « très au sérieux » les menaces posées par l’intelligence artificielle pour la sécurité des systèmes cryptés, a affirmé lundi son secrétaire général Mark Rutte. «.
-- Pour nous, l’IA est partout, elle est cruciale et nous devons garder une longueur d’avance », a déclaré le responsable à Bruxelles devant des médias, dont l’AFP, ajoutant que les craintes soulevées ces derniers jours par les progrès fulgurants de l’IA « constituent un argument supplémentaire pour nous assurer que nous gardons une longueur d’avance ». «.
-- Il y a toujours ce principe de garder l’humain dans la boucle, afin de garantir que nous conservions le contrôle de l’ensemble », a-t-il souligné.
-- L’agence américaine de renseignement (NSA) a appelé mercredi les organisations à migrer rapidement vers des technologies de chiffrement résistantes aux futurs ordinateurs quantiques, des machines bien plus puissantes que les ordinateurs actuels.
+- Après OpenAI et Anthropic, des acteurs chinois de l'IA contraints de repousser la sortie de modèles d'IA de pointe: ils pourraient, eux aussi, menacer la sécurité d'internet La start-up chinoise MiniMax a reporté la publication des paramètres de son dernier modèle d'intelligence artificielle par crainte de le voir utilisé pour compromettre des systèmes de chiffrement qui protègent l'internet, a indiqué lundi un responsable au quotidien South China Morning Post.
+- Jeudi, une autre entreprise chinoise de pointe, Deepseek, avait indiqué envisager de ne pas publier les paramètres de ses modèles les plus avancés, évoquant les risques de cyberattaques, d'attaques biologiques, de manipulation du public et de perte de contrôle.
+- Certaines capacités restreintes Il s'agit d'une évolution significative, l'écosystème de l'IA chinoise ayant été bâti sur la philosophie des modèles ouverts (open-weight ou open-source), c'est-à-dire accessibles gratuitement, téléchargeables et modifiables.
+- Ce positionnement était en rupture avec celui des grands acteurs américains du secteur, dont les modèles les plus performants sont fermés, c'est-à-dire sans indications sur leur calibrage et sans possibilité de modification.
 
-## [<b>Cybersécurité</b> : l'OTAN prend «très au sérieux» les menaces liées à l'IA, assure le chef de l'Alliance](https://www.tvanouvelles.ca/2026/12/07/cybersecurite--lotan-prend-tres-au-serieux-les-menaces-liees-a-lia-assure-le-chef-de-lalliance)  
-*Source : tvanouvelles.ca | Publication : 2026-12-07*
+## [« Eviter un Tchernobyl solaire » : la <b>cybersécurité</b> devient un enjeu majeur pour le secteur ...](https://www.pv-magazine.fr/2026/12/08/eviter-un-tchernobyl-solaire-la-cybersecurite-devient-un-enjeu-majeur-pour-le-secteur-photovoltaique/)  
+*Source : pv-magazine.fr | Publication : 2026-12-08*
 
-- L'OTAN prend «au sérieux» les menaces posées par l'intelligence artificielle pour la sécurité des systèmes cryptés.
+- « Eviter un Tchernobyl solaire » : la cybersécurité devient un enjeu majeur pour le secteur photovoltaïque L’industrie solaire doit se préparer à une nouvelle génération de cybermenaces.
+- Les attaques reposant sur l’intelligence artificielle (IA), les rançongiciels et les tensions géopolitiques pourraient en effet mettre à rude épreuve la sécurité des installations photovoltaïques dès 2027.
+- Lors de la pv magazine Week Europe 2026, plusieurs experts ont appelé le secteur à prendre la mesure de ces risques et à renforcer ses dispositifs de protection.
+- Ils préconisent notamment de mieux sécuriser les accès à distance et d’investir davantage dans la protection des infrastructures, afin d’éviter qu’une attaque majeure ne compromette la confiance du public dans les énergies renouvelables.
 
-## [L'IRCC indique qu'une cyberattaque a entraîné la fuite des données de 18000 personnes](https://lactualite.com/actualites/lircc-indique-quune-cyberattaque-a-entraine-la-fuite-des-donnees-de-18000-personnes/)  
-*Source : lactualite.com | Publication : 2026-12-07*
+## [Les cryptomonnaies encore secouées par les développements de l'IA et les ordinateurs quantiques](https://www.lorientlejour.com/article/1557034/les-cryptomonnaies-encore-secouees-par-les-developpements-de-lia-et-les-ordinateurs-quantiques.html)  
+*Source : lorientlejour.com | Publication : 2026-12-08*
 
-- OTTAWA — Le service de l’immigration confirme qu’un incident de cybersécurité a entraîné la compromission des données personnelles d’environ 18 000 personnes.
-- Il précise que les personnes concernées, titulaires d’une carte d’accès d’Immigration, Réfugiés et Citoyenneté Canada (IRCC), ont été informées.
-- L’incident a été rapporté pour la première fois vendredi par CBC News et le ministère l’a confirmé aujourd’hui dans une réponse envoyée par courriel.
-- Le ministère collabore avec le Centre canadien pour la cybersécurité et les forces de l’ordre pour enquêter sur cet incident et a indiqué ne pas être en mesure de fournir davantage de détails.
+- Le bitcoin a perdu jusqu’à 30 % depuis jeudi, avant de remonter, mais reste sous les 50 000 dollars.
+- À l’origine de cette chute, une crainte : que l’IA, ou à terme les ordinateurs quantiques, parviennent à déjouer le chiffrement qui protège nos données, nos communications et les cryptomonnaies.
+- Les avertissements et les rumeurs en ce sens se sont multipliés ces derniers jours, faisant planer des doutes sur la sécurité des banques, des messageries et des blockchains, ces registres numériques de transactions sur lesquels reposent les cryptomonnaies.
+- Mercredi, l’agence américaine de renseignement NSA a appelé les organisations à migrer rapidement vers des technologies de chiffrement résistantes aux futurs ordinateurs quantiques, bien plus puissants que les machines actuelles.
 
-## [Com Network : 5 repères sur la fuite de données en Région Sud - Infos Tourisme](https://infostourisme.com/cybersecurite/com-network/2026/)  
-*Source : infostourisme.com | Publication : 2026-12-07*
+## [Reid Hoffman appelle les labos d'IA à renforcer la <b>cybersécurité</b> - Brief IA](https://www.briefia.fr/article/reid-hoffman-appelle-les-labos-d-ia-a-renforcer-la-cybersecurite)  
+*Source : briefia.fr | Publication : 2026-12-08*
 
-- Com Network, prestataire du dispositif de tablettes numériques des lycéens, a subi une cyberattaque ayant entraîné une fuite de données personnelles, selon la Région Sud.
-- Informée le 1er décembre 2026, la collectivité a publié un communiqué le lendemain.
-- Elle y indique que les tablettes et Atrium ne sont pas touchés, tandis que le périmètre des données divulguées reste à établir.
-- Pour les professionnels du tourisme, ce dossier appelle surtout une réflexion sur la sécurité des services externalisés.
+- Reid Hoffman, cofondateur de LinkedIn, appelle les grands laboratoires d'IA à consacrer du calcul à la défense informatique, alors qu'il prévoit une forte aggravation des menaces l'année prochaine.
+- Intervenant lundi au Fortune Brainstorm AI, à San Francisco, il affirme en percevoir les premiers signes et estime que les protections d'Internet pourraient être mises à l'épreuve.
+- La NSA réclame un chiffrement modernisé La National Security Agency, Apple, Google et d'autres groupes technologiques ont demandé, la semaine dernière, aux organisations de passer à de nouvelles normes cryptographiques.
+- Leur avertissement porte sur les capacités croissantes de l'IA en mathématiques complexes, qui pourraient affecter les protections des infrastructures en ligne.
 
-## [Marc-Olivier Boisset : « En cyber, le grade ne dispense pas de retourner apprendre](https://incyber.org/article/marc-olivier-boisset-en-cyber-le-grade-ne-dispense-pas-de-retourner-apprendre/)  
-*Source : incyber.org | Publication : 2026-12-07*
+## [IA et sécurité : des risques qui transcendent les frontières | LeMagIT](https://www.lemagit.fr/actualites/366655778/IA-et-securite-des-risques-qui-transcendent-les-frontieres)  
+*Source : lemagit.fr | Publication : 2026-12-08*
 
-- Accueil - Cybersécurité - Marc-Olivier Boisset : « En cyber, le grade ne dispense pas de retourner apprendre » - Marc-Olivier Boisset : « En cyber, le grade ne dispense pas de retourner apprendre » Lieutenant-colonel à l’état-major des armées, docteur en études politiques de l’EHESS, Marc-Oxlivier Boisset enseigne notamment à Hexagone et à l’EPITA.
-- Son sujet : la cybersécurité, mais aussi les décisions que l’on prend lorsque les informations sont incomplètes et que le temps manque.
-- Il défend une idée simple : continuer à se former fait partie du métier.
-- À condition d’accepter d’y consacrer du temps et de remettre quelques certitudes au travail.
+- Who is Danny - stock.adobe.com IA et sécurité : des risques qui transcendent les frontières L'Inesia structure l'analyse des risques de l'IA avancée pour la sécurité nationale.
+- Les modèles de frontière accélèrent les attaques automatisées et révèlent des failles internes.
+- La journée « Évaluation et sécurité de l’IA » vient de se tenir.
+- L'occasion pour l'Institut national pour l'évaluation et la sécurité de l'intelligence artificielle (Enisia) de présenter ses premiers travaux sur les risques des systèmes d'IA avancés, couvrant la cybersécurité, les agents IA, les risques menaces NRBC-E et la manipulation de l'information.
 
-## [Un groupe de hackers revendique une cyberattaque contre Nestlé et exige une rançon de ...](https://www.lesoir.be/787179/article/2026-12-07/un-groupe-de-hackers-revendique-une-cyberattaque-contre-nestle-et-exige-une)  
-*Source : lesoir.be | Publication : 2026-12-07*
+## [<b>Cybersécurité</b> : l'ACPR prépare le secteur financier aux capacités de l'IA avancée | Zoom Invest](https://zoominvest.fr/actualites/cybersecurite-lacpr-prepare-le-secteur-financier-aux-capacites-de-lia-avancee/jzcl907azvhstfynr98nfl2n)  
+*Source : zoominvest.fr | Publication : 2026-12-08*
 
-- Nestlé dit enquêter sur un incident de cybersécurité après des revendications d'un groupe de hackers qui affirme avoir volé 51 gigaoctets de.
+- Cybersécurité : l’ACPR prépare le secteur financier aux capacités de l’IA avancée Les modèles d’intelligence artificielle les plus avancés transforment la cybersécurité des établissements financiers.
+- Ils peuvent accélérer l’analyse du code, la détection des vulnérabilités et la réponse aux incidents, particulièrement lorsqu’ils complètent les dispositifs existants sous supervision humaine.
+- Ces capacités bénéficient toutefois aussi aux attaquants.
+- L’IA peut faciliter la découverte de failles et automatiser des attaques complexes.
 
-## [Nestlé enquête sur une cyberattaque : des pirates réclament 80 millions de dollars de ...](https://www.ouest-france.fr/societe/cyberattaque/nestle-enquete-sur-une-cyberattaque-des-pirates-reclament-80-millions-de-dollars-de-rancon-a-la-multinationale-c111d0bc-f273-11f1-bc2f-c3f38f7e51a5)  
-*Source : ouest-france.fr | Publication : 2026-12-07*
+## [Nestlé visé par une cyberattaque, les pirates réclameraient 80 millions de dollars](https://www.boursier.com/actualites/economie/nestle-vise-par-une-cyberattaque-les-pirates-reclameraient-80-millions-de-dollars-55646.html)  
+*Source : boursier.com | Publication : 2026-12-08*
 
-- cybersécurité ». «.
-- Nous avons fait appel à des experts externes en cybersécurité qui travaillent avec nos équipes afin d'en déterminer la nature.
+- Le géant suisse de l'agroalimentaire enquête sur un possible incident de cybersécurité.
+- (Boursier.com) — Nestlé pourrait être la cible d'une.
 
-## [Nestlé enquête sur une éventuelle attaque par <b>ransomware</b>, demande de 80 millions de dollars](https://fr.qz.com/nestle-ransomware-attack-emperador-80-million-demand-120726)  
-*Source : fr.qz.com | Publication : 2026-12-07*
+## [« Il est essentiel d'accélérer la transition vers le post-quantique » : informatique ... - Sud Ouest](https://www.sudouest.fr/sciences-et-technologie/il-est-essentiel-d-accelerer-la-transition-vers-le-post-quantique-informatique-cybersecurite-et-ia-un-chercheur-bordelais-decrypte-les-enjeux-31788893.php)  
+*Source : sudouest.fr | Publication : 2026-12-08*
 
-- Nestlé enquête sur un possible incident de cybersécurité après que des hackers ont exigé une rançon de 80 millions de dollars, selon Bloomberg.
-- Des hackers menacent de divulguer des données internes à moins que le fabricant alimentaire suisse ne paie en Bitcoin ou Monero, tandis que Nestlé rapporte aucune incidence opérationnelle.
-- Nestlé enquête sur un possible incident de cybersécurité après que des hackers ont exigé une rançon de 80 millions de dollars, selon Bloomberg.
-- Les hackers ont menacé de divulguer les données internes de Nestlé à moins que la rançon ne soit payée en Bitcoin ou Monero, selon Bloomberg.
+- La course est lancée pour arriver à concevoir un ordinateur quantique puissant, qui pourrait amener à des avancées spectaculaires dans la recherche.
+- Le chercheur en informatique et mathématiques Stéphane Dartois nous explique les enjeux et le contexte autour de l’intelligence artificielle Physicien de formation, Stéphane Dartois est chercheur en informatique et mathématiques.
+- Il a rejoint l’Université de Bordeaux avec une chaire de professeur junior au Laboratoire bordelais de recherche en informatique (LaBRI).
+- Pour « Sud Ouest », il décrypte les principes, les défis et la réalité de l’informatique quantique.
 
-## [L'agence canadienne de <b>cybersécurité</b> avait averti Thomson Reuters d'une éventuelle ...](https://fr.tradingview.com/news/reuters.com,2026:newsml_L8N47I1ZZ:0/)  
-*Source : fr.tradingview.com | Publication : 2026-12-07*
+## [<b>Cybersécurité</b> bancaire dans l'UMOA : Quelle autorité pour le RSSI, quelle protection pour le client](https://www.sikafinance.com/marches/cybersecurite-bancaire-dans-lumoa-quelle-autorite-pour-le-rssi-quelle-protection-pour-le-client-_66218)  
+*Source : sikafinance.com | Publication : 2026-12-08*
 
-- Actualités/Reuters/L'agence canadienne de cybersécurité avait averti Thomson Reuters d'une éventuelle cyberattaque chinoise en 2024L'agence canadienne de cybersécurité avait averti Thomson Reuters d'une éventuelle cyberattaque chinoise en 2024Lire l'article completObtenez un accès illimité aux articles de Reuters et à toutes les autres sources d'actualités sur TradingView.Continuer à lire.
+- Par Gaëlle Koanda, CISA, CISM, CCA — Experte en cybersécurité* Le 29 novembre 2026, la Banque du Ghana confirmait que des cyberattaques avaient visé plusieurs secteurs de son économie, dont des acteurs du système financier.
+- Certains services bancaires et de paiement numérique avaient connu des perturbations.
+- Deux jours plus tard, la Commission Bancaire de l'Union Monétaire Ouest Africaine (UMOA) adoptait une circulaire qui précise la place de la cybersécurité dans la gouvernance des établissements financiers.
+- Ces événements rappellent combien la question est concrète en Afrique de l'Ouest.
 
-## [AWS, Microsoft et Google renforcent la <b>cybersécurité</b> par l'IA - Brief IA](https://www.briefia.fr/article/aws-microsoft-et-google-renforcent-la-cybersecurite-par-l-ia)  
-*Source : briefia.fr | Publication : 2026-12-07*
+## [Interview avec Reda Cherqaoui : «La <b>cybersécurité</b> des équipements militaires est aussi ...](https://lopinion.ma/fr/actu-maroc/interview-avec-reda-cherqaoui--la-cybersecurite-des-equipements-militaires-est-aussi-cruciale-que-leurs-performances_a65430?articleId=bd46e381-3be0-4a7e-9b4b-acc5a38cf070)  
+*Source : lopinion.ma | Publication : 2026-12-08*
 
-- AWS, Microsoft et Google ont présenté de nouvelles capacités de défense automatisée, dont trois fonctions en avant-première pour AWS Continuum et Microsoft Perception, dont la disponibilité générale a été annoncée le 17 novembre.
-- Leurs offres couvrent aussi la protection des agents IA des entreprises.
-- Mais la délégation des modifications à ces outils rencontre encore des réticences.
-- Les équipes hésitent à déléguer les modifications Environ 100 praticiens de la sécurité ont été interrogés de façon informelle par Mark Ehr, analyste principal de recherche chez 451 Research, branche de S&P Global.
+- Actu Maroc Interview avec Reda Cherqaoui : «La cybersécurité des équipements militaires est aussi cruciale que leurs performances» Face à la montée en puissance de l’IA et de la cyberdéfense dans la nouvelle stratégie de défense marocaine, le fondateur de Polymorpho, Reda Cherqaoui, alerte sur la dépendance logicielle et plaide pour une souveraineté fondée sur la maîtrise des codes, des données et de la R&D locale.
+- Par Safaa KSAANI mardi 8 décembre 20267 min de lecture Fonctionnalité audio bientôt disponible Actu Maroc Maroc - Israël : Comment la coopération militaire a changé de dimension il y a 12h|4 min de lecture Actu Maroc Défense : le clin d'œil du Maroc à l’industrie britannique il y a 18h|2 min de lecture International Plaidoirie pour une pause dans le développement de l’IA il y a 1j|1 min de lecture Actu Maroc Sommet “Adopt AI” à Paris : Rahhou présente la stratégie et l’offre du Maroc en matière d’Intelligence artificielle il y a 2j|3 min de lecture Actu Maroc Défense : l'armée nigériane veut approfondir sa coopération militaire avec le Maroc contre le terrorisme il y a 5j|3 min de lecture International Guerre en Ukraine : Le conflit risque-t-il de s’étendre à d’autres pays ?.
+- il y a 6j|3 min de lecture Newsletter Restez informé des dernières actualités et des articles exclusifs.
+
+## [Face à la multiplication des attaques, le plan de la filière cyber française pour peser sur la ...](https://www.lesechos.fr/tech-medias/hightech/face-a-la-multiplication-des-attaques-le-plan-de-la-filiere-cyber-francaise-pour-peser-sur-la-presidentielle-2266836)  
+*Source : lesechos.fr | Publication : 2026-12-08*
+
+- La cybersécurité s'impose comme un enjeu clé pour le prochain quinquennat.
+- (Photo iStock).
+- Les acteurs français du numérique appellent à un sursaut.
+
+## [Un nouveau venu dans le monde des <b>ransomwares</b> revendique des piratages chez trois ...](https://health-isac.org/fr/Un-nouveau-venu-dans-le-domaine-des-ransomwares-revendique-des-piratages-chez-3-géants-pharmaceutiques./)  
+*Source : health-isac.org | Publication : 2026-12-08*
+
+- Un nouveau venu dans le monde des ransomwares revendique des piratages chez trois géants pharmaceutiques.
+- Inception menace de divulguer des données de patients volées à Roche, AstraZeneca et AbbVie Citations extraites de Health-ISAC Menaces croissantes, défense collaborative Les conséquences potentielles des cyberattaques contre les fabricants de produits pharmaceutiques vont bien au-delà du vol de données et englobent des risques liés à la sécurité des patients et à la disponibilité des médicaments essentiels. «.
+- La cybersécurité dans l'industrie pharmaceutique ne se limite pas à la protection des systèmes informatiques, elle concerne également la protection des patients, la fiabilité de la science et la continuité de la production de médicaments », a déclaré Errol Weiss, responsable de la sécurité au Centre d'analyse et de partage des informations sur la santé. «.
+- La sécurité parfaite n'existe pas, mais une meilleure résilience est tout à fait possible.
+
+## [<b>Cybersécurité</b> : stop ou encore après l'impressionnant rallye ? - Trends-Tendances](https://trends.levif.be/bourse/cybersecurite-stop-ou-encore-apres-limpressionnant-rallye-bourse/)  
+*Source : trends.levif.be | Publication : 2026-12-08*
+
+- Cybersécurité : stop ou encore après l'impressionnant rallye ?.
+- · L&G ISE Cyber Security GO UCITS ETF USD Acc.
+- ETF.
+
+## [<b>Cybersécurité</b> : un nécessaire changement de paradigme - Le Figaro](https://www.lefigaro.fr/economie/cybersecurite-un-necessaire-changement-de-paradigme-20261208)  
+*Source : lefigaro.fr | Publication : 2026-12-08*
+
+- Cybersécurité : un nécessaire changement de paradigme Explosion du nombre de failles, outils de détection qui s’accumulent, intelligence artificielle qui accélère la découverte comme l’exploitation des vulnérabilités : il est devenu impossible pour les équipes de sécurité de traiter l’ensemble des menaces en s’appuyant sur les méthodes traditionnelles.
+- Pour Pierre Samson, cofondateur et CRO d’Hackuity, la réponse tient dans une nouvelle approche, le Vulnerability Operations Center, un VOC qui complète le SOC et fait de la prévention un levier de performance.
+- Comment décririez-vous aujourd’hui l’état de la menace cyber ?.
+- Pierre Samson : « Les risques cyber et leurs conséquences sont désormais bien connus des grands groupes comme des ETI, qui intègrent cette problématique à leurs stratégies et déploient des équipes dédiées lorsque les ressources le permettent.
+
+## [La générosité citoyenne à l'épreuve des dérives de la <b>cybercriminalité</b> - Le Quotidien d'Oran](https://lequotidien-oran.dz/analyse/la-generosite-citoyenne-a-l-epreuve-des-derives-de-la-cybercriminalite)  
+*Source : lequotidien-oran.dz | Publication : 2026-12-08*
+
+- La générosité citoyenne à l’épreuve des dérives de la cybercriminalité !.
+- À l’heure où les réseaux sociaux occupent une place grandissante dans les échanges et les relations humaines, la solidarité a trouvé dans le numérique un nouvel.
+- En quelques clics, un appel à l’aide peut toucher des milliers de personnes, mobiliser des citoyens et permettre de réunir des fonds pour sauver une vie ou soulager une famille en difficulté.
+- Cette capacité de mobilisation témoigne de la générosité et de l’attachement des Algériens aux valeurs d’entraide et de fraternité.
