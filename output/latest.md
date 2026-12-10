@@ -1,157 +1,157 @@
-# Résumés – 2026-12-09
+# Résumés – 2026-12-10
 
 
-## [Des outils avancés d'intelligence artificielle ont permis d'attaquer Infomaniak - Le Temps](https://www.letemps.ch/cyber/cybersecurite/des-outils-avances-d-intelligence-artificielle-ont-permis-d-attaquer-infomaniak)  
-*Source : letemps.ch | Publication : 2026-12-08*
+## [<b>Cybersécurité</b> : mise en demeure du ministère de l'Action et des Comptes publics par la CNIL](https://www.leclubdesjuristes.com/en-bref/cybersecurite-mise-en-demeure-du-ministere-de-laction-et-des-comptes-publics-par-la-cnil-18978/)  
+*Source : leclubdesjuristes.com | Publication : 2026-12-10*
 
-- Ce n’est plus une menace lointaine, mais la réalité.
-- L’intelligence artificielle (IA) est de plus en plus utilisée pour mener des cyberattaques, et Infomaniak vient d’en faire l’expérience.
-- La semaine passée, la firme genevoise concédait un incident de sécurité.
-- Samedi, elle annonçait que la veille, soit le 4 décembre, ses «systèmes de sécurité ont détecté un téléchargement non autorisé portant sur une partie des copies de sauvegarde des bases de données de sites web de clients».
+- Cybersécurité : mise en demeure du ministère de l’Action et des Comptes publics par la CNIL Publié le | Modifié le Ce jeudi 10 décembre, la Commission nationale de l’informatique et des libertés (CNIL) a annoncé la mise en demeure du ministère de l’Action et des Comptes publics.
+- Cet été, la direction générale des finances publiques (DGFIP), rattachée au ministère de l’Action et des Comptes publics, a subi deux violations de données concernant l’application « e-contacts », qui lui permet d’échanger avec les contribuables, et le serveur professionnel des données cadastrales.
+- Les données fiscales et cadastrales de plus d’un million de particuliers et professionnels ont été dérobées.
+- Plusieurs contrôles effectués par la CNIL, ont révélé de nombreux manquements du ministère de l’Action et des Comptes publics à son obligation de sécurité au regard du règlement général sur la protection des données (dit RGPD) et à la politique de sécurité des systèmes d’information de l’État.
 
-## [Congo-Brazzaville : la <b>cybersécurité</b> comme défi pour garantir la souveraineté numérique](http://french.xinhuanet.com/20261209/955d95d7612e4a219ec51dc88a3f0752/c.html)  
-*Source : french.xinhuanet.com | Publication : 2026-12-08*
+## [Eviden, le champion européen de la <b>cybersécurité</b> souveraine à l'ère de l'IA et du post-quantique](https://www.challenges.fr/partenaires/eviden-le-champion-europeen-de-la-cybersecurite-souveraine-a-lere-de-lia-et-du-post-quantique_647314)  
+*Source : challenges.fr | Publication : 2026-12-10*
 
-- BRAZZAVILLE, 8 décembre (Xinhua) -- Le Premier ministre congolais Anatole Collinet Makosso a ouvert mardi la première édition de la "Congo Cybersecurity Week", qui vise à mobiliser les acteurs des secteurs public et privé ainsi que les citoyens autour des enjeux de la cybersécurité, afin de mieux prévenir les cyberattaques et de protéger l'espace numérique national.
-- Organisée à l'initiative de l'Agence nationale de sécurité des systèmes d'information (ANSSI), cette rencontre a pour thème "Sensibilisation à la cybersécurité : comprendre le cadre juridique, se conformer aux exigences pour mieux se protéger face aux cybermenaces".
-- Elle vise à sensibiliser les entreprises, les entrepreneurs, les institutions et les étudiants aux risques numériques et aux bonnes pratiques en matière de sécurité informatique.
-- Les participants aborderont notamment la confiance numérique comme fondement de la transformation numérique de l'administration publique, la sécurisation des paiements mobiles et numériques au Congo, ainsi que le renforcement de la coopération entre les pouvoirs publics, les institutions financières et les opérateurs dans la lutte contre la fraude.
+- Eviden, le champion européen de la cybersécurité souveraine à l’ère de l’IA et du post-quantique Branche technologique du groupe Atos réunissant près de deux mille collaborateurs dont cinq cents experts dédiés aux produits de cybersécurité, Eviden s’impose comme un acteur incontournable de la protection des infrastructures et des actifs les plus sensibles en Europe.
+- Portée par une double implantation majeure en France et en Allemagne, la division dirigée par Antoine Grenier déploie une approche souveraine de bout en bout, conjuguant gestion des identités, contrôle des accès et chiffrement de pointe pour anticiper les révolutions de l'intelligence artificielle et de l'informatique quantique.
+- Une protection de bout en bout ancrée dans la souveraineté européenne Face à l'essor du cloud et à la disparition des frontières traditionnelles des systèmes d'information, la sécurité numérique ne peut plus se limiter à ériger de simples remparts périphériques.
+- Eviden répond à cette mutation en maîtrisant l'intégralité de la chaîne de confiance : l'identité numérique cryptographique, la gestion dynamique des accès en temps réel et le chiffrement des données dans tous leurs états, y compris lorsqu'elles sont exploitées par des applications d'intelligence artificielle dans le cloud.
 
-## [Anthropic bride son IA face aux craintes pour le chiffrement sur internet - Orange Actu](https://actu.orange.fr/economie/anthropic-bride-son-ia-face-aux-craintes-pour-le-chiffrement-sur-internet-CNT000002uffUc.html)  
-*Source : actu.orange.fr | Publication : 2026-12-08*
+## [<b>Cybersécurité</b>. Piratage du fisc : la Cnil met Bercy en demeure de sécuriser ses fichiers](https://www.leprogres.fr/faits-divers-justice/2026/12/10/piratage-du-fisc-la-cnil-met-bercy-en-demeure-de-securiser-ses-fichiers)  
+*Source : leprogres.fr | Publication : 2026-12-10*
 
-- Anthropic bride son IA face aux craintes pour le chiffrement sur internet © Kirill KUDRYAVTSEV, AFP - La start-up américaine d'intelligence artificielle Anthropic a bloqué l'usage de ses modèles Claude pour chercher de nouvelles failles dans le chiffrement La start-up américaine d'intelligence artificielle (IA) Anthropic a bloqué mardi l'usage de ses modèles Claude pour chercher de nouvelles failles dans le chiffrement, ce cadenas mathématique qui protège paiements, messageries et mots de passe.
-- La nouvelle règle interdit d'utiliser l'IA d'Anthropic pour "résoudre les problèmes mathématiques" dont dépend la sécurité du chiffrement, domaine dans lequel les modèles de pointe ont effectué des avancées majeures depuis quelques semaines.
-- Elle vaut pour "tous les clients", y compris les spécialistes de la cybersécurité accrédités par l'entreprise, et des filtres automatiques la font respecter sur ses modèles les plus puissants (Opus, Fable et Mythos), a précisé Anthropic sur son site.
-- L'annonce intervient trois jours après qu'Anthropic et OpenAI ont confirmé avoir découvert des "faiblesses" dans les protocoles de cryptographie actuellement utilisés, tout en écartant toute "menace immédiate" pour le grand public.
+- Cybersécurité Piratage du fisc : la Cnil met Bercy en demeure de sécuriser ses fichiers Les investigations du gendarme de la protection des données personnelles ont révélé de « nombreux manquements du ministère à son obligation de sécurité ».
+- La Cnil a annoncé ce jeudi avoir mis en demeure le ministère de l’Action et des Comptes publics de sécuriser ses fichiers, après deux intrusions durant l’été 2026 ayant entraîné le vol de données fiscales et cadastrales de plus d’un million de particuliers et de professionnels.
+- Les investigations du gendarme de la protection des données personnelles ont révélé de « nombreux manquements du ministère à son obligation de sécurité », au regard du règlement général sur la protection des données (RGPD) et des règles de sécurité des systèmes d’information de l’État.
+- Les intrusions ont touché une application, baptisée « e-contacts », permettant à la Direction générale des finances publiques (DGFIP) d’échanger avec les contribuables, ainsi qu’un serveur de données cadastrales.
 
-## [FamilyWall : 14,3 millions de parents et leurs enfants menacés par un <b>ransomware</b>](https://www.cyberattaque.org/familywall-143-millions-de-parents-et-leurs-enfants-revendiques/)  
-*Source : cyberattaque.org | Publication : 2026-12-08*
+## [<b>Cybersécurité</b>. Piratage du fisc : la Cnil met Bercy en demeure de sécuriser ses fichiers](https://www.lejsl.com/faits-divers-justice/2026/12/10/piratage-du-fisc-la-cnil-met-bercy-en-demeure-de-securiser-ses-fichiers)  
+*Source : lejsl.com | Publication : 2026-12-10*
 
-- L’application française FamilyWall, spécialisée dans l’organisation de la vie familiale, est visée par une revendication de cyberattaque ce mardi 8 décembre 2026.
-- Le groupe cybercriminel Kotik affirme avoir dérobé les données de plus de 14,3 millions d’utilisateurs.
-- Les premiers échantillons diffusés contiennent des informations particulièrement sensibles, notamment des adresses de domicile, des dates de naissance et des références à des photographies personnelles, y compris de mineurs.
-- Fondée en 2011 par Nicolas Frattaroli et Eric Vieillevigne, FamilyWall est une application française permettant aux familles de centraliser leur quotidien : agendas partagés, messagerie privée, albums photo, documents personnels, gestion du budget ou encore géolocalisation en temps réel des enfants et des proches.
+- Cybersécurité Piratage du fisc : la Cnil met Bercy en demeure de sécuriser ses fichiers Les investigations du gendarme de la protection des données personnelles ont révélé de « nombreux manquements du ministère à son obligation de sécurité ».
+- La Cnil a annoncé ce jeudi avoir mis en demeure le ministère de l’Action et des Comptes publics de sécuriser ses fichiers, après deux intrusions durant l’été 2026 ayant entraîné le vol de données fiscales et cadastrales de plus d’un million de particuliers et de professionnels.
+- Les investigations du gendarme de la protection des données personnelles ont révélé de « nombreux manquements du ministère à son obligation de sécurité », au regard du règlement général sur la protection des données (RGPD) et des règles de sécurité des systèmes d’information de l’État.
+- Les intrusions ont touché une application, baptisée « e-contacts », permettant à la Direction générale des finances publiques (DGFIP) d’échanger avec les contribuables, ainsi qu’un serveur de données cadastrales.
 
-## [&quot;La Martinique ne va pas être à l'abri&quot;...Face à des entreprises à la traîne et des attaques qui ...](https://la1ere.franceinfo.fr/martinique/la-martinique-ne-va-pas-etre-a-l-abri-face-a-des-entreprises-a-la-traine-et-des-attaques-qui-se-multiplient-un-expert-en-cybersecurite-lance-l-alerte-1764428.html)  
-*Source : la1ere.franceinfo.fr | Publication : 2026-12-08*
+## [Fuite de données : la Cnil met en demeure le ministère de l'Action et des Comptes publics pour](https://www.liberation.fr/economie/economie-numerique/fuite-de-donnees-la-cnil-met-en-demeure-le-ministere-de-laction-et-des-comptes-publics-pour-manquements-20261210_7TAMXXLM5JBNJM3QGHI62M7EYQ/)  
+*Source : liberation.fr | Publication : 2026-12-10*
 
-- C'est la dernière cyberattaque en date, La BRED a été victime d'un vol de données.
-- "Selon les dernières informations que j'ai, ça concerne uniquement les virements instantanés pour certains clients" annonce David Touche, expert en cybersécurité.
-- Il tire la sonnette d'alarme : "Tout le monde va y passer.
-- C'est triste à dire.
+- Impôts Cybersécurité.
+- Dans la même rubrique.
+- Réprimande.
+- Fuite de données : la Cnil met en demeure le ministère de l'Action et des Comptes publics.
 
-## [Après OpenAI et Anthropic, des acteurs chinois de l'IA contraints de repousser la sortie de ... - BFM](https://www.bfmtv.com/tech/intelligence-artificielle/apres-open-ai-et-anthropic-des-acteurs-chinois-de-l-ia-contraints-de-repousser-la-sortie-de-modeles-d-ia-de-pointe-ils-pourraient-eux-aussi-menacer-la-securite-d-internet_AD-202612080518.html)  
-*Source : bfmtv.com | Publication : 2026-12-08*
+## [Piratage du fisc : Bercy mis en demeure par la Cnil pour des &quot;manquements&quot; en matière ... - TF1 Info](https://www.tf1info.fr/societe/piratage-du-fisc-bercy-mis-en-demeure-par-la-cnil-pour-des-manquements-en-matiere-de-cybersecurite-2481063.html)  
+*Source : tf1info.fr | Publication : 2026-12-10*
 
-- Après OpenAI et Anthropic, des acteurs chinois de l'IA contraints de repousser la sortie de modèles d'IA de pointe: ils pourraient, eux aussi, menacer la sécurité d'internet La start-up chinoise MiniMax a reporté la publication des paramètres de son dernier modèle d'intelligence artificielle par crainte de le voir utilisé pour compromettre des systèmes de chiffrement qui protègent l'internet, a indiqué lundi un responsable au quotidien South China Morning Post.
-- Jeudi, une autre entreprise chinoise de pointe, Deepseek, avait indiqué envisager de ne pas publier les paramètres de ses modèles les plus avancés, évoquant les risques de cyberattaques, d'attaques biologiques, de manipulation du public et de perte de contrôle.
-- Certaines capacités restreintes Il s'agit d'une évolution significative, l'écosystème de l'IA chinoise ayant été bâti sur la philosophie des modèles ouverts (open-weight ou open-source), c'est-à-dire accessibles gratuitement, téléchargeables et modifiables.
-- Ce positionnement était en rupture avec celui des grands acteurs américains du secteur, dont les modèles les plus performants sont fermés, c'est-à-dire sans indications sur leur calibrage et sans possibilité de modification.
+- La Commission nationale de l'informatique et des libertés (Cnil) a mis en demeure la Direction générale des finances publiques après les piratages survenus au cours de l'été.
+- - La Cnil a estimé que des "manquements" concernant la protection des données des usagers.
+- - Elle exhorte les Finances publiques à mettre "en conformité" ses mesures de sécurité dans un délai de six mois.
+- - La Direction générale des Finances publiques rappelée à l'ordre.
 
-## [« Eviter un Tchernobyl solaire » : la <b>cybersécurité</b> devient un enjeu majeur pour le secteur ...](https://www.pv-magazine.fr/2026/12/08/eviter-un-tchernobyl-solaire-la-cybersecurite-devient-un-enjeu-majeur-pour-le-secteur-photovoltaique/)  
-*Source : pv-magazine.fr | Publication : 2026-12-08*
+## [G7 : Bilan du groupe de travail sur la <b>cybersécurité</b> sous la présidence de l'ANSSI](https://cyber.gouv.fr/actualites/g7-bilan-du-groupe-de-travail/)  
+*Source : cyber.gouv.fr | Publication : 2026-12-10*
 
-- « Eviter un Tchernobyl solaire » : la cybersécurité devient un enjeu majeur pour le secteur photovoltaïque L’industrie solaire doit se préparer à une nouvelle génération de cybermenaces.
-- Les attaques reposant sur l’intelligence artificielle (IA), les rançongiciels et les tensions géopolitiques pourraient en effet mettre à rude épreuve la sécurité des installations photovoltaïques dès 2027.
-- Lors de la pv magazine Week Europe 2026, plusieurs experts ont appelé le secteur à prendre la mesure de ces risques et à renforcer ses dispositifs de protection.
-- Ils préconisent notamment de mieux sécuriser les accès à distance et d’investir davantage dans la protection des infrastructures, afin d’éviter qu’une attaque majeure ne compromette la confiance du public dans les énergies renouvelables.
+- G7 : Bilan du groupe de travail sur la cybersécurité sous la présidence de l’ANSSI Publié le mercredi 9 décembre 2026 Le 3 décembre 2026, l’ANSSI a organisé une réunion plénière dans le cadre du groupe de travail du G7 sur la cybersécurité, à Paris.
+- Cette réunion de clôture a été l’occasion de faire le bilan de cette année de présidence française, mais également de passer le relais à la Cybersecurity and Infrastructure Security Agency (CISA), les États-Unis prenant la présidence du groupe le 1er janvier 2027.
+- Tout au long de l’année, les discussions qui se sont tenues entre les membres ont mis en lumière l’importance de la collaboration au niveau international pour se protéger des cybermenaces.
+- L’intensification de la menace et les transformations technologiques impliquent un travail commun pour renforcer la résilience des pays membres.
 
-## [Les cryptomonnaies encore secouées par les développements de l'IA et les ordinateurs quantiques](https://www.lorientlejour.com/article/1557034/les-cryptomonnaies-encore-secouees-par-les-developpements-de-lia-et-les-ordinateurs-quantiques.html)  
-*Source : lorientlejour.com | Publication : 2026-12-08*
+## [<b>Cybersécurité</b> : Israël domine le classement mondial des start-up les plus prometteuses](https://israj.media-j.com/article/76934/cybersecurite-israel-domine-le-classement-mondial-des-start-up-les-plus-prometteuses)  
+*Source : israj.media-j.com | Publication : 2026-12-10*
 
-- Le bitcoin a perdu jusqu’à 30 % depuis jeudi, avant de remonter, mais reste sous les 50 000 dollars.
-- À l’origine de cette chute, une crainte : que l’IA, ou à terme les ordinateurs quantiques, parviennent à déjouer le chiffrement qui protège nos données, nos communications et les cryptomonnaies.
-- Les avertissements et les rumeurs en ce sens se sont multipliés ces derniers jours, faisant planer des doutes sur la sécurité des banques, des messageries et des blockchains, ces registres numériques de transactions sur lesquels reposent les cryptomonnaies.
-- Mercredi, l’agence américaine de renseignement NSA a appelé les organisations à migrer rapidement vers des technologies de chiffrement résistantes aux futurs ordinateurs quantiques, bien plus puissants que les machines actuelles.
+- Six des sept start-up de cybersécurité les plus prometteuses sélectionnées par le média technologique américain The Information ont été fondées ou cofondées par des Israéliens.
+- Une performance qui illustre le poids de la Startup Nation dans un secteur en pleine mutation sous l'effet de l'intelligence artificielle.
+- En tête du classement figure Cylake, la nouvelle entreprise de Nir Zuk, qui avait fondé il y a une vingtaine d’années le géant Palo Alto Networks.
+- Sa nouvelle société affiche déjà une valorisation supérieure à 250 millions de dollars.
 
-## [Reid Hoffman appelle les labos d'IA à renforcer la <b>cybersécurité</b> - Brief IA](https://www.briefia.fr/article/reid-hoffman-appelle-les-labos-d-ia-a-renforcer-la-cybersecurite)  
-*Source : briefia.fr | Publication : 2026-12-08*
+## [Royaume-Uni: nouveau plan national contre les cyberattaques liées à l'IA et à l'Iran](https://m.youtube.com/shorts/bLxTXp6NzuM)  
+*Source : m.youtube.com | Publication : 2026-12-10*
 
-- Reid Hoffman, cofondateur de LinkedIn, appelle les grands laboratoires d'IA à consacrer du calcul à la défense informatique, alors qu'il prévoit une forte aggravation des menaces l'année prochaine.
-- Intervenant lundi au Fortune Brainstorm AI, à San Francisco, il affirme en percevoir les premiers signes et estime que les protections d'Internet pourraient être mises à l'épreuve.
-- La NSA réclame un chiffrement modernisé La National Security Agency, Apple, Google et d'autres groupes technologiques ont demandé, la semaine dernière, aux organisations de passer à de nouvelles normes cryptographiques.
-- Leur avertissement porte sur les capacités croissantes de l'IA en mathématiques complexes, qui pourraient affecter les protections des infrastructures en ligne.
+- About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC.
 
-## [IA et sécurité : des risques qui transcendent les frontières | LeMagIT](https://www.lemagit.fr/actualites/366655778/IA-et-securite-des-risques-qui-transcendent-les-frontieres)  
-*Source : lemagit.fr | Publication : 2026-12-08*
+## [Le Royaume-Uni lance un plan national de <b>cybersécurité</b> comprenant plus de 40 mesures ...](https://fr.businessam.be/le-royaume-uni-lance-un-plan-national-de-cybersecurite-comprenant-plus-de-40-mesures-contre-les-cyberattaques/)  
+*Source : fr.businessam.be | Publication : 2026-12-10*
 
-- Who is Danny - stock.adobe.com IA et sécurité : des risques qui transcendent les frontières L'Inesia structure l'analyse des risques de l'IA avancée pour la sécurité nationale.
-- Les modèles de frontière accélèrent les attaques automatisées et révèlent des failles internes.
-- La journée « Évaluation et sécurité de l’IA » vient de se tenir.
-- L'occasion pour l'Institut national pour l'évaluation et la sécurité de l'intelligence artificielle (Enisia) de présenter ses premiers travaux sur les risques des systèmes d'IA avancés, couvrant la cybersécurité, les agents IA, les risques menaces NRBC-E et la manipulation de l'information.
+- Principaux renseignements Le Royaume-Uni a mis en place le Plan d’action national contre la cybercriminalité afin de se protéger contre les cyberattaques orchestrées par l’IA.
+- - Les entités gérant des infrastructures critiques se voient désormais interdire de payer les rançons exigées par les pirates informatiques.
+- - Des investissements financiers massifs permettront de financer un nouveau « bouclier cyber » basé sur l’IA.
+- - Afin de faire face aux risques croissants liés à l’intelligence artificielle et aux cyberattaques provenant d’autres pays, le gouvernement britannique a mis en place le Plan d’action national sur la cybersécurité (NCAP).
 
-## [<b>Cybersécurité</b> : l'ACPR prépare le secteur financier aux capacités de l'IA avancée | Zoom Invest](https://zoominvest.fr/actualites/cybersecurite-lacpr-prepare-le-secteur-financier-aux-capacites-de-lia-avancee/jzcl907azvhstfynr98nfl2n)  
-*Source : zoominvest.fr | Publication : 2026-12-08*
+## [<b>Cybersécurité</b> : la CNIL met en demeure la direction générale des finances publiques (DGFIP)](https://cnil.fr/fr/mise-en-demeure-dgfip)  
+*Source : cnil.fr | Publication : 2026-12-10*
 
-- Cybersécurité : l’ACPR prépare le secteur financier aux capacités de l’IA avancée Les modèles d’intelligence artificielle les plus avancés transforment la cybersécurité des établissements financiers.
-- Ils peuvent accélérer l’analyse du code, la détection des vulnérabilités et la réponse aux incidents, particulièrement lorsqu’ils complètent les dispositifs existants sous supervision humaine.
-- Ces capacités bénéficient toutefois aussi aux attaquants.
-- L’IA peut faciliter la découverte de failles et automatiser des attaques complexes.
+- Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP) 10 décembre 2026 Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.
+- La direction générale des finances publiques (DGFIP), rattachée au ministère de l’action et des comptes publics, a subi deux violations de données durant l’été 2026 concernant l’application « e-contacts », qui lui permet d’échanger avec les contribuables, et le serveur professionnel des données cadastrales.
+- Les données fiscales et cadastrales de plus d’un million de particuliers et professionnels ont été dérobées à la suite de ces accès illégitimes au système d’information de la DGFIP.
+- Les contrôles effectués par la CNIL ont révélé de nombreux manquements du ministère à son obligation de sécurité au regard du règlement général sur la protection des données (RGPD), ainsi qu’à la politique de sécurité des systèmes d’information de l’Etat.
 
-## [Nestlé visé par une cyberattaque, les pirates réclameraient 80 millions de dollars](https://www.boursier.com/actualites/economie/nestle-vise-par-une-cyberattaque-les-pirates-reclameraient-80-millions-de-dollars-55646.html)  
-*Source : boursier.com | Publication : 2026-12-08*
+## [Nvidia désigne un fournisseur externe comme responsable du piratage de The Gentlemen - ITdaily](https://itdaily.fr/nouvelles/securite/nvidia-the-gentlemen-fuite-fournisseur/)  
+*Source : itdaily.fr | Publication : 2026-12-10*
 
-- Le géant suisse de l'agroalimentaire enquête sur un possible incident de cybersécurité.
-- (Boursier.com) — Nestlé pourrait être la cible d'une.
+- Selon Nvidia, les données publiées en ligne par le groupe de ransomware The Gentlemen proviennent en grande partie d’un fournisseur externe.
+- Le fabricant de puces ne voit aucun indice que des données de clients ou de membres du personnel aient été dérobées.
+- Nvidia a réagi mercredi à la fuite revendiquée par le groupe de ransomware The Gentlemen.
+- Selon l’entreprise, la majeure partie des informations de Nvidia que le groupe a publiées ces dernières semaines provient du réseau d’un fournisseur externe.
 
-## [« Il est essentiel d'accélérer la transition vers le post-quantique » : informatique ... - Sud Ouest](https://www.sudouest.fr/sciences-et-technologie/il-est-essentiel-d-accelerer-la-transition-vers-le-post-quantique-informatique-cybersecurite-et-ia-un-chercheur-bordelais-decrypte-les-enjeux-31788893.php)  
-*Source : sudouest.fr | Publication : 2026-12-08*
+## [<b>Cybersécurité</b>: les clés d'une montée en compétences réussie | Pix - Livestorm](https://app.livestorm.co/pix-1/comment-rendre-la-cybersecurite-accessible-a-toutes-et-a-tous?utm_source=pixpro)  
+*Source : app.livestorm.co | Publication : 2026-12-10*
 
-- La course est lancée pour arriver à concevoir un ordinateur quantique puissant, qui pourrait amener à des avancées spectaculaires dans la recherche.
-- Le chercheur en informatique et mathématiques Stéphane Dartois nous explique les enjeux et le contexte autour de l’intelligence artificielle Physicien de formation, Stéphane Dartois est chercheur en informatique et mathématiques.
-- Il a rejoint l’Université de Bordeaux avec une chaire de professeur junior au Laboratoire bordelais de recherche en informatique (LaBRI).
-- Pour « Sud Ouest », il décrypte les principes, les défis et la réalité de l’informatique quantique.
+- Cybersécurité: les clés d’une montée en compétences réussie À propos de cet événement Phishing facilité par l'IA, deepfakes, arnaques en ligne, usurpation d'identité… Les cybermenaces se multiplient et évoluent.
+- Face à ces nouveaux risques, développer les bons réflexes numériques est essentiel pour vos équipes.
+- Avec la directive européenne NIS2, la sensibilisation et la formation à la cybersécurité deviennent également des enjeux majeurs pour les organisations.
+- Mais comment passer d’une sensibilisation ponctuelle à une montée en compétences réelle et durable ?.
 
-## [<b>Cybersécurité</b> bancaire dans l'UMOA : Quelle autorité pour le RSSI, quelle protection pour le client](https://www.sikafinance.com/marches/cybersecurite-bancaire-dans-lumoa-quelle-autorite-pour-le-rssi-quelle-protection-pour-le-client-_66218)  
-*Source : sikafinance.com | Publication : 2026-12-08*
+## [AVIS D'EXPERT – <b>Cybersécurité</b> du secteur spatial : garder les pieds sur terre](https://www.solutions-numeriques.com/avis-dexpert-cybersecurite-du-secteur-spatial-garder-les-pieds-sur-terre/)  
+*Source : solutions-numeriques.com | Publication : 2026-12-10*
 
-- Par Gaëlle Koanda, CISA, CISM, CCA — Experte en cybersécurité* Le 29 novembre 2026, la Banque du Ghana confirmait que des cyberattaques avaient visé plusieurs secteurs de son économie, dont des acteurs du système financier.
-- Certains services bancaires et de paiement numérique avaient connu des perturbations.
-- Deux jours plus tard, la Commission Bancaire de l'Union Monétaire Ouest Africaine (UMOA) adoptait une circulaire qui précise la place de la cybersécurité dans la gouvernance des établissements financiers.
-- Ces événements rappellent combien la question est concrète en Afrique de l'Ouest.
+- L’Europe n’a jamais autant investi dans l’espace.
+- Mais pendant que les milliards s’engagent en orbite, la sécurité des stations sol, des réseaux de contrôle et des fournisseurs reste l’angle mort de la sécurité et de la souveraineté spatiales, raconte Raphaël Marichez, CSO France et Europe du Sud de Palo Alto Networks.
+- Viser les étoiles, les pieds sur terre : l’impératif pour assurer la cybersécurité du secteur spatial.
+- Le 24 février 2022, Allemagne.
 
-## [Interview avec Reda Cherqaoui : «La <b>cybersécurité</b> des équipements militaires est aussi ...](https://lopinion.ma/fr/actu-maroc/interview-avec-reda-cherqaoui--la-cybersecurite-des-equipements-militaires-est-aussi-cruciale-que-leurs-performances_a65430?articleId=bd46e381-3be0-4a7e-9b4b-acc5a38cf070)  
-*Source : lopinion.ma | Publication : 2026-12-08*
+## [Le cyber-risque est un risque pour l'économie démultiplié par l'IA ! En Bourse, la ... - Capital](https://www.capital.fr/entreprises-marches/le-cyber-risque-est-un-risque-pour-leconomie-demultiplie-par-lia-en-bourse-la-cybersecurite-a-du-potentiel-1532525)  
+*Source : capital.fr | Publication : 2026-12-10*
 
-- Actu Maroc Interview avec Reda Cherqaoui : «La cybersécurité des équipements militaires est aussi cruciale que leurs performances» Face à la montée en puissance de l’IA et de la cyberdéfense dans la nouvelle stratégie de défense marocaine, le fondateur de Polymorpho, Reda Cherqaoui, alerte sur la dépendance logicielle et plaide pour une souveraineté fondée sur la maîtrise des codes, des données et de la R&D locale.
-- Par Safaa KSAANI mardi 8 décembre 20267 min de lecture Fonctionnalité audio bientôt disponible Actu Maroc Maroc - Israël : Comment la coopération militaire a changé de dimension il y a 12h|4 min de lecture Actu Maroc Défense : le clin d'œil du Maroc à l’industrie britannique il y a 18h|2 min de lecture International Plaidoirie pour une pause dans le développement de l’IA il y a 1j|1 min de lecture Actu Maroc Sommet “Adopt AI” à Paris : Rahhou présente la stratégie et l’offre du Maroc en matière d’Intelligence artificielle il y a 2j|3 min de lecture Actu Maroc Défense : l'armée nigériane veut approfondir sa coopération militaire avec le Maroc contre le terrorisme il y a 5j|3 min de lecture International Guerre en Ukraine : Le conflit risque-t-il de s’étendre à d’autres pays ?.
-- il y a 6j|3 min de lecture Newsletter Restez informé des dernières actualités et des articles exclusifs.
+- Avec les agents d’IA, la cybersécurité doit passer à la vitesse des machines.
+- Les agents d’IA offrent aux pirates une armée infatigable et bon marché.
+- Pour les entreprises, la riposte ne sera plus humaine : elle devra être aussi rapide et automatisée que l’attaque.
+- En septembre 2025, une cyberattaque a mis à l’arrêt les usines de Jaguar Land Rover pendant cinq semaines.
 
-## [Face à la multiplication des attaques, le plan de la filière cyber française pour peser sur la ...](https://www.lesechos.fr/tech-medias/hightech/face-a-la-multiplication-des-attaques-le-plan-de-la-filiere-cyber-francaise-pour-peser-sur-la-presidentielle-2266836)  
-*Source : lesechos.fr | Publication : 2026-12-08*
+## [Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5](https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5)  
+*Source : lemondeinformatique.fr | Publication : 2026-12-10*
 
-- La cybersécurité s'impose comme un enjeu clé pour le prochain quinquennat.
-- (Photo iStock).
-- Les acteurs français du numérique appellent à un sursaut.
+- ArticleCybersécurité & Conformité Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5 Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques.
+- Selon l'AI Security Institute britannique, il parvient à compromettre des réseaux d'entreprise simulés sans nécessiter de contournement de ses garde-fous.
+- La disponibilité de ses poids accentue les inquiétudes sur la diffusion des capacités de piratage automatisé.
+- Les modèles d'intelligence artificielle à poids ouverts rattrapent progressivement leurs concurrents propriétaires dans le domaine des cyberattaques.
 
-## [Un nouveau venu dans le monde des <b>ransomwares</b> revendique des piratages chez trois ...](https://health-isac.org/fr/Un-nouveau-venu-dans-le-domaine-des-ransomwares-revendique-des-piratages-chez-3-géants-pharmaceutiques./)  
-*Source : health-isac.org | Publication : 2026-12-08*
+## [Séoul cherche à développer un modèle de <b>cybersécurité</b> basé sur l'IA afin d'automatiser la ...](https://fr.yna.co.kr/view/AFR20261210001700884)  
+*Source : fr.yna.co.kr | Publication : 2026-12-10*
 
-- Un nouveau venu dans le monde des ransomwares revendique des piratages chez trois géants pharmaceutiques.
-- Inception menace de divulguer des données de patients volées à Roche, AstraZeneca et AbbVie Citations extraites de Health-ISAC Menaces croissantes, défense collaborative Les conséquences potentielles des cyberattaques contre les fabricants de produits pharmaceutiques vont bien au-delà du vol de données et englobent des risques liés à la sécurité des patients et à la disponibilité des médicaments essentiels. «.
-- La cybersécurité dans l'industrie pharmaceutique ne se limite pas à la protection des systèmes informatiques, elle concerne également la protection des patients, la fiabilité de la science et la continuité de la production de médicaments », a déclaré Errol Weiss, responsable de la sécurité au Centre d'analyse et de partage des informations sur la santé. «.
-- La sécurité parfaite n'existe pas, mais une meilleure résilience est tout à fait possible.
+- Séoul cherche à développer un modèle de cybersécurité basé sur l'IA afin d'automatiser la détection des menaces et les réponses SEOUL, 10 déc.
+- (Yonhap) -- Le Bureau de la sécurité nationale a établi une série de stratégies nationales pour la cybersécurité afin de faire face aux menaces en ligne qui deviennent de plus en plus sophistiquées avec le développement de l'intelligence artificielle (IA), a fait savoir ce jeudi le bureau présidentiel.
+- Le plan a été élaboré conjointement par les ministères de la Science, des Affaires étrangères et de la Défense face à la nécessité d'une coordination au sein du gouvernement pour mieux protéger la population et la sécurité nationale des menaces croissantes basées sur l'IA, a déclaré Cheong Wa Dae.
+- En vertu de ces stratégies, le gouvernement cherchera à développer un système automatisé basé sur l'IA et destiné à détecter, analyser et répondre aux menaces contre la cybersécurité, ainsi qu'un modèle national basé sur l'IA pour la cybersécurité.
 
-## [<b>Cybersécurité</b> : stop ou encore après l'impressionnant rallye ? - Trends-Tendances](https://trends.levif.be/bourse/cybersecurite-stop-ou-encore-apres-limpressionnant-rallye-bourse/)  
-*Source : trends.levif.be | Publication : 2026-12-08*
+## [IA, <b>cybersécurité</b>, RH, business : en 2026, les DSI sur tous les fronts - ITforBusiness.fr](https://www.itforbusiness.fr/dsi-2026-ia-cybersecurite-experis-110981)  
+*Source : itforbusiness.fr | Publication : 2026-12-10*
 
-- Cybersécurité : stop ou encore après l'impressionnant rallye ?.
-- · L&G ISE Cyber Security GO UCITS ETF USD Acc.
-- ETF.
+- @Work IA, cybersécurité, RH, business : en 2026, les DSI sur tous les fronts Contenu partenaire Proposé par Experis, publié le 10 décembre 2026 Dans son dernier rapport annuel, Experis prend le pouls des décideurs IT.
+- L’année 2026, marquée par les arbitrages multiples autour de l’IA, met en lumière la grande diversité des tâches et des rôles que doivent endosser les DSI.
+- Deux DSI partagent leur analyse.
+- Une priorité.
 
-## [<b>Cybersécurité</b> : un nécessaire changement de paradigme - Le Figaro](https://www.lefigaro.fr/economie/cybersecurite-un-necessaire-changement-de-paradigme-20261208)  
-*Source : lefigaro.fr | Publication : 2026-12-08*
+## [L'outil de piratage Artex aggrave la <b>cybermenace</b> : de nombreuses entreprises concernées](https://ch.zonebourse.com/actualite-bourse/la-outil-de-piratage-artex-aggrave-la-cybermenace-de-nombreuses-entreprises-concernees-ce7850dbdf88f42d)  
+*Source : ch.zonebourse.com | Publication : 2026-12-10*
 
-- Cybersécurité : un nécessaire changement de paradigme Explosion du nombre de failles, outils de détection qui s’accumulent, intelligence artificielle qui accélère la découverte comme l’exploitation des vulnérabilités : il est devenu impossible pour les équipes de sécurité de traiter l’ensemble des menaces en s’appuyant sur les méthodes traditionnelles.
-- Pour Pierre Samson, cofondateur et CRO d’Hackuity, la réponse tient dans une nouvelle approche, le Vulnerability Operations Center, un VOC qui complète le SOC et fait de la prévention un levier de performance.
-- Comment décririez-vous aujourd’hui l’état de la menace cyber ?.
-- Pierre Samson : « Les risques cyber et leurs conséquences sont désormais bien connus des grands groupes comme des ETI, qui intègrent cette problématique à leurs stratégies et déploient des équipes dédiées lorsque les ressources le permettent.
+- Selon le fournisseur européen de solutions de cybersécurité , environ un quart des failles identifiées étaient critiques (26 %).
+- Les attaques menées à.
 
-## [La générosité citoyenne à l'épreuve des dérives de la <b>cybercriminalité</b> - Le Quotidien d'Oran](https://lequotidien-oran.dz/analyse/la-generosite-citoyenne-a-l-epreuve-des-derives-de-la-cybercriminalite)  
-*Source : lequotidien-oran.dz | Publication : 2026-12-08*
+## [[Parlement] «National Crime Agency (NCA) Bill» : <b>Cybercriminalité</b> : 6 264 incidents depuis janvier](https://lexpress.mu/s/cybercriminalite-6-264-incidents-depuis-janvier-565656)  
+*Source : lexpress.mu | Publication : 2026-12-10*
 
-- La générosité citoyenne à l’épreuve des dérives de la cybercriminalité !.
-- À l’heure où les réseaux sociaux occupent une place grandissante dans les échanges et les relations humaines, la solidarité a trouvé dans le numérique un nouvel.
-- En quelques clics, un appel à l’aide peut toucher des milliers de personnes, mobiliser des citoyens et permettre de réunir des fonds pour sauver une vie ou soulager une famille en difficulté.
-- Cette capacité de mobilisation témoigne de la générosité et de l’attachement des Algériens aux valeurs d’entraide et de fraternité.
+- Publicité [Parlement] «National Crime Agency (NCA) Bill» Cybercriminalité : 6 264 incidents depuis janvier Par Partager cet article [Parlement] «National Crime Agency (NCA) Bill» Cybercriminalité : 6 264 incidents depuis janvier Face à l’ampleur grandissante de la cybercriminalité, Avinash Ramtohul, ministre des Technologies de l’information, de la communication et de l’innovation, a défendu la création d’une division spécialisée au sein de la National Crime Agency (NCA).
+- Lors de son intervention sur le NCA Bill, il a souligné la nécessité d’adapter les capacités d’investigation aux nouvelles formes de criminalité, notamment celles facilitées par l’intelligence artificielle (IA).
+- Entre le 1ᵉʳ janvier et 7 décembre, quelque 6 264 incidents de cybercriminalité ont été signalés, a-t-il indiqué, précisant que certains cas pourraient ne pas avoir été déclarés.
+- Arnaques bancaires, faux messages vocaux générés par l’IA, usurpation d’identité et investissements frauduleux en ligne figurent parmi les menaces évoquées.
