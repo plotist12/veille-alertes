@@ -1,157 +1,155 @@
-# Résumés – 2026-12-10
+# Résumés – 2026-12-11
 
 
-## [<b>Cybersécurité</b> : mise en demeure du ministère de l'Action et des Comptes publics par la CNIL](https://www.leclubdesjuristes.com/en-bref/cybersecurite-mise-en-demeure-du-ministere-de-laction-et-des-comptes-publics-par-la-cnil-18978/)  
-*Source : leclubdesjuristes.com | Publication : 2026-12-10*
+## [Elle &quot;transforme la menace&quot;: le nombre d'entreprises européennes victimes de cyber ...](https://www.bfmtv.com/tech/cybersecurite/elle-transforme-la-menace-le-nombre-d-entreprises-europeennes-victimes-de-cyber-extorsion-a-presque-double-en-un-an-en-partie-a-cause-de-l-intelligence-artificielle_AD-202612110051.html)  
+*Source : bfmtv.com | Publication : 2026-12-11*
 
-- Cybersécurité : mise en demeure du ministère de l’Action et des Comptes publics par la CNIL Publié le | Modifié le Ce jeudi 10 décembre, la Commission nationale de l’informatique et des libertés (CNIL) a annoncé la mise en demeure du ministère de l’Action et des Comptes publics.
-- Cet été, la direction générale des finances publiques (DGFIP), rattachée au ministère de l’Action et des Comptes publics, a subi deux violations de données concernant l’application « e-contacts », qui lui permet d’échanger avec les contribuables, et le serveur professionnel des données cadastrales.
-- Les données fiscales et cadastrales de plus d’un million de particuliers et professionnels ont été dérobées.
-- Plusieurs contrôles effectués par la CNIL, ont révélé de nombreux manquements du ministère de l’Action et des Comptes publics à son obligation de sécurité au regard du règlement général sur la protection des données (dit RGPD) et à la politique de sécurité des systèmes d’information de l’État.
+- Elle "transforme la menace": le nombre d'entreprises européennes victimes de cyber-extorsion a presque doublé en un an, en partie à cause de l'intelligence artificielle Un rapport qui dresse plusieurs constats alarmants.
+- Dans son Security Navigator 2027, publié ce 10 décembre, Orange Cyberdefense alerte sur les phénomènes qui l'inquiètent en matière de cybercriminalité.
+- À commencer par une hausse du nombre d'entreprises victimes de cyber-extorsion.
+- Entre 2025 et 2026, il est passé de 7.097 à 7.515.
 
-## [Eviden, le champion européen de la <b>cybersécurité</b> souveraine à l'ère de l'IA et du post-quantique](https://www.challenges.fr/partenaires/eviden-le-champion-europeen-de-la-cybersecurite-souveraine-a-lere-de-lia-et-du-post-quantique_647314)  
-*Source : challenges.fr | Publication : 2026-12-10*
+## [<b>Cybersécurité</b> : le projet de loi Résilience passe l'étape de la commission mixte paritaire](https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/)  
+*Source : next.ink | Publication : 2026-12-11*
 
-- Eviden, le champion européen de la cybersécurité souveraine à l’ère de l’IA et du post-quantique Branche technologique du groupe Atos réunissant près de deux mille collaborateurs dont cinq cents experts dédiés aux produits de cybersécurité, Eviden s’impose comme un acteur incontournable de la protection des infrastructures et des actifs les plus sensibles en Europe.
-- Portée par une double implantation majeure en France et en Allemagne, la division dirigée par Antoine Grenier déploie une approche souveraine de bout en bout, conjuguant gestion des identités, contrôle des accès et chiffrement de pointe pour anticiper les révolutions de l'intelligence artificielle et de l'informatique quantique.
-- Une protection de bout en bout ancrée dans la souveraineté européenne Face à l'essor du cloud et à la disparition des frontières traditionnelles des systèmes d'information, la sécurité numérique ne peut plus se limiter à ériger de simples remparts périphériques.
-- Eviden répond à cette mutation en maîtrisant l'intégralité de la chaîne de confiance : l'identité numérique cryptographique, la gestion dynamique des accès en temps réel et le chiffrement des données dans tous leurs états, y compris lorsqu'elles sont exploitées par des applications d'intelligence artificielle dans le cloud.
+- Cybersécurité : le projet de loi Résilience passe l’étape de la commission mixte paritaire 2 min Droit Droit Après son passage à l’Assemblée en novembre et la suppression du fameux article 16bis, le projet de loi Résilience – qui transpose les directives européennes NIS2, DORA et REC liées à la cybersécurité – devait encore passer devant la commission mixte paritaire (CMP) pour que les députés et les sénateurs accordent leurs violons.
+- Ces derniers ont peut-être dû se rafraîchir la mémoire, car la validation par le Sénat remonte à mars 2025.
+- Le projet est pour rappel en « procédure accélérée », permettant de passer devant la CMP après une seule lecture dans chaque chambre.
+- Dans un billet sur LinkedIn, le député Éric Bothorel, rapporteur du texte, annonce que la CMP a été un succès.
 
-## [<b>Cybersécurité</b>. Piratage du fisc : la Cnil met Bercy en demeure de sécuriser ses fichiers](https://www.leprogres.fr/faits-divers-justice/2026/12/10/piratage-du-fisc-la-cnil-met-bercy-en-demeure-de-securiser-ses-fichiers)  
-*Source : leprogres.fr | Publication : 2026-12-10*
+## [Un pirate affirme avoir infiltré des systèmes d'immigration et obtenu des passeports de personnalités](https://actu.orange.fr/monde/un-pirate-affirme-avoir-infiltre-des-systemes-d-immigration-et-obtenu-des-passeports-de-personnalites-CNT000002ugyzq.html)  
+*Source : actu.orange.fr | Publication : 2026-12-11*
 
-- Cybersécurité Piratage du fisc : la Cnil met Bercy en demeure de sécuriser ses fichiers Les investigations du gendarme de la protection des données personnelles ont révélé de « nombreux manquements du ministère à son obligation de sécurité ».
-- La Cnil a annoncé ce jeudi avoir mis en demeure le ministère de l’Action et des Comptes publics de sécuriser ses fichiers, après deux intrusions durant l’été 2026 ayant entraîné le vol de données fiscales et cadastrales de plus d’un million de particuliers et de professionnels.
-- Les investigations du gendarme de la protection des données personnelles ont révélé de « nombreux manquements du ministère à son obligation de sécurité », au regard du règlement général sur la protection des données (RGPD) et des règles de sécurité des systèmes d’information de l’État.
-- Les intrusions ont touché une application, baptisée « e-contacts », permettant à la Direction générale des finances publiques (DGFIP) d’échanger avec les contribuables, ainsi qu’un serveur de données cadastrales.
+- Un pirate affirme avoir infiltré des systèmes d'immigration et obtenu des passeports de personnalités © ISSOUF SANOGO, AFP - Un pirate informatique basé aux États-Unis affirme avoir infiltré les systèmes d'immigration de six pays Un pirate informatique basé aux États-Unis affirme avoir infiltré les systèmes d'immigration de six pays, dont le Nigeria, et obtenu des images des passeports du prince Harry et de Boris Johnson, ainsi que des demandes de visa de Narendra Modi et d'Emmanuel Macron.
+- Le Royaume-Uni dit enquêter.
+- L'AFP n'a pas été en mesure de vérifier de manière indépendante les affirmations de ce pirate, Eaton Zveare, qui se présente sur LinkedIn comme un chercheur en cybersécurité.
+- Ce dernier, contacté par l'AFP, a présenté ses conclusions jeudi lors d'une conférence sur le sujet à Londres.
 
-## [<b>Cybersécurité</b>. Piratage du fisc : la Cnil met Bercy en demeure de sécuriser ses fichiers](https://www.lejsl.com/faits-divers-justice/2026/12/10/piratage-du-fisc-la-cnil-met-bercy-en-demeure-de-securiser-ses-fichiers)  
-*Source : lejsl.com | Publication : 2026-12-10*
+## [Bretagne. <b>Cybersécurité</b>. Qui protégera les petites entreprises et les mairies - Unidivers](https://unidivers.fr/bretagne-cybersecurite-nis2-pme-collectivites/)  
+*Source : unidivers.fr | Publication : 2026-12-11*
 
-- Cybersécurité Piratage du fisc : la Cnil met Bercy en demeure de sécuriser ses fichiers Les investigations du gendarme de la protection des données personnelles ont révélé de « nombreux manquements du ministère à son obligation de sécurité ».
-- La Cnil a annoncé ce jeudi avoir mis en demeure le ministère de l’Action et des Comptes publics de sécuriser ses fichiers, après deux intrusions durant l’été 2026 ayant entraîné le vol de données fiscales et cadastrales de plus d’un million de particuliers et de professionnels.
-- Les investigations du gendarme de la protection des données personnelles ont révélé de « nombreux manquements du ministère à son obligation de sécurité », au regard du règlement général sur la protection des données (RGPD) et des règles de sécurité des systèmes d’information de l’État.
-- Les intrusions ont touché une application, baptisée « e-contacts », permettant à la Direction générale des finances publiques (DGFIP) d’échanger avec les contribuables, ainsi qu’un serveur de données cadastrales.
+- La cybersécurité n’est plus l’affaire des seuls grands groupes.
+- En Bretagne, la préparation de la directive européenne NIS 2 concerne une part importante du tissu économique et des administrations.
+- Le 10 décembre 2026, tandis que Bretagne Cyber Alliance lançait à Lorient une démarche d’accompagnement territorial, députés et sénateurs s’accordaient sur un texte de transposition.
+- Pour une PME agroalimentaire ou une mairie, la question est très concrète : avec quels moyens protéger les services dont dépend la vie quotidienne ?.
 
-## [Fuite de données : la Cnil met en demeure le ministère de l'Action et des Comptes publics pour](https://www.liberation.fr/economie/economie-numerique/fuite-de-donnees-la-cnil-met-en-demeure-le-ministere-de-laction-et-des-comptes-publics-pour-manquements-20261210_7TAMXXLM5JBNJM3QGHI62M7EYQ/)  
-*Source : liberation.fr | Publication : 2026-12-10*
+## [<b>Cybersécurité</b> : un pirate informatique dit avoir pénétré les systèmes d'immigration de six ...](https://www.sudouest.fr/economie/cybersecurite/cybersecurite-un-pirate-informatique-dit-avoir-penetre-les-systemes-d-immigration-de-six-pays-accedant-aux-donnees-de-macron-modi-ou-du-prince-harry-31877388.php)  
+*Source : sudouest.fr | Publication : 2026-12-11*
 
-- Impôts Cybersécurité.
-- Dans la même rubrique.
-- Réprimande.
-- Fuite de données : la Cnil met en demeure le ministère de l'Action et des Comptes publics.
+- Un chercheur en sécurité affirme avoir pénétré les systèmes d’immigration de plusieurs pays, accédant aux données de personnalités comme Emmanuel Macron ou le prince Harry Un pirate informatique, basé aux États-Unis, affirme sur son blog avoir pu pénétrer les systèmes d’immigration en ligne du Nigeria, de l’Éthiopie, des Fidji, du Sri Lanka, de la Zambie et du Ghana, précisant que « toutes les vulnérabilités ont été corrigées ».
+- Eaton Zveare, qui se présente comme chercheur en sécurité, dit notamment avoir accédé aux données de visas et passeports de personnalités comme le président français Emmanuel Macron, le Premier ministre indien Narendra Modi, le prince Harry ou le patron d’OpenAI, Sam Altman.
 
-## [Piratage du fisc : Bercy mis en demeure par la Cnil pour des &quot;manquements&quot; en matière ... - TF1 Info](https://www.tf1info.fr/societe/piratage-du-fisc-bercy-mis-en-demeure-par-la-cnil-pour-des-manquements-en-matiere-de-cybersecurite-2481063.html)  
-*Source : tf1info.fr | Publication : 2026-12-10*
+## [<b>Cybersécurité</b> : se protéger des attaques d'ordinateurs quantiques est enfin devenu une ...](https://www.boursorama.com/actualite-economique/actualites/cybersecurite-se-proteger-des-attaques-d-ordinateurs-quantiques-est-enfin-devenu-une-priorite-constate-le-patron-d-ibm-01d0de9c7f52f5f48e5817b29eabd380)  
+*Source : boursorama.com | Publication : 2026-12-11*
 
-- La Commission nationale de l'informatique et des libertés (Cnil) a mis en demeure la Direction générale des finances publiques après les piratages survenus au cours de l'été.
-- - La Cnil a estimé que des "manquements" concernant la protection des données des usagers.
-- - Elle exhorte les Finances publiques à mettre "en conformité" ses mesures de sécurité dans un délai de six mois.
-- - La Direction générale des Finances publiques rappelée à l'ordre.
+- Les ordinateurs quantiques, dont le large déploiement commercial n'est pas attendu avant les années 2030, sont considérablement plus puissants que les ordinateurs classiques et sont donc susceptibles de casser des cadenas de chiffrement aujourd'hui inviolables en pratique.
+- Les grandes entreprises et les administrations prennent -avec un peu de retard- le train de la cybersécurité contre les futures attaques d'ordinateurs quantiques, constate jeudi 10 décembre Arvind Krishna, patron d'IBM, en pointe sur cette technologie.
+- De récentes percées de l'IA en mathématiques font craindre pour les protocoles de chiffrement qui sécurisent aujourd'hui communications et données sur internet.
+- La semaine dernière, l'Agence américaine du renseignement NSA et la Maison Blanche ont appelé les opérateurs d'infrastructures critiques à migrer vers le système dit PQC (cryptographie post-quantique), conçu spécialement pour faire face aux assauts des ordinateurs quantiques.
 
-## [G7 : Bilan du groupe de travail sur la <b>cybersécurité</b> sous la présidence de l'ANSSI](https://cyber.gouv.fr/actualites/g7-bilan-du-groupe-de-travail/)  
-*Source : cyber.gouv.fr | Publication : 2026-12-10*
+## [Les bases légales existantes suffisent pour un appui de l'OFCS par l'armée en cas de cyberincident](https://www.bacs.admin.ch/fr/26-rechtsgrundlagen-bacs-armee-fr)  
+*Source : bacs.admin.ch | Publication : 2026-12-11*
 
-- G7 : Bilan du groupe de travail sur la cybersécurité sous la présidence de l’ANSSI Publié le mercredi 9 décembre 2026 Le 3 décembre 2026, l’ANSSI a organisé une réunion plénière dans le cadre du groupe de travail du G7 sur la cybersécurité, à Paris.
-- Cette réunion de clôture a été l’occasion de faire le bilan de cette année de présidence française, mais également de passer le relais à la Cybersecurity and Infrastructure Security Agency (CISA), les États-Unis prenant la présidence du groupe le 1er janvier 2027.
-- Tout au long de l’année, les discussions qui se sont tenues entre les membres ont mis en lumière l’importance de la collaboration au niveau international pour se protéger des cybermenaces.
-- L’intensification de la menace et les transformations technologiques impliquent un travail commun pour renforcer la résilience des pays membres.
+- Les bases légales existantes suffisent pour un appui de l’OFCS par l’armée en cas de cyberincident Lors de sa séance du 11 décembre 2026, le Conseil fédéral a pris connaissance d’un rapport du DDPS qui montre que l’armée peut, par une procédure simplifiée, fournir rapidement un appui à l’Office fédéral de la cybersécurité (OFCS) en cas de cyberincident ayant de graves conséquences.
+- Il renonce dès lors à instaurer de nouvelles bases légales.
+- Le 20 septembre 2024, le Conseil fédéral a approuvé le rapport au postulat 22.3368 « DDPS.
+- Subsidiarité et cybersécurité » de la Commission de la politique de sécurité du Conseil national.
 
-## [<b>Cybersécurité</b> : Israël domine le classement mondial des start-up les plus prometteuses](https://israj.media-j.com/article/76934/cybersecurite-israel-domine-le-classement-mondial-des-start-up-les-plus-prometteuses)  
-*Source : israj.media-j.com | Publication : 2026-12-10*
+## [AVIS D'EXPERT – <b>Cybersécurité</b> en 2027 : automatiser la défense, sans déléguer la responsabilité](https://www.solutions-numeriques.com/avis-dexpert-cybersecurite-en-2027-automatiser-la-defense-sans-deleguer-la-responsabilite/)  
+*Source : solutions-numeriques.com | Publication : 2026-12-11*
 
-- Six des sept start-up de cybersécurité les plus prometteuses sélectionnées par le média technologique américain The Information ont été fondées ou cofondées par des Israéliens.
-- Une performance qui illustre le poids de la Startup Nation dans un secteur en pleine mutation sous l'effet de l'intelligence artificielle.
-- En tête du classement figure Cylake, la nouvelle entreprise de Nir Zuk, qui avait fondé il y a une vingtaine d’années le géant Palo Alto Networks.
-- Sa nouvelle société affiche déjà une valorisation supérieure à 250 millions de dollars.
+- En 2027, l’un des principaux défis de la cybersécurité sera de suivre le rythme, toujours plus rapide, et la sophistication croissante des cyberattaques.
+- L’IA permet déjà à des attaquants peu expérimentés de mener des attaques bien plus convaincantes, rappelle Jan Bee, CISO chez TeamViewer.
+- La cybersécurité devra contrer les menaces automatiquement L’ANSSI le souligne dans son dernier Panorama de la cybermenace : l’IA permet aux attaquants d’améliorer le niveau, la quantité, la diversité et l’efficacité de leurs attaques, en particulier en matière d’hameçonnage et d’ingénierie sociale.
+- À mesure que ces capacités se développeront, les équipes de sécurité seront dépassées si elles continuent de s’appuyer sur des approches qui détectent les menaces, mais exigent une intervention manuelle pour les résoudre.
 
-## [Royaume-Uni: nouveau plan national contre les cyberattaques liées à l'IA et à l'Iran](https://m.youtube.com/shorts/bLxTXp6NzuM)  
-*Source : m.youtube.com | Publication : 2026-12-10*
+## [Projet de loi “Résilience et <b>Cybersécurité</b>” : la responsabilité financière des agents publics ...](https://acteurspublics.fr/articles/projet-de-loi-resilience-et-cybersecurite-la-responsabilite-financiere-des-agents-publics-disparait-de-la-copie-finale/)  
+*Source : acteurspublics.fr | Publication : 2026-12-11*
 
-- About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC.
+- Deux ans de retard… Mais tout arrive.
+- La commission mixte paritaire chargée d’examiner le projet de loi “relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité” s’est entendue, hier soir, 10 décembre 2026, sur un texte final.
+- Une copie légèrement différente de celle adoptée, début décembre, par l’Assemblée nationale, lors de l’examen du texte piloté par son rapporteur général, le député Éric Bothorel (EPR).
+- Plusieurs amendements au texte, réalisés lors de son examen dans l’hémicycle, n’ont ainsi pas dépassé le stade de promesse.
 
-## [Le Royaume-Uni lance un plan national de <b>cybersécurité</b> comprenant plus de 40 mesures ...](https://fr.businessam.be/le-royaume-uni-lance-un-plan-national-de-cybersecurite-comprenant-plus-de-40-mesures-contre-les-cyberattaques/)  
-*Source : fr.businessam.be | Publication : 2026-12-10*
+## [« L'humain sera de moins en moins dans la boucle » : en pleine intrusion, qui garde le ...](https://www.usine-digitale.fr/cybersecurite/lhumain-sera-de-moins-en-moins-dans-la-boucle-en-pleine-intrusion-qui-garde-le-dernier-mot-quand-la-riposte-menace-la-production.LHADCNRXZNGKPDRPR3M7JMMBCA.html)  
+*Source : usine-digitale.fr | Publication : 2026-12-11*
 
-- Principaux renseignements Le Royaume-Uni a mis en place le Plan d’action national contre la cybercriminalité afin de se protéger contre les cyberattaques orchestrées par l’IA.
-- - Les entités gérant des infrastructures critiques se voient désormais interdire de payer les rançons exigées par les pirates informatiques.
-- - Des investissements financiers massifs permettront de financer un nouveau « bouclier cyber » basé sur l’IA.
-- - Afin de faire face aux risques croissants liés à l’intelligence artificielle et aux cyberattaques provenant d’autres pays, le gouvernement britannique a mis en place le Plan d’action national sur la cybersécurité (NCAP).
+- « Un agent qui annonce avoir fait quelque chose, la vérification montre qu'il n'a rien fait. ».
+- Giuliano Ippoliti, le directeur de la cybersécurité de.
 
-## [<b>Cybersécurité</b> : la CNIL met en demeure la direction générale des finances publiques (DGFIP)](https://cnil.fr/fr/mise-en-demeure-dgfip)  
-*Source : cnil.fr | Publication : 2026-12-10*
+## [Faille d'IIS, 3e correctif en 3 jours, mais il ne protège toujours pas les applications à ...](https://itsocial.fr/cybersecurite/cybersecurite-actualites/faille-diis-troisieme-correctif-durgenc-en-trois-jours-mais-il-ne-protege-toujours-pas-les-applications-a-formulaire-de-connexion/)  
+*Source : itsocial.fr | Publication : 2026-12-11*
 
-- Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP) 10 décembre 2026 Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.
-- La direction générale des finances publiques (DGFIP), rattachée au ministère de l’action et des comptes publics, a subi deux violations de données durant l’été 2026 concernant l’application « e-contacts », qui lui permet d’échanger avec les contribuables, et le serveur professionnel des données cadastrales.
-- Les données fiscales et cadastrales de plus d’un million de particuliers et professionnels ont été dérobées à la suite de ces accès illégitimes au système d’information de la DGFIP.
-- Les contrôles effectués par la CNIL ont révélé de nombreux manquements du ministère à son obligation de sécurité au regard du règlement général sur la protection des données (RGPD), ainsi qu’à la politique de sécurité des systèmes d’information de l’Etat.
+- Microsoft corrige en urgence une troisième faille touchant IIS (Internet Information Services), son serveur web, en trois jours, et celle-ci était déjà exploitée.
+- Celle-ci permet de franchir sans identifiant le contrôle d’accès des applications bâties avec ASP.NET, le cadre de développement web de Microsoft, quand elles sont protégées par un formulaire de connexion.
+- Le correctif de NemesIIS ne la couvre pas, et un serveur corrigé en début de semaine reste exposé.
+- Les équipes qui exploitent des serveurs web sous Windows sortent d’une semaine sous tension.
 
-## [Nvidia désigne un fournisseur externe comme responsable du piratage de The Gentlemen - ITdaily](https://itdaily.fr/nouvelles/securite/nvidia-the-gentlemen-fuite-fournisseur/)  
-*Source : itdaily.fr | Publication : 2026-12-10*
+## [<b>Cybersécurité</b>: expertise et vision de précurseur | Paperjam News](https://paperjam.lu/article/cybersecurite-expertise-et-vision-de-precurseur)  
+*Source : paperjam.lu | Publication : 2026-12-11*
 
-- Selon Nvidia, les données publiées en ligne par le groupe de ransomware The Gentlemen proviennent en grande partie d’un fournisseur externe.
-- Le fabricant de puces ne voit aucun indice que des données de clients ou de membres du personnel aient été dérobées.
-- Nvidia a réagi mercredi à la fuite revendiquée par le groupe de ransomware The Gentlemen.
-- Selon l’entreprise, la majeure partie des informations de Nvidia que le groupe a publiées ces dernières semaines provient du réseau d’un fournisseur externe.
+- En 2001, créer une entreprise spécialisée en cybersécurité était assez précurseur.
+- D’où vous est venue cette idée?.
+- Isaak Dayan – J’étais convaincu de la nécessité de développer une expertise spécifiquement dédiée à la sécurité des systèmes d’information.
+- À l’époque, ce positionnement constituait un choix stratégique relativement audacieux, dans un marché essentiellement dominé par des intégrateurs généralistes.
 
-## [<b>Cybersécurité</b>: les clés d'une montée en compétences réussie | Pix - Livestorm](https://app.livestorm.co/pix-1/comment-rendre-la-cybersecurite-accessible-a-toutes-et-a-tous?utm_source=pixpro)  
-*Source : app.livestorm.co | Publication : 2026-12-10*
+## [Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy](https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy)  
+*Source : lemondeinformatique.fr | Publication : 2026-12-11*
 
-- Cybersécurité: les clés d’une montée en compétences réussie À propos de cet événement Phishing facilité par l'IA, deepfakes, arnaques en ligne, usurpation d'identité… Les cybermenaces se multiplient et évoluent.
-- Face à ces nouveaux risques, développer les bons réflexes numériques est essentiel pour vos équipes.
-- Avec la directive européenne NIS2, la sensibilisation et la formation à la cybersécurité deviennent également des enjeux majeurs pour les organisations.
-- Mais comment passer d’une sensibilisation ponctuelle à une montée en compétences réelle et durable ?.
+- ArticleCybersécurité & Conformité Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes.
+- La cybersécurité de l’administration fiscale française est de nouveau sous le feu des critiques.
+- Dans une décision du 26 novembre, rendue publique le 3 décembre 2026, la Commission nationale de l'informatique et des libertés (CNIL) met en demeure le ministère de l’Action et des Comptes publics de corriger plusieurs manquements à ses obligations en matière de protection des données personnelles.
+- En cause, deux violations de données survenues durant l'été 2026 au sein de la Direction générale des finances publiques (DGFiP).
 
-## [AVIS D'EXPERT – <b>Cybersécurité</b> du secteur spatial : garder les pieds sur terre](https://www.solutions-numeriques.com/avis-dexpert-cybersecurite-du-secteur-spatial-garder-les-pieds-sur-terre/)  
-*Source : solutions-numeriques.com | Publication : 2026-12-10*
+## [Nicolas Dupont-Aignan et la sécurité nationale à l'ère de l'IA - Présidentielle 2027](https://www.elyseescope.com/le-radar/nicolas-dupont-aignan-et-la-securite-nationale)  
+*Source : elyseescope.com | Publication : 2026-12-11*
 
-- L’Europe n’a jamais autant investi dans l’espace.
-- Mais pendant que les milliards s’engagent en orbite, la sécurité des stations sol, des réseaux de contrôle et des fournisseurs reste l’angle mort de la sécurité et de la souveraineté spatiales, raconte Raphaël Marichez, CSO France et Europe du Sud de Palo Alto Networks.
-- Viser les étoiles, les pieds sur terre : l’impératif pour assurer la cybersécurité du secteur spatial.
-- Le 24 février 2022, Allemagne.
+- Nicolas Dupont-Aignan et la sécurité nationale à l'ère de l'IA Nicolas Dupont-Aignan, président de Debout la France, a fait de la sécurité nationale un pilier de son programme pour l'élection présidentielle de 2027.
+- Face aux avancées rapides de l'intelligence artificielle (IA), il propose plusieurs mesures pour renforcer la sécurité du pays.
+- Nicolas Dupont-Aignan et la sécurité nationale à l'ère de l'IA Nicolas Dupont-Aignan, président de Debout la France et candidat à l'élection présidentielle de 2027, a fait de la sécurité nationale un pilier de son programme.
+- Face aux avancées rapides de l'intelligence artificielle (IA), il propose plusieurs mesures pour renforcer la sécurité du pays.
 
-## [Le cyber-risque est un risque pour l'économie démultiplié par l'IA ! En Bourse, la ... - Capital](https://www.capital.fr/entreprises-marches/le-cyber-risque-est-un-risque-pour-leconomie-demultiplie-par-lia-en-bourse-la-cybersecurite-a-du-potentiel-1532525)  
-*Source : capital.fr | Publication : 2026-12-10*
+## [Séoul cherche à développer un modèle de <b>cybersécurité</b> basé sur l'IA afin d'automatiser la ...](https://fr.yna.co.kr/view/MYH20261211008900884?section=video/videos)  
+*Source : fr.yna.co.kr | Publication : 2026-12-11*
 
-- Avec les agents d’IA, la cybersécurité doit passer à la vitesse des machines.
-- Les agents d’IA offrent aux pirates une armée infatigable et bon marché.
-- Pour les entreprises, la riposte ne sera plus humaine : elle devra être aussi rapide et automatisée que l’attaque.
-- En septembre 2025, une cyberattaque a mis à l’arrêt les usines de Jaguar Land Rover pendant cinq semaines.
-
-## [Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5](https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5)  
-*Source : lemondeinformatique.fr | Publication : 2026-12-10*
-
-- ArticleCybersécurité & Conformité Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5 Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques.
-- Selon l'AI Security Institute britannique, il parvient à compromettre des réseaux d'entreprise simulés sans nécessiter de contournement de ses garde-fous.
-- La disponibilité de ses poids accentue les inquiétudes sur la diffusion des capacités de piratage automatisé.
-- Les modèles d'intelligence artificielle à poids ouverts rattrapent progressivement leurs concurrents propriétaires dans le domaine des cyberattaques.
-
-## [Séoul cherche à développer un modèle de <b>cybersécurité</b> basé sur l'IA afin d'automatiser la ...](https://fr.yna.co.kr/view/AFR20261210001700884)  
-*Source : fr.yna.co.kr | Publication : 2026-12-10*
-
-- Séoul cherche à développer un modèle de cybersécurité basé sur l'IA afin d'automatiser la détection des menaces et les réponses SEOUL, 10 déc.
-- (Yonhap) -- Le Bureau de la sécurité nationale a établi une série de stratégies nationales pour la cybersécurité afin de faire face aux menaces en ligne qui deviennent de plus en plus sophistiquées avec le développement de l'intelligence artificielle (IA), a fait savoir ce jeudi le bureau présidentiel.
+- Séoul cherche à développer un modèle de cybersécurité basé sur l'IA afin d'automatiser la détection des menaces et les réponses 11.12.2026 à 11h00 replay time00:53 SEOUL, 10 déc.
+- -- Le Bureau de la sécurité nationale a établi une série de stratégies nationales pour la cybersécurité afin de faire face aux menaces en ligne qui deviennent de plus en plus sophistiquées avec le développement de l'intelligence artificielle (IA), a fait savoir ce jeudi le bureau présidentiel.
 - Le plan a été élaboré conjointement par les ministères de la Science, des Affaires étrangères et de la Défense face à la nécessité d'une coordination au sein du gouvernement pour mieux protéger la population et la sécurité nationale des menaces croissantes basées sur l'IA, a déclaré Cheong Wa Dae.
 - En vertu de ces stratégies, le gouvernement cherchera à développer un système automatisé basé sur l'IA et destiné à détecter, analyser et répondre aux menaces contre la cybersécurité, ainsi qu'un modèle national basé sur l'IA pour la cybersécurité.
 
-## [IA, <b>cybersécurité</b>, RH, business : en 2026, les DSI sur tous les fronts - ITforBusiness.fr](https://www.itforbusiness.fr/dsi-2026-ia-cybersecurite-experis-110981)  
-*Source : itforbusiness.fr | Publication : 2026-12-10*
+## [L'Union européenne va sanctionner l'Iran après la série de cyberattaques qui lui ont été ...](https://www.bfmtv.com/tech/cybersecurite/l-union-europeenne-va-sanctionner-l-iran-apres-la-serie-de-cyberattaques-qui-lui-ont-ete-attribuees-et-qui-ont-vise-les-systemes-de-refrigeration-de-supermarches-en-europe_AD-202612100640.html)  
+*Source : bfmtv.com | Publication : 2026-12-10*
 
-- @Work IA, cybersécurité, RH, business : en 2026, les DSI sur tous les fronts Contenu partenaire Proposé par Experis, publié le 10 décembre 2026 Dans son dernier rapport annuel, Experis prend le pouls des décideurs IT.
-- L’année 2026, marquée par les arbitrages multiples autour de l’IA, met en lumière la grande diversité des tâches et des rôles que doivent endosser les DSI.
-- Deux DSI partagent leur analyse.
-- Une priorité.
+- L'Union européenne va sanctionner l’Iran après la série de cyberattaques qui lui ont été attribuées et qui ont visé les systèmes de réfrigération de supermarchés en Europe L'Union européenne est sur le point d'approuver un nouveau régime de sanctions contre l'Iran relatif aux récentes cyberattaques contre des systèmes de réfrigération de la grande distribution, ont indiqué jeudi 10 décembre des sources diplomatiques.
+- La France, qui a attribué à l'Iran la responsabilité d'une vaste cyberattaque survenue en octobre sur son territoire, comptait parmi les pays membres plaidant pour sanctionner les responsables de ce piratage.
+- Paris en première ligne Après un accord intervenu mercredi entre les Vingt-Sept, au niveau des ambassadeurs, ces sanctions devraient être officiellement approuvées lundi lors d'une réunion des chefs de la diplomatie des pays membres.
+- Paris a pointé du doigt une unité cyber relevant du corps des Gardiens de la révolution en Iran, ce que Téhéran a contesté, dénonçant des "accusations infondées".
 
-## [L'outil de piratage Artex aggrave la <b>cybermenace</b> : de nombreuses entreprises concernées](https://ch.zonebourse.com/actualite-bourse/la-outil-de-piratage-artex-aggrave-la-cybermenace-de-nombreuses-entreprises-concernees-ce7850dbdf88f42d)  
-*Source : ch.zonebourse.com | Publication : 2026-12-10*
+## [Cyberattaque au CHU de Bordeaux. « Ce ne sont pas de gentils pirates mais des criminels](https://www.sudouest.fr/economie/cybersecurite/cyberattaque-au-chu-de-bordeaux-ce-ne-sont-pas-de-gentils-pirates-mais-des-criminels-denonce-le-directeur-apres-le-vol-de-millions-de-dossiers-medicaux-31852415.php)  
+*Source : sudouest.fr | Publication : 2026-12-10*
 
-- Selon le fournisseur européen de solutions de cybersécurité , environ un quart des failles identifiées étaient critiques (26 %).
-- Les attaques menées à.
+- Le CHU de Bordeaux fait le point pour « Sud Ouest » sur la cyberattaque subie fin novembre : fonctionnement des services préservé, enquête toujours ouverte et consignes de prudence pour les patients Le directeur général du CHU de Bordeaux Vincent-Nicolas Delpech et le directeur du numérique Sébastien Florek reviennent sur l’attaque constatée le 23 novembre.
+- Cette cyberattaque pourrait constituer l’une des plus importantes violations de données de santé jamais recensées en France.
 
-## [[Parlement] «National Crime Agency (NCA) Bill» : <b>Cybercriminalité</b> : 6 264 incidents depuis janvier](https://lexpress.mu/s/cybercriminalite-6-264-incidents-depuis-janvier-565656)  
-*Source : lexpress.mu | Publication : 2026-12-10*
+## [<b>Cybersécurité</b>: tous les services web de l'Etat de Neuchâtel sont rétablis - ArcInfo](https://www.arcinfo.ch/neuchatel-canton/cybersecurite-tous-les-services-web-de-letat-de-neuchatel-sont-retablis-1525001)  
+*Source : arcinfo.ch | Publication : 2026-12-10*
 
-- Publicité [Parlement] «National Crime Agency (NCA) Bill» Cybercriminalité : 6 264 incidents depuis janvier Par Partager cet article [Parlement] «National Crime Agency (NCA) Bill» Cybercriminalité : 6 264 incidents depuis janvier Face à l’ampleur grandissante de la cybercriminalité, Avinash Ramtohul, ministre des Technologies de l’information, de la communication et de l’innovation, a défendu la création d’une division spécialisée au sein de la National Crime Agency (NCA).
-- Lors de son intervention sur le NCA Bill, il a souligné la nécessité d’adapter les capacités d’investigation aux nouvelles formes de criminalité, notamment celles facilitées par l’intelligence artificielle (IA).
-- Entre le 1ᵉʳ janvier et 7 décembre, quelque 6 264 incidents de cybercriminalité ont été signalés, a-t-il indiqué, précisant que certains cas pourraient ne pas avoir été déclarés.
-- Arnaques bancaires, faux messages vocaux générés par l’IA, usurpation d’identité et investissements frauduleux en ligne figurent parmi les menaces évoquées.
+- Cybersécurité: tous les services web de l’Etat de Neuchâtel sont rétablis Votre publicité ici avec IMPACT_medias Cybersécurité: tous les services web de l’Etat de Neuchâtel sont rétablis Mis hors ligne suite à une faille de sécurité critique, les sites et applications du Canton de Neuchâtel sont à nouveau accessibles, comme l’a annoncé «ArcInfo» hier soir mercredi 9 décembre.
+- Les analyses menées par le service informatique cantonal n’ont révélé aucune trace de cyberattaque.
+- Votre publicité ici avec IMPACT_medias.
+
+## [730 000 cartes bancaires ont été piratées par deux IA - 01net.com](https://www.01net.com/actualites/730-000-cartes-bancaires-ont-ete-piratees-par-deux-ia.html)  
+*Source : 01net.com | Publication : 2026-12-10*
+
+- Après une cyberattaque contre Perplexity, l’intelligence artificielle a de nouveau été utilisée dans une autre attaque pirate.
+- Cette fois-ci, ce sont des prestataires de paiement qui ont été ciblés, avec 737 793 numéros de cartes bancaires uniques, dont plusieurs dizaines de milliers de cartes françaises.
+- Les pirates ont réussi à mener une cyberattaque avec des moyens limités SOCRadar, société de cybersécurité, a publié ce 30 novembre un rapport complet sur sa découverte.
+- Elle explique avoir découvert un serveur d’attaquant resté exposé sur Internet, contenant un répertoire de travail de l’opération menée par des pirates inconnus (il n’y a peut-être qu’une seule personne derrière) : outils, journaux des agents IA et surtout données volées.
+
+## [Incident de <b>cybersécurité</b> : la majorité des services rétablis au N.-B. | Radio-Canada](https://ici.radio-canada.ca/article/info/2306420/site-gouvernement-nb-cybersecurite-faille-ia)  
+*Source : ici.radio-canada.ca | Publication : 2026-12-10*
+
+- Incident de cybersécurité : la majorité des services rétablis au N.-B.
+- Environ 70 pages web du gouvernement du Nouveau-Brunswick ont été désactivées temporairement, mercredi, en raison d'une faille de cybersécurité.
+- (Photo d'archives) Photo : Getty Images / d3sign Le gouvernement du Nouveau-Brunswick a désactivé temporairement, mercredi, environ 70 pages web en raison d’un incident de cybersécurité.
+- Il confirme, jeudi midi, que la « majorité des pages concernées » ont été rétablies.
