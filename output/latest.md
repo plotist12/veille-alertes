@@ -1,155 +1,157 @@
-# Résumés – 2026-12-11
+# Résumés – 2026-12-12
 
 
-## [Elle &quot;transforme la menace&quot;: le nombre d'entreprises européennes victimes de cyber ...](https://www.bfmtv.com/tech/cybersecurite/elle-transforme-la-menace-le-nombre-d-entreprises-europeennes-victimes-de-cyber-extorsion-a-presque-double-en-un-an-en-partie-a-cause-de-l-intelligence-artificielle_AD-202612110051.html)  
-*Source : bfmtv.com | Publication : 2026-12-11*
+## [L'IA met à l'épreuve la <b>cybersécurité</b> américaine](https://sana.sy/fr/international/2347848/)  
+*Source : sana.sy | Publication : 2026-12-12*
 
-- Elle "transforme la menace": le nombre d'entreprises européennes victimes de cyber-extorsion a presque doublé en un an, en partie à cause de l'intelligence artificielle Un rapport qui dresse plusieurs constats alarmants.
-- Dans son Security Navigator 2027, publié ce 10 décembre, Orange Cyberdefense alerte sur les phénomènes qui l'inquiètent en matière de cybercriminalité.
-- À commencer par une hausse du nombre d'entreprises victimes de cyber-extorsion.
-- Entre 2025 et 2026, il est passé de 7.097 à 7.515.
+- Des cyberattaques soutenues par l’IA ciblent les sites d’assurance chômage dans plus de 12 États américains, poussant Washington à renforcer ses défenses numériques.
+- Washington, (SANA) Les cyberattaques soutenues par l’intelligence artificielle ont poussé les États-Unis à renforcer leurs mesures de protection.
+- L’État du Maryland a décrété l’état d’urgence à la suite du ciblage des sites de l’assurance chômage dans plus de 12 États, tandis que le président américain Donald Trump a signé un mémorandum visant à renforcer la sécurité des réseaux gouvernementaux.
+- Le magazine américain « Politico » a rapporté, dans son édition de ce samedi, que le gouverneur du Maryland, Wes Moore, avait décrété l’état d’urgence, mobilisé la Garde nationale de l’État et autorisé les agences gouvernementales à activer leurs plans d’urgence.
 
-## [<b>Cybersécurité</b> : le projet de loi Résilience passe l'étape de la commission mixte paritaire](https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/)  
-*Source : next.ink | Publication : 2026-12-11*
+## [<b>Cybersécurité</b> : Ignazio Cassis ciblé par un piratage mondial | RTS](https://www.rts.ch/info/suisse/2026/article/cybersecurite-ignazio-cassis-cible-par-un-piratage-mondial-29445516.html)  
+*Source : rts.ch | Publication : 2026-12-12*
 
-- Cybersécurité : le projet de loi Résilience passe l’étape de la commission mixte paritaire 2 min Droit Droit Après son passage à l’Assemblée en novembre et la suppression du fameux article 16bis, le projet de loi Résilience – qui transpose les directives européennes NIS2, DORA et REC liées à la cybersécurité – devait encore passer devant la commission mixte paritaire (CMP) pour que les députés et les sénateurs accordent leurs violons.
-- Ces derniers ont peut-être dû se rafraîchir la mémoire, car la validation par le Sénat remonte à mars 2025.
-- Le projet est pour rappel en « procédure accélérée », permettant de passer devant la CMP après une seule lecture dans chaque chambre.
-- Dans un billet sur LinkedIn, le député Éric Bothorel, rapporteur du texte, annonce que la CMP a été un succès.
+- Ignazio Cassis parmi les victimes présumées d'un vaste piratage informatique L'AFP n'a pas été en mesure de vérifier de manière indépendante les affirmations de ce pirate, Eaton Zveare, qui se présente sur LinkedIn comme un chercheur en cybersécurité.
+- Ce dernier, contacté par l'AFP, a présenté ses conclusions jeudi lors de la conférence Black Hat, à Londres.
+- Outre le Nigeria, les pays concernés selon lui sont l'Éthiopie, les Fidji, le Sri Lanka, la Zambie et le Ghana.
+- Ses "affirmations semblent tout à fait crédibles", a estimé Keith Martin, professeur de sécurité de l'information à Royal Holloway, université de Londres.
 
-## [Un pirate affirme avoir infiltré des systèmes d'immigration et obtenu des passeports de personnalités](https://actu.orange.fr/monde/un-pirate-affirme-avoir-infiltre-des-systemes-d-immigration-et-obtenu-des-passeports-de-personnalites-CNT000002ugyzq.html)  
-*Source : actu.orange.fr | Publication : 2026-12-11*
+## [Un incident de <b>cybersécurité</b> rend le site et l'application de la LCBO indisponibles](https://www.lesaffaires.com/secteurs/techno-et-ia/un-incident-de-cybersecurite-rend-le-site-et-lapplication-de-la-lcbo-indisponibles/)  
+*Source : lesaffaires.com | Publication : 2026-12-12*
 
-- Un pirate affirme avoir infiltré des systèmes d'immigration et obtenu des passeports de personnalités © ISSOUF SANOGO, AFP - Un pirate informatique basé aux États-Unis affirme avoir infiltré les systèmes d'immigration de six pays Un pirate informatique basé aux États-Unis affirme avoir infiltré les systèmes d'immigration de six pays, dont le Nigeria, et obtenu des images des passeports du prince Harry et de Boris Johnson, ainsi que des demandes de visa de Narendra Modi et d'Emmanuel Macron.
-- Le Royaume-Uni dit enquêter.
-- L'AFP n'a pas été en mesure de vérifier de manière indépendante les affirmations de ce pirate, Eaton Zveare, qui se présente sur LinkedIn comme un chercheur en cybersécurité.
-- Ce dernier, contacté par l'AFP, a présenté ses conclusions jeudi lors d'une conférence sur le sujet à Londres.
+- Un incident de cybersÃ©curitÃ© rend le site et lâapplication de la LCBO indisponibles La Presse Canadienne|PubliÃ© hier Ã 10h33La LCBO affirme quâaucune information relative aux cartes de crÃ©dit des clients nâa Ã©tÃ© compromise.
+- (Photo: Arlyn McAdorey / La Presse Canadienne) Toronto â Le site web et lâapplication de la RÃ©gie des alcools de lâOntario (LCBO) Ã©taient toujours hors ligne vendredi matin, au lendemain de lâannonce par la sociÃ©tÃ© dâun incident de cybersÃ©curitÃ©.
+- Jeudi, elle a indiquÃ© dans un message publiÃ© sur X quâelle enquÃªtait sur un incident de sÃ©curitÃ© et quâelle sâefforÃ§ait de rÃ©tablir lâaccÃ¨s aux sites le plus rapidement possible.
+- La LCBO a indiquÃ© avoir identifiÃ© mercredi un problÃ¨me affectant ses sites web de vente au dÃ©tail et en gros ainsi que son application mobile, et les avoir immÃ©diatement mis hors ligne afin de limiter les risques.
 
-## [Bretagne. <b>Cybersécurité</b>. Qui protégera les petites entreprises et les mairies - Unidivers](https://unidivers.fr/bretagne-cybersecurite-nis2-pme-collectivites/)  
-*Source : unidivers.fr | Publication : 2026-12-11*
+## [Marché : La vulnérabilité aux cyberattaques doit-elle devenir un critère d'investissement à ...](https://www.tradingsat.com/actualites/marches-financiers/la-vulnerabilite-aux-cyberattaques-doit-elle-devenir-un-critere-d-investissement-a-part-entiere-dans-la-selection-des-entreprises-1175164.html)  
+*Source : tradingsat.com | Publication : 2026-12-12*
 
-- La cybersécurité n’est plus l’affaire des seuls grands groupes.
-- En Bretagne, la préparation de la directive européenne NIS 2 concerne une part importante du tissu économique et des administrations.
-- Le 10 décembre 2026, tandis que Bretagne Cyber Alliance lançait à Lorient une démarche d’accompagnement territorial, députés et sénateurs s’accordaient sur un texte de transposition.
-- Pour une PME agroalimentaire ou une mairie, la question est très concrète : avec quels moyens protéger les services dont dépend la vie quotidienne ?.
+- (BFM Bourse) - Les cyberattaques se multiplient et leurs conséquences dépassent désormais le cadre informatique, jusqu’à perturber des opérations financières.
+- Pour les investisseurs, la capacité des entreprises à protéger leurs données et leurs activités devient un critère d’évaluation à ne pas négliger, tandis que les spécialistes de la cybersécurité profitent d’une demande en plein essor.
+- Les cyberattaques contre les entreprises et les institutions financières se multiplient.
+- Ces dernières semaines, la Grèce a dû mettre son site fiscal hors ligne, tandis que la Banque Delubac & Cie a détecté une intrusion dans ses systèmes d’information et déjoué une tentative d’opérations financières frauduleuses.
 
-## [<b>Cybersécurité</b> : un pirate informatique dit avoir pénétré les systèmes d'immigration de six ...](https://www.sudouest.fr/economie/cybersecurite/cybersecurite-un-pirate-informatique-dit-avoir-penetre-les-systemes-d-immigration-de-six-pays-accedant-aux-donnees-de-macron-modi-ou-du-prince-harry-31877388.php)  
-*Source : sudouest.fr | Publication : 2026-12-11*
+## [«Déconnectez tout ce qui est possible d'internet»: menace majeure en <b>cybersécurité</b>, l'IA ...](https://www.letemps.ch/cyber/cybersecurite/deconnectez-tout-ce-qui-est-possible-d-internet-menace-majeure-en-cybersecurite-l-ia-cree-un-vent-de-panique-qui-touche-la-suisse)  
+*Source : letemps.ch | Publication : 2026-12-12*
 
-- Un chercheur en sécurité affirme avoir pénétré les systèmes d’immigration de plusieurs pays, accédant aux données de personnalités comme Emmanuel Macron ou le prince Harry Un pirate informatique, basé aux États-Unis, affirme sur son blog avoir pu pénétrer les systèmes d’immigration en ligne du Nigeria, de l’Éthiopie, des Fidji, du Sri Lanka, de la Zambie et du Ghana, précisant que « toutes les vulnérabilités ont été corrigées ».
-- Eaton Zveare, qui se présente comme chercheur en sécurité, dit notamment avoir accédé aux données de visas et passeports de personnalités comme le président français Emmanuel Macron, le Premier ministre indien Narendra Modi, le prince Harry ou le patron d’OpenAI, Sam Altman.
+- «Vous ne vous rendez pas compte.
+- Tous les jours, je reçois de plus en plus d’appels d’entreprises qui demandent que nous intervenions.
+- Le phénomène est massif, c’est du jamais vu.
+- Et le pire est sans doute à venir.».
 
-## [<b>Cybersécurité</b> : se protéger des attaques d'ordinateurs quantiques est enfin devenu une ...](https://www.boursorama.com/actualite-economique/actualites/cybersecurite-se-proteger-des-attaques-d-ordinateurs-quantiques-est-enfin-devenu-une-priorite-constate-le-patron-d-ibm-01d0de9c7f52f5f48e5817b29eabd380)  
-*Source : boursorama.com | Publication : 2026-12-11*
+## [Évaluation <b>cybersécurité</b> de GPT-6.3 Astra : que signifie « Critical - NeoTeo](https://www.neoteo.com/fr/evaluation-cybersecurite-de-gpt-63-astra-que-signifie-critical)  
+*Source : neoteo.com | Publication : 2026-12-12*
 
-- Les ordinateurs quantiques, dont le large déploiement commercial n'est pas attendu avant les années 2030, sont considérablement plus puissants que les ordinateurs classiques et sont donc susceptibles de casser des cadenas de chiffrement aujourd'hui inviolables en pratique.
-- Les grandes entreprises et les administrations prennent -avec un peu de retard- le train de la cybersécurité contre les futures attaques d'ordinateurs quantiques, constate jeudi 10 décembre Arvind Krishna, patron d'IBM, en pointe sur cette technologie.
-- De récentes percées de l'IA en mathématiques font craindre pour les protocoles de chiffrement qui sécurisent aujourd'hui communications et données sur internet.
-- La semaine dernière, l'Agence américaine du renseignement NSA et la Maison Blanche ont appelé les opérateurs d'infrastructures critiques à migrer vers le système dit PQC (cryptographie post-quantique), conçu spécialement pour faire face aux assauts des ordinateurs quantiques.
+- La fiche de sécurité publiée par OpenAI le 11 décembre 2026 attribue à GPT-6.3 Astra le seuil Critical en cybersécurité.
+- Elle rapporte aussi 90,0 % de réussite en première tentative pour l’exécution de code arbitraire dans le renderer de Chrome, contre 60,0 % pour GPT-6.2 Astra.
+- Ce résultat décrit une évaluation d’OpenAI, pas un taux d’attaques contre des utilisateurs.
+- La fiche de sécurité d’OpenAI fournit les conditions de ces tests.
 
-## [Les bases légales existantes suffisent pour un appui de l'OFCS par l'armée en cas de cyberincident](https://www.bacs.admin.ch/fr/26-rechtsgrundlagen-bacs-armee-fr)  
-*Source : bacs.admin.ch | Publication : 2026-12-11*
+## [Cyberattaques à l'IA: Trump donne 90 jours pour traquer les failles - Léman Bleu](https://www.lemanbleu.ch/Scripts/Index.aspx?id=574576)  
+*Source : lemanbleu.ch | Publication : 2026-12-12*
 
-- Les bases légales existantes suffisent pour un appui de l’OFCS par l’armée en cas de cyberincident Lors de sa séance du 11 décembre 2026, le Conseil fédéral a pris connaissance d’un rapport du DDPS qui montre que l’armée peut, par une procédure simplifiée, fournir rapidement un appui à l’Office fédéral de la cybersécurité (OFCS) en cas de cyberincident ayant de graves conséquences.
-- Il renonce dès lors à instaurer de nouvelles bases légales.
-- Le 20 septembre 2024, le Conseil fédéral a approuvé le rapport au postulat 22.3368 « DDPS.
-- Subsidiarité et cybersécurité » de la Commission de la politique de sécurité du Conseil national.
+- Cyberattaques à l'IA: Trump donne 90 jours pour traquer les failles Plus d'une douzaine d'administrations du travail, qui versent les allocations au niveau local, ont été prises pour cible aux Etats-Unis (archives).
+- Photo: KEYSTONE/STRLe président américain Donald Trump a donné vendredi 90 jours aux administrations fédérales civiles américaines pour évaluer les risques de piratage de leurs systèmes accessibles depuis Internet.
+- Des cyberattaques perturbent les services de plusieurs Etats américains.
+- Évoquant dans un mémorandum publié par la Maison-Blanche les infrastructures vitales du pays, le président américain y souligne que 'nombre de ces systèmes numériques vieillissent et sont de plus en plus vulnérables aux cyberattaques', dont le danger a augmenté ces derniers mois avec les progrès fulgurants de l'intelligence artificielle (IA).
 
-## [AVIS D'EXPERT – <b>Cybersécurité</b> en 2027 : automatiser la défense, sans déléguer la responsabilité](https://www.solutions-numeriques.com/avis-dexpert-cybersecurite-en-2027-automatiser-la-defense-sans-deleguer-la-responsabilite/)  
-*Source : solutions-numeriques.com | Publication : 2026-12-11*
+## [&quot;Le premier responsable de la <b>cybersécurité</b> est le directeur de l'hôpital&quot; (Anne Le Hénanff)](https://www.ticsante.com/story?ID=8566)  
+*Source : ticsante.com | Publication : 2026-12-12*
 
-- En 2027, l’un des principaux défis de la cybersécurité sera de suivre le rythme, toujours plus rapide, et la sophistication croissante des cyberattaques.
-- L’IA permet déjà à des attaquants peu expérimentés de mener des attaques bien plus convaincantes, rappelle Jan Bee, CISO chez TeamViewer.
-- La cybersécurité devra contrer les menaces automatiquement L’ANSSI le souligne dans son dernier Panorama de la cybermenace : l’IA permet aux attaquants d’améliorer le niveau, la quantité, la diversité et l’efficacité de leurs attaques, en particulier en matière d’hameçonnage et d’ingénierie sociale.
-- À mesure que ces capacités se développeront, les équipes de sécurité seront dépassées si elles continuent de s’appuyer sur des approches qui détectent les menaces, mais exigent une intervention manuelle pour les résoudre.
+- "La protection ne doit pas rester au niveau du [directeur des systèmes d'information] qui a parfois du mal à se faire entendre du directeur général", a assené la ministre.
+- "Les hôpitaux doivent connaître leur niveau de cyberrésilience.
+- De très bons acteurs, start-up et entreprises, sont là pour les accompagner.".
+- "La cybersécurité est l'affaire de tous, notamment des médecins", a-t-elle poursuivi.
 
-## [Projet de loi “Résilience et <b>Cybersécurité</b>” : la responsabilité financière des agents publics ...](https://acteurspublics.fr/articles/projet-de-loi-resilience-et-cybersecurite-la-responsabilite-financiere-des-agents-publics-disparait-de-la-copie-finale/)  
-*Source : acteurspublics.fr | Publication : 2026-12-11*
+## [Incident de <b>cybersécurité</b> : le site et l'application de la LCBO toujours hors service](https://ici.radio-canada.ca/article/info/2306637/lcbo-site-application-hors-service)  
+*Source : ici.radio-canada.ca | Publication : 2026-12-12*
 
-- Deux ans de retard… Mais tout arrive.
-- La commission mixte paritaire chargée d’examiner le projet de loi “relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité” s’est entendue, hier soir, 10 décembre 2026, sur un texte final.
-- Une copie légèrement différente de celle adoptée, début décembre, par l’Assemblée nationale, lors de l’examen du texte piloté par son rapporteur général, le député Éric Bothorel (EPR).
-- Plusieurs amendements au texte, réalisés lors de son examen dans l’hémicycle, n’ont ainsi pas dépassé le stade de promesse.
+- Incident de cybersécurité : le site et l’application de la LCBO toujours hors service La LCBO souligne que les clients peuvent toujours effectuer leurs achats au magasin le plus proche.
+- (Photo d'archives) Photo : Radio-Canada / Evan Mitsui Le site web et l'application de la Régie des alcools de l'Ontario (LCBO) demeuraient hors service vendredi matin au lendemain de l'alerte donnée par l'organisme concernant un incident de cybersécurité.
+- Dans un communiqué, la société d'État a précisé avoir rapidement décelé, jeudi, un problème touchant les sites lcbo.com et wholesale.lcbo.com, ainsi que l'application mobile de la LCBO.
+- Les systèmes ont été immédiatement mis hors service afin de limiter les risques, tandis qu'une enquête a été ouverte.
 
-## [« L'humain sera de moins en moins dans la boucle » : en pleine intrusion, qui garde le ...](https://www.usine-digitale.fr/cybersecurite/lhumain-sera-de-moins-en-moins-dans-la-boucle-en-pleine-intrusion-qui-garde-le-dernier-mot-quand-la-riposte-menace-la-production.LHADCNRXZNGKPDRPR3M7JMMBCA.html)  
-*Source : usine-digitale.fr | Publication : 2026-12-11*
+## [Compromission eMudhra : décryptage d'une faille qui dépasse les navigateurs](https://www.solutions-numeriques.com/compromission-emudhra-decryptage-dune-faille-qui-depasse-les-navigateurs/)  
+*Source : solutions-numeriques.com | Publication : 2026-12-12*
 
-- « Un agent qui annonce avoir fait quelque chose, la vérification montre qu'il n'a rien fait. ».
-- Giuliano Ippoliti, le directeur de la cybersécurité de.
+- L’autorité de certification indienne eMudhra a généré huit clés privées si faibles que n’importe qui pouvait les reconstituer, ouvrant la voie à de faux sites certifiés et à des logiciels malveillants signés en toute apparence de légitimité.
+- Les navigateurs ont réagi en quelques heures.
+- Pour Raul Guillen, Europe Cybersecurity Strategist chez TrendAI, le vrai chantier se trouve ailleurs : dans les serveurs, les conteneurs et les objets connectés, qui ne se mettent pas à jour tout seuls.
+- Personne n’a forcé la porte d’eMudhra.
 
-## [Faille d'IIS, 3e correctif en 3 jours, mais il ne protège toujours pas les applications à ...](https://itsocial.fr/cybersecurite/cybersecurite-actualites/faille-diis-troisieme-correctif-durgenc-en-trois-jours-mais-il-ne-protege-toujours-pas-les-applications-a-formulaire-de-connexion/)  
-*Source : itsocial.fr | Publication : 2026-12-11*
+## [<b>Cybersécurité</b> : la CNIL met en demeure la direction générale des finances publiques (DGFIP)](https://www.tendancehotellerie.fr/articles-breves/communique-de-presse/26357-article/cybersecurite-la-cnil-met-en-demeure-la-direction-generale-des-finances-publiques-dgfip)  
+*Source : tendancehotellerie.fr | Publication : 2026-12-12*
 
-- Microsoft corrige en urgence une troisième faille touchant IIS (Internet Information Services), son serveur web, en trois jours, et celle-ci était déjà exploitée.
-- Celle-ci permet de franchir sans identifiant le contrôle d’accès des applications bâties avec ASP.NET, le cadre de développement web de Microsoft, quand elles sont protégées par un formulaire de connexion.
-- Le correctif de NemesIIS ne la couvre pas, et un serveur corrigé en début de semaine reste exposé.
-- Les équipes qui exploitent des serveurs web sous Windows sortent d’une semaine sous tension.
+- Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP) Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.
+- br>La Direction générale des finances publiques (DGFiP), rattachée au ministère de l’Action et des Comptes publics, a subi deux violations de données durant l’été 2026 concernant l’application « e-contacts », qui lui permet d’échanger avec les contribuables, et le serveur professionnel des données cadastrales.
+- Les données fiscales et cadastrales de plus d’un million de particuliers et professionnels ont été dérobées à la suite de ces accès illégitimes au système d’information de la DGFiP.
+- Les contrôles effectués par la CNIL ont révélé de nombreux manquements du ministère à son obligation de sécurité au regard du règlement général sur la protection des données (RGPD), ainsi qu’à la politique de sécurité des systèmes d’information de l’État.
 
-## [<b>Cybersécurité</b>: expertise et vision de précurseur | Paperjam News](https://paperjam.lu/article/cybersecurite-expertise-et-vision-de-precurseur)  
-*Source : paperjam.lu | Publication : 2026-12-11*
+## [Deloitte fait état d'un incident de <b>cybersécurité</b> touchant les données de paie de salariés aux ...](https://www.zonebourse.com/actualite-bourse/deloitte-fait-etat-da-un-incident-de-cybersecurite-touchant-les-donnees-de-paie-de-salaries-aux-eta-ce7850d9db88f722)  
+*Source : zonebourse.com | Publication : 2026-12-12*
 
-- En 2001, créer une entreprise spécialisée en cybersécurité était assez précurseur.
-- D’où vous est venue cette idée?.
-- Isaak Dayan – J’étais convaincu de la nécessité de développer une expertise spécifiquement dédiée à la sécurité des systèmes d’information.
-- À l’époque, ce positionnement constituait un choix stratégique relativement audacieux, dans un marché essentiellement dominé par des intégrateurs généralistes.
+- Les activités de Deloitte aux États-Unis ont été touchées par un incident de cybersécurité impliquant des informations personnelles liées aux.
 
-## [Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy](https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy)  
+## [L'Australie victime d'une vague inédite de cyberattaques amplifiées par l'IA - France 24](https://www.france24.com/fr/asie-pacifique/20261211-cyberattaques-australie)  
+*Source : france24.com | Publication : 2026-12-11*
+
+- L'Australie victime d'une vague inédite de cyberattaques amplifiées par l'IA L'Australie fait face, depuis plusieurs jours, à une vague de cyberattaques d'une ampleur inédite.
+- Alors que les autorités pointent le rôle accélérateur de l'intelligence artificielle, la crise met aussi en cause les défaillances persistantes de la cybersécurité et de la protection des données dans le pays.
+- Publié le : Modifié le : "Nous continuerons à travailler en étroite collaboration avec les experts et les entreprises pour protéger les Australiens contre les cyberattaques", a promis, vendredi 11 décembre, sur X, le Premier ministre australien, Anthony Albanese.
+- Depuis plusieurs jours, l’Australie est confrontée à une vague d'attaques d'une ampleur inhabituelle visant des banques, des administrations, ou encore des supermarchés et magasins de bricolage.
+
+## [Préparation en matière de technologie quantique - OSFI](https://www.osfi-bsif.gc.ca/fr/risques/gestion-du-risque-lie-technologies-du-cyberrisque/page-bulletin-sur-risque-lie-technologies/preparation-en-matiere-technologie-quantique)  
+*Source : osfi-bsif.gc.ca | Publication : 2026-12-11*
+
+- Préparation en matière de technologie quantique Date : Avril 2024 Les Bulletins sur les risques liés aux technologies sont des communiqués de surveillance, diffusés en temps opportun, et portant sur les risques actuels ou émergents en matière de cybersécurité et de technologie, ainsi que sur les bonnes pratiques sectorielles pour la gestion de ces risques.
+- Bien qu’ils ne s’agissent pas de lignes directrices, ceux-ci constituent un complément aux consignes réglementaires du BSIF.
+- Nous encourageons les institutions financières fédérales (IFF) à prendre connaissance de ces bulletins afin de mieux comprendre, préparer, gérer et/ou améliorer leur posture en matière de gestion du risque et de leur environnement de contrôle.
+- 1.
+
+## [Des pirates informatiques auraient pénétré dans deux réseaux du Pentagone](https://www.malwarebytes.com/fr/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks)  
+*Source : malwarebytes.com | Publication : 2026-12-11*
+
+- Dans cet article Un adversaire étranger aurait piraté deux réseaux du Cyber Command américain - Les autorités soupçonnent l'hackers , liée à la Chine, d'avoir utilisé un outil d'intelligence artificielle appelé Artex pour pirater les réseaux de la CIA et du FBI.
+- - Si vous recevez un message concernant une violation de données, consultez le site web officiel ou l'application de l'organisation.
+- - Un adversaire étranger aurait pénétré deux réseaux internes du Cyber Command américain, qui supervise les opérations militaires du Pentagone dans le cyberespace, ont indiqué des sources à NBC News.
+- On ignore encore l'ampleur des dégâts causés par les pirates ni s'ils ont eu accès à des données classifiées.
+
+## [Le secteur énergétique suisse a créé un centre de <b>cybersécurité</b> - Watson](https://www.watson.ch/fr/suisse/energie/323930411-le-secteur-energetique-suisse-a-cree-un-centre-de-cybersecurite)  
+*Source : watson.ch | Publication : 2026-12-11*
+
+- L'Energy Cyber Security Center vient de voir le jour à Aarau.
+- Il a pour but de protéger les infrastructures critiques du pays.
+
+## [Intel : un groupe de <b>ransomware</b> revendique un piratage - FrenchBreaches](https://frenchbreaches.com/blog/intel-cyberattaque-ransomware-piratage)  
+*Source : frenchbreaches.com | Publication : 2026-12-11*
+
+- L'un des plus grands fabricants de semi-conducteurs au monde dans le viseur de cybercriminels.
+- Ce vendredi 11 décembre 2026, le groupe de ransomware The Gentlemen revendique une cyberattaque visant Intel, le géant américain spécialisé dans la conception et la fabrication de processeurs.
+- Le nom de l'entreprise est apparu sur le site de revendication du groupe cybercriminel, accompagné de son logo, d'une présentation de ses activités et d'un compte à rebours de près de dix jours.
+- À ce stade, la réalité de cette intrusion reste à confirmer.
+
+## [L'Estonie, un pays à la pointe de la <b>cybersécurité</b> dans tous les aspects du quotidien - franceinfo](https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-estonie-un-pays-a-la-pointe-de-la-cybersecurite-dans-tous-les-aspects-du-quotidien_8325933.html)  
+*Source : franceinfo.fr | Publication : 2026-12-11*
+
+- L'Estonie, un pays à la pointe de la cybersécurité dans tous les aspects du quotidien En semaine Présenté par Jean-Baptiste Marteau - Rédacteurs en chef Hugo Plagnard - Rédacteurs en chef adjoints Sébastien Renout, Anne-Charlotte Hinet, Ambroise Bouleis - Le week-end Présenté par Laurent Delahousse - Rédacteurs en chef Elsa Pallot - Rédacteurs en chef adjoints Arnaud Comte, Margaux Manière, Julien Gasparutto - Le médiateur de France Télévisions Adressez vos remarques à Pascal Doucet-Bon Pays frontalier de la Russie, l'Estonie continue de soutenir Kiev.
+- Le pays, qui appartient à l'Otan, craint d'être un jour attaqué à son tour par Moscou et se prépare.
+- Il est notamment en pointe dans un domaine : la protection contre les cyberattaques.
+- Ce texte correspond à une partie de la retranscription du reportage ci-dessus.
+
+## [Bitcoin : Le Congrès américain s'inquiète des risques liés à l'IA pour le chiffrement](https://fr.tradingview.com/news/cointribune:f159599f0b858:0/)  
+*Source : fr.tradingview.com | Publication : 2026-12-11*
+
+- Bitcoin : Le Congrès américain s’inquiète des risques liés à l’IA pour le chiffrement Les progrès de l’intelligence artificielle relancent les questions sur la solidité des systèmes de chiffrement.
+- Aux États-Unis, une réunion classifiée avec OpenAI et Anthropic a laissé plusieurs élus avec davantage d’interrogations que de réponses.
+- Le débat porte désormais sur la vitesse de passage à des protections résistantes à l’informatique quantique.
+- Cette inquiétude dépasse les agences fédérales : elle concerne aussi le bitcoin, dont la sécurité repose sur des mécanismes cryptographiques et dont les détenteurs suivent de près ces évolutions techniques récentes.
+
+## [IA, budgets, <b>cybersécurité</b> : Tech.Rocks décrypte les défis des CTO pour 2027](https://www.lemondeinformatique.fr/it-direction/ia-budgets-cybersecurite-tech-rocks-decrypte-les-defis-des-cto-pour-2027)  
 *Source : lemondeinformatique.fr | Publication : 2026-12-11*
 
-- ArticleCybersécurité & Conformité Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes.
-- La cybersécurité de l’administration fiscale française est de nouveau sous le feu des critiques.
-- Dans une décision du 26 novembre, rendue publique le 3 décembre 2026, la Commission nationale de l'informatique et des libertés (CNIL) met en demeure le ministère de l’Action et des Comptes publics de corriger plusieurs manquements à ses obligations en matière de protection des données personnelles.
-- En cause, deux violations de données survenues durant l'été 2026 au sein de la Direction générale des finances publiques (DGFiP).
-
-## [Nicolas Dupont-Aignan et la sécurité nationale à l'ère de l'IA - Présidentielle 2027](https://www.elyseescope.com/le-radar/nicolas-dupont-aignan-et-la-securite-nationale)  
-*Source : elyseescope.com | Publication : 2026-12-11*
-
-- Nicolas Dupont-Aignan et la sécurité nationale à l'ère de l'IA Nicolas Dupont-Aignan, président de Debout la France, a fait de la sécurité nationale un pilier de son programme pour l'élection présidentielle de 2027.
-- Face aux avancées rapides de l'intelligence artificielle (IA), il propose plusieurs mesures pour renforcer la sécurité du pays.
-- Nicolas Dupont-Aignan et la sécurité nationale à l'ère de l'IA Nicolas Dupont-Aignan, président de Debout la France et candidat à l'élection présidentielle de 2027, a fait de la sécurité nationale un pilier de son programme.
-- Face aux avancées rapides de l'intelligence artificielle (IA), il propose plusieurs mesures pour renforcer la sécurité du pays.
-
-## [Séoul cherche à développer un modèle de <b>cybersécurité</b> basé sur l'IA afin d'automatiser la ...](https://fr.yna.co.kr/view/MYH20261211008900884?section=video/videos)  
-*Source : fr.yna.co.kr | Publication : 2026-12-11*
-
-- Séoul cherche à développer un modèle de cybersécurité basé sur l'IA afin d'automatiser la détection des menaces et les réponses 11.12.2026 à 11h00 replay time00:53 SEOUL, 10 déc.
-- -- Le Bureau de la sécurité nationale a établi une série de stratégies nationales pour la cybersécurité afin de faire face aux menaces en ligne qui deviennent de plus en plus sophistiquées avec le développement de l'intelligence artificielle (IA), a fait savoir ce jeudi le bureau présidentiel.
-- Le plan a été élaboré conjointement par les ministères de la Science, des Affaires étrangères et de la Défense face à la nécessité d'une coordination au sein du gouvernement pour mieux protéger la population et la sécurité nationale des menaces croissantes basées sur l'IA, a déclaré Cheong Wa Dae.
-- En vertu de ces stratégies, le gouvernement cherchera à développer un système automatisé basé sur l'IA et destiné à détecter, analyser et répondre aux menaces contre la cybersécurité, ainsi qu'un modèle national basé sur l'IA pour la cybersécurité.
-
-## [L'Union européenne va sanctionner l'Iran après la série de cyberattaques qui lui ont été ...](https://www.bfmtv.com/tech/cybersecurite/l-union-europeenne-va-sanctionner-l-iran-apres-la-serie-de-cyberattaques-qui-lui-ont-ete-attribuees-et-qui-ont-vise-les-systemes-de-refrigeration-de-supermarches-en-europe_AD-202612100640.html)  
-*Source : bfmtv.com | Publication : 2026-12-10*
-
-- L'Union européenne va sanctionner l’Iran après la série de cyberattaques qui lui ont été attribuées et qui ont visé les systèmes de réfrigération de supermarchés en Europe L'Union européenne est sur le point d'approuver un nouveau régime de sanctions contre l'Iran relatif aux récentes cyberattaques contre des systèmes de réfrigération de la grande distribution, ont indiqué jeudi 10 décembre des sources diplomatiques.
-- La France, qui a attribué à l'Iran la responsabilité d'une vaste cyberattaque survenue en octobre sur son territoire, comptait parmi les pays membres plaidant pour sanctionner les responsables de ce piratage.
-- Paris en première ligne Après un accord intervenu mercredi entre les Vingt-Sept, au niveau des ambassadeurs, ces sanctions devraient être officiellement approuvées lundi lors d'une réunion des chefs de la diplomatie des pays membres.
-- Paris a pointé du doigt une unité cyber relevant du corps des Gardiens de la révolution en Iran, ce que Téhéran a contesté, dénonçant des "accusations infondées".
-
-## [Cyberattaque au CHU de Bordeaux. « Ce ne sont pas de gentils pirates mais des criminels](https://www.sudouest.fr/economie/cybersecurite/cyberattaque-au-chu-de-bordeaux-ce-ne-sont-pas-de-gentils-pirates-mais-des-criminels-denonce-le-directeur-apres-le-vol-de-millions-de-dossiers-medicaux-31852415.php)  
-*Source : sudouest.fr | Publication : 2026-12-10*
-
-- Le CHU de Bordeaux fait le point pour « Sud Ouest » sur la cyberattaque subie fin novembre : fonctionnement des services préservé, enquête toujours ouverte et consignes de prudence pour les patients Le directeur général du CHU de Bordeaux Vincent-Nicolas Delpech et le directeur du numérique Sébastien Florek reviennent sur l’attaque constatée le 23 novembre.
-- Cette cyberattaque pourrait constituer l’une des plus importantes violations de données de santé jamais recensées en France.
-
-## [<b>Cybersécurité</b>: tous les services web de l'Etat de Neuchâtel sont rétablis - ArcInfo](https://www.arcinfo.ch/neuchatel-canton/cybersecurite-tous-les-services-web-de-letat-de-neuchatel-sont-retablis-1525001)  
-*Source : arcinfo.ch | Publication : 2026-12-10*
-
-- Cybersécurité: tous les services web de l’Etat de Neuchâtel sont rétablis Votre publicité ici avec IMPACT_medias Cybersécurité: tous les services web de l’Etat de Neuchâtel sont rétablis Mis hors ligne suite à une faille de sécurité critique, les sites et applications du Canton de Neuchâtel sont à nouveau accessibles, comme l’a annoncé «ArcInfo» hier soir mercredi 9 décembre.
-- Les analyses menées par le service informatique cantonal n’ont révélé aucune trace de cyberattaque.
-- Votre publicité ici avec IMPACT_medias.
-
-## [730 000 cartes bancaires ont été piratées par deux IA - 01net.com](https://www.01net.com/actualites/730-000-cartes-bancaires-ont-ete-piratees-par-deux-ia.html)  
-*Source : 01net.com | Publication : 2026-12-10*
-
-- Après une cyberattaque contre Perplexity, l’intelligence artificielle a de nouveau été utilisée dans une autre attaque pirate.
-- Cette fois-ci, ce sont des prestataires de paiement qui ont été ciblés, avec 737 793 numéros de cartes bancaires uniques, dont plusieurs dizaines de milliers de cartes françaises.
-- Les pirates ont réussi à mener une cyberattaque avec des moyens limités SOCRadar, société de cybersécurité, a publié ce 30 novembre un rapport complet sur sa découverte.
-- Elle explique avoir découvert un serveur d’attaquant resté exposé sur Internet, contenant un répertoire de travail de l’opération menée par des pirates inconnus (il n’y a peut-être qu’une seule personne derrière) : outils, journaux des agents IA et surtout données volées.
-
-## [Incident de <b>cybersécurité</b> : la majorité des services rétablis au N.-B. | Radio-Canada](https://ici.radio-canada.ca/article/info/2306420/site-gouvernement-nb-cybersecurite-faille-ia)  
-*Source : ici.radio-canada.ca | Publication : 2026-12-10*
-
-- Incident de cybersécurité : la majorité des services rétablis au N.-B.
-- Environ 70 pages web du gouvernement du Nouveau-Brunswick ont été désactivées temporairement, mercredi, en raison d'une faille de cybersécurité.
-- (Photo d'archives) Photo : Getty Images / d3sign Le gouvernement du Nouveau-Brunswick a désactivé temporairement, mercredi, environ 70 pages web en raison d’un incident de cybersécurité.
-- Il confirme, jeudi midi, que la « majorité des pages concernées » ont été rétablies.
+- ArticleIT & Direction IA, budgets, cybersécurité : Tech.Rocks décrypte les défis des CTO pour 2027 Rachetée par Sfeir, la communauté Tech.Rocks prépare son expansion européenne à l'horizon 2028.
+- Dans un entretien accordé au Monde Informatique, sa directrice générale, Noémie Coget, revient sur les préoccupations de ses 4 500 membres à l'approche de 2027 : incertitudes budgétaires, industrialisation de l'IA, transformation des organisations, souveraineté numérique et cybersécurité.
+- Elle détaille également les garanties d'indépendance obtenues dans le cadre de cette acquisition.
+- Le Monde Informatique : Dix ans après sa création, que représente Tech.Rocks dans l'écosystème technologique français et comment sa mission auprès des CTO a-t-elle évolué ?.
