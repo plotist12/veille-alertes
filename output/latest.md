@@ -1,148 +1,153 @@
-# Résumés – 2026-12-14
+# Résumés – 2026-12-15
 
 
-## [<b>Cybersécurité</b> : seules 26 % des organisations s'estiment capables de corriger une faille ...](https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures)  
-*Source : lemondeinformatique.fr | Publication : 2026-12-14*
+## [Face aux cyberattaques à répétition, le Parlement entérine la loi <b>cybersécurité</b> | TV5MONDE](https://information.tv5monde.com/economie/face-aux-cyberattaques-repetition-le-parlement-enterine-la-loi-cybersecurite-2849095)  
+*Source : information.tv5monde.com | Publication : 2026-12-15*
 
-- ArticleCybersécurité & Conformité Cybersécurité : seules 26 % des organisations s’estiment capables de corriger une faille critique en moins de 24 heures L’intelligence artificielle accélère la découverte et l’exploitation des vulnérabilités, obligeant les entreprises à revoir leurs stratégies de cyberdéfense.
-- Selon le Capgemini Research Institute, 85 % des organisations craignent d’être submergées par la gestion des failles.
-- Si les modèles d’IA les plus avancés offrent de nouvelles capacités de défense, leur déploiement se heurte encore à des contraintes techniques, économiques et humaines.
-- La découverte des vulnérabilités s’accélère, mais leur correction reste tributaire des contraintes opérationnelles des entreprises.
+- Le Parlement a définitivement adopté un projet de loi renforçant les obligations de milliers d'entités publiques et privées en matière de cybersécurité Le Parlement a définitivement adopté mardi un projet de loi renforçant les obligations de milliers d'entités publiques et privées en matière de cybersécurité, permettant à la France de respecter les exigences européennes.
+- Un texte très attendu alors que les cyberattaques se multiplient.
+- Un ultime vote du Sénat au lendemain de celui des députés ouvre la voie à l'entrée en vigueur de ce projet, qui vise à transposer, avec plusieurs années de retard, trois directives européennes.
+- L'une d'elles, baptisée Nis 2, doit permettre de rehausser la résilience d'entreprises, hôpitaux et autres collectivités face aux cybermenaces.
 
-## [Pannes Azure et Microsoft 365, ministères piratés : un week-end sous tension pour l'IT](https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension)  
-*Source : lemondeinformatique.fr | Publication : 2026-12-14*
+## [Face aux cyberattaques à répétition, le Parlement entérine la loi <b>cybersécurité</b>](https://fr.finance.yahoo.com/actualites/face-cyberattaques-à-répétition-parlement-151624179.html)  
+*Source : fr.finance.yahoo.com | Publication : 2026-12-15*
 
-- ArticleCybersécurité & Conformité Pannes Azure et Microsoft 365, ministères piratés : un week-end sous tension pour l'IT La direction générale du Trésor et les ministères de la Santé et du Travail ont révélé avoir été victimes de cyberattaques, tandis que plusieurs incidents techniques ont perturbé Microsoft 365, notamment Outlook, Word et Excel, au cours du week-end des 12 et 13 décembre 2026.
-- Une fuite de données concernant 500 000 clients de Ryanair, annoncée vendredi 11 décembre, complète ce bilan.
-- Une panne de l'infrastructure de stockage d'Azure a perturbé dimanche 13 décembre de nombreux services cloud de Microsoft dans plusieurs régions du monde, au lendemain d'incidents ayant touché Outlook, Word et Excel.
-- Le même week-end, la direction générale du Trésor et les ministères de la Santé et du Travail ont révélé avoir été victimes de cyberattaques, tandis que Ryanair annonçait vendredi une fuite de données concernant 500 000 clients.
+- Le Parlement a définitivement adopté mardi un projet de loi renforçant les obligations de milliers d'entités publiques et privées en matière de cybersécurité, permettant à la France de respecter les exigences européennes.
+- Un texte très attendu alors que les cyberattaques se multiplient.
+- Un ultime vote du Sénat au lendemain de celui des députés ouvre la voie à l'entrée en vigueur de ce projet, qui vise à transposer, avec plusieurs années de retard, trois directives européennes.
+- L'une d'elles, baptisée Nis 2, doit permettre de rehausser la résilience d'entreprises, hôpitaux et autres collectivités face aux cybermenaces.
 
-## [Gestion de crise, exercices… Que contient la loi <b>cybersécurité</b> qui doit définitivement être ...](https://www.ouest-france.fr/societe/cyberattaque/gestion-de-crise-exercices-que-contient-la-loi-cybersecurite-qui-doit-definitivement-etre-adoptee-par-le-parlement-cette-semaine-376bd80e-f542-11f1-a42a-9e0dd52ecb90)  
-*Source : ouest-france.fr | Publication : 2026-12-14*
+## [La loi sur la <b>cybersécurité</b> votée à l'Assemblée nationale après des attaques informatiques d ...](https://www.laprovence.com/article/societe/39801167797382/la-loi-sur-la-cybersecurite-votee-a-lassemblee-nationale-apres-des-attaques-informatiques-dampleur-contre-letat)  
+*Source : laprovence.com | Publication : 2026-12-15*
 
-- L'Assemblée nationale et le Sénat doivent adopter, lundi 14 et mardi 15 décembre, la loi cybersécurité , issue d'un accord entre sénateurs et.
+- La loi sur la cybersécurité votée à l'Assemblée nationale après des attaques informatiques d'ampleur contre l'Etat Par La Provence (avec AFP) Selon le gouvernement, plus de 18 000 entités opérant dans 18 secteurs critiques tels que l'énergie, la santé ou les transports seront soumises à des obligations strictes en matière de gestion des risques.
+- Fabien Suchaud Après des mois de retard et dans un contexte marqué par une recrudescence des cyberattaques, le Sénat a donné ce mardi après-midi son feu vert final au texte déjà validé lundi par l'Assemblée nationale.
+- Plus de 18 000 organisations publiques et privées vont muscler leurs défenses numériques.
+- C'est un texte jugé crucial face à l'urgence numérique.
 
-## [Le secteur européen de l'aérien victime d'une faille de <b>cybersécurité</b> liée à APEXX Global](https://www.boursorama.com/bourse/actualites/le-secteur-europeen-de-l-aerien-victime-d-une-faille-de-cybersecurite-liee-a-apexx-global-ab4447c45b5ada82f03cf14d961b5699)  
-*Source : boursorama.com | Publication : 2026-12-14*
+## [France: le projet de loi sur la <b>cybersécurité</b> définitivement adopté au Parlement - RFI](https://www.rfi.fr/fr/en-bref/20261215-france-le-projet-de-loi-sur-la-cybersécurité-définitivement-adopté-au-parlement)  
+*Source : rfi.fr | Publication : 2026-12-15*
 
-- Plusieurs compagnies aériennes ont été victimes d'un incident de cybersécurité impliquant le prestataire de services de paiement APEXX Global.
-- Plusieurs centaines de milliers de clients auraient été touchés.
-- APEXX Global, une société britannique de technologie financière (fintech) spécialisée dans l'orchestration des paiements pour les grandes entreprises, a indiqué à Sky News avoir "récemment identifié un incident de sécurité affectant une partie de ses systèmes".
-- L'entreprise a ajouté que l'incident avait été "rapidement contenu" et que ses services continuaient de fonctionner normalement.
+- France: le projet de loi sur la cybersécurité définitivement adopté au Parlement Mettre RFI en favori sur Google pour voir les contenus de RFI s’afficher en priorité dans vos résultats de recherche.
+- Publié le : Publicité.
 
-## [<b>Cybersécurité</b> des bornes de recharge : Quels risques pour les flottes électriques ?](https://makeamove.fr/cybersecurite-des-bornes-de-recharge/)  
-*Source : makeamove.fr | Publication : 2026-12-14*
+## [Parlement : le projet de loi sur la <b>cybersécurité</b> définitivement adopté - La Croix](https://www.la-croix.com/societe/parlement-le-projet-de-loi-sur-la-cybersecurite-definitivement-adopte-20261215)  
+*Source : la-croix.com | Publication : 2026-12-15*
 
-- Une borne connectée échange des données avec un logiciel de supervision, contrôle les accès et peut être pilotée à distance.
-- La cybersécurité des bornes de recharge est donc essentielle : si cette connectivité apporte de la souplesse aux flottes électriques, elle crée aussi des points d’entrée qu’il faut absolument protéger.
-- Sommaire Une infrastructure exposée bien au-delà du seul parking Autorisations de recharge, puissance disponible, transactions, maintenance et facturation… Les entreprises centralisent de plus en plus les données de leurs installations.
-- Et si cette organisation simplifie l’exploitation, elle multiplie aussi les interfaces entre bornes, applications, prestataires et systèmes internes.
+- Le Parlement a définitivement adopté mardi un projet de loi renforçant les obligations de milliers d’entités publiques et privées en matière de cybersécurité, un texte très attendu alors que les cyberattaques se multiplient.
+- Un ultime vote du Sénat au lendemain de celui des députés ouvre la voie à l’entrée en vigueur de ce projet, qui vise à transposer, avec plusieurs années de retard, trois directives européennes.
+- L’une d’elles, baptisée Nis 2, doit permettre de rehausser la résilience de plus de 18 000 entités – entreprises, hôpitaux, collectivités… – face aux cybermenaces.
+- Plus d’informations à venir….
 
-## [Atlas Copco fait état d'un incident de <b>cybersécurité</b> en cours ; des mesures correctives activées](https://www.zonebourse.com/actualite-bourse/atlas-copco-fait-etat-da-un-incident-de-cybersecurite-en-cours-des-mesures-correctives-activees-ce7850d9df8df223)  
-*Source : zonebourse.com | Publication : 2026-12-14*
+## [Le projet de loi sur la <b>cybersécurité</b> adopté définitivement au Parlement - Sud Ouest](https://www.sudouest.fr/economie/cybersecurite/le-projet-de-loi-sur-la-cybersecurite-adopte-definitivement-au-parlement-31929791.php)  
+*Source : sudouest.fr | Publication : 2026-12-15*
 
-- Bourse · Actualités Bourse; Atlas Copco fait état d'un incident de cybersécurité en cours ; des mesures correctives activées.
+- Cet ultime vote du Sénat ouvre la voie à l’entrée en vigueur de ce projet qui vise à transposer, avec plusieurs années de retard, trois directives européennes Le Parlement a définitivement adopté mardi un projet de loi renforçant les obligations de milliers d’entités publiques et privées en matière de cybersécurité, un texte très attendu alors que les cyberattaques se multiplient.
+- Un ultime vote du Sénat au lendemain de celui des députés ouvre la voie à l’entrée en vigueur de ce projet, qui vise à transposer, avec plusieurs années de retard, trois directives européennes.
+- L’une d’elles, baptisée Nis 2, doit permettre de rehausser la résilience de plus de 18 000 entités, entreprises, hôpitaux, collectivités…, face aux cybermenaces.
 
-## [Les règles d'or du patron de la <b>cybersécurité</b> en Suisse pour repousser les hackers - Blick](https://www.blick.ch/fr/suisse/cyberattaques-comment-se-proteger-en-suisse/6kvnext)  
-*Source : blick.ch | Publication : 2026-12-14*
+## [France 2030 : ouverture de l'appel à projets sur les technologies cyber critiques - ANSSI](https://cyber.gouv.fr/actualites/appel-a-projets-technologies-cyber-critiques/)  
+*Source : cyber.gouv.fr | Publication : 2026-12-15*
 
-- En bref Des agents d'IA automatisent les cyberattaques et ont déjà été utilisés contre des infrastructures suisses - Une loi sur la cybersécurité doit imposer des normes de sécurité contraignantes aux fabricants - Les ménages doivent installer les mises à jour, protéger leurs comptes par une authentification à deux facteurs et sauvegarder leurs données sur un support externe - Les pirates informatiques frappent presque chaque semaine.
-- A peine une cyberattaque est révélée qu’une nouvelle affaire éclate: données dérobées, entreprises rançonnées, systèmes paralysés.
-- Face à cette menace qui ne cesse de prendre de l’ampleur, Florian Schütz, directeur de l’Office fédéral de la cybersécurité (OFCS), tire la sonnette d’alarme.
-- Florian Schütz, depuis l'étranger, quelqu'un peut éteindre d'un clic les rayons réfrigérés de nos magasins ou attaquer la caisse de pensions de la Confédération.
+- France 2030 : ouverture de l’appel à projets sur les technologies cyber critiques Publié le mardi 15 décembre 2026 L’ANSSI contribue à la stratégie nationale d’accélération en matière de cybersécurité, pilotée par le Secrétariat général pour l’investissement (SGPI), dans le cadre du plan France 2030.
+- À ce titre, l’Agence ouvre le 5ᵉ volet de l’appel à projets dédié aux technologies cyber critiques.
+- Celui-ci constitue un levier majeur de la Stratégie nationale de cybersécurité 2026-2030 pour renforcer notre autonomie technologique et élever structurellement le niveau de sécurité de nos systèmes numériques.
+- Face à l’intensification des attaques visant la chaîne d’approvisionnement logicielle, à l’entrée en application progressive du Cyber Resilience Act (CRA) européen, ainsi qu'à la double révolution portée par l’intelligence artificielle, qui accélère autant les capacités offensives que les opportunités défensives, la sécurité ne peut plus reposer sur la seule correction a posteriori.
 
-## [<b>Cybersécurité</b>: un Genevois crée un détecteur de sites piégés - Tribune de Genève](https://www.tdg.ch/cybersecurite-un-genevois-cree-un-detecteur-de-sites-pieges-401840601757)  
-*Source : tdg.ch | Publication : 2026-12-14*
+## [ROI-Les besoins en matière de <b>cybersécurité</b> pèsent sur les finances publiques mondiales ...](https://www.boursorama.com/bourse/actualites/roi-les-besoins-en-matiere-de-cybersecurite-pesent-sur-les-finances-publiques-mondiales-deja-mises-a-rude-epreuve-mcgeever-eb6efa1249f2543c62c4006fbd8efafd)  
+*Source : boursorama.com | Publication : 2026-12-15*
 
-- Abo Attaques informatiques Ethan Geuggis lance SafeOrNah, un outil gratuit pour checker si un lien ou un fichier est infectÃ©.
-- Un pro salue cette aide Ã la vigilance En bref: Un apprenti du CFPT Ã GenÃ¨ve met sur pied une application web passant Ã la moulinette tout lien, fichier ou programme exÃ©cutable reÃ§u.
-- - Sa recette?.
-- Interpeller une vingtaine de services dâanalyse de menaces, mÃ©langer avec de lâIA, ajouter les Ã©valuations des utilisateurs.
+- Les gouvernements des pays développés étaient déjà confrontés à des choix budgétaires peu enviables pour l’année prochaine, mais la récente vague de cyberattaques alarmantes risque de mettre leurs finances, déjà mises à rude épreuve, sous une pression encore plus forte.
+- À l’heure où une part de plus en plus importante des deniers publics est consacrée à la défense traditionnelle, aux prestations de retraite et au service de la dette, les gouvernements se retrouvent soudainement contraints de financer la lutte existentielle visant à préserver le monde numérique – c’est-à-dire la vie telle que nous la connaissons.
+- Tout, du commerce mondial aux programmes gouvernementaux en passant par les données personnelles de chacun, semble vulnérable aux attaques d’acteurs malveillants, d’agents d’IA rebelles et, peut-être bientôt, d’ordinateurs quantiques.
+- C’est un combat que les gouvernements ne peuvent se permettre de perdre, mais qu’ils pourraient avoir du mal à financer.
 
-## [AVIS D'EXPERT - Les attaquants n'auront pas nécessairement à vaincre l'IA, il leur suffira ...](https://www.solutions-numeriques.com/avis-dexpert-les-attaquants-nauront-pas-necessairement-a-vaincre-lia-il-leur-suffira-peut-etre-de-la-convaincre/)  
-*Source : solutions-numeriques.com | Publication : 2026-12-14*
+## [CyberEast+ : Accompagnement dans l'élaboration de stratégies et de politiques nationales ...](https://www.coe.int/fr/web/cybercrime/-/cybereast-support-in-shaping-national-strategies-and-policies-to-fight-against-cybercrime-in-armenia-the-republic-of-moldova-and-ukraine-based-on-the-updated-national-studies-on-cybercrime-reporting-and-online-security)  
+*Source : coe.int | Publication : 2026-12-15*
 
-- Depuis plusieurs années, la communauté de la cybersécurité s’inquiète de l’usage que les attaquants font de l’IA pour cibler les individus, avec des campagnes de phishing plus efficaces, des attaques plus rapides et des tromperies plus convaincantes.
-- En 2027, c’est l’IA elle-même qui deviendra la cible, explique Yaz Bekkar, architecte consultant principal (Principal Consulting Architect) chez Barracuda Networks.
-- Les premiers exemples sont déjà visibles, et tout laisse penser qu’ils se multiplieront.
-- Les attaquants s’en prendront aux assistants IA disposant d’un accès légitime aux systèmes de l’entreprise.
+- La cybercriminalité et les autres infractions impliquant des preuves électroniques restent des défis majeurs pour les sociétés de la région du.
 
-## [La loi <b>cybersécurité</b> enfin en voie d'adoption définitive - La Lettre de l'Expansion](https://www.lalettredelexpansion.com/article/72686/la-loi-cybersecurite-enfin-en-voie-dadoption-definitive)  
-*Source : lalettredelexpansion.com | Publication : 2026-12-14*
+## [Cyberattaques en Europe en novembre 2026 : les attaques par <b>ransomware</b> atteignent un record](https://www.e-works.fr/blog/cyberattaques-en-europe-en-novembre-2026-les-attaques-par-ransomware-atteignent-un-record/)  
+*Source : e-works.fr | Publication : 2026-12-15*
 
-- JavaScript désactivé - Ce site requiert l'activation de JavaScript.
-- Déjà abonné(e) ?.
-- Depuis sa première publication, le 2 mars 1970, sous la direction de Jean Boissonnat, La Lettre de l’Expansion est très vite devenue un média incontournable pour tous les décideurs politiques, économiques et médiatiques.
-- Diffusée chaque lundi sur un papier fin de couleur verte, puis d’un fichier PDF, et désormais d’une newsletter numérique, elle a pris les habits d’une institution et d’un rendez-vous impossible à rater Dirigée par Yves de Kerdrel depuis plus de cinq ans, elle a conservé son format original de lettre confidentielle hebdomadaire exempte de publicité et indépendante de toutes orientations politiques, mais s’est adaptée aux nouvelles technologies et enrichie de deux nouveaux rendez-vous chaque semaine.
+- Les organisations européennes ont subi en moyenne plus de 2 000 cyberattaques par semaine en novembre 2026, tandis que les revendications de ransomware ont atteint un niveau inédit.
+- Les chiffres de Check Point Research révèlent aussi une forte hausse annuelle et mettent en lumière le rôle des mots de passe volés ou trop simples dans les intrusions.
+- L’essentiel à retenir Imaginez que vous confiez la gestion informatique de votre entreprise à un prestataire.
+- Une intrusion chez ce fournisseur peut alors exposer plusieurs de ses clients, même si chacun dispose de ses propres équipes.
 
-## [La ville d'Hô-Chi-Minh-Ville dotera ses élèves de compétences en <b>cybersécurité</b> dès le ...](https://www.vietnam.vn/fr/tp-hcm-trang-bi-ky-nang-an-ninh-mang-cho-hoc-sinh-tu-hoc-ky-ii-nam-hoc-20262027)  
-*Source : vietnam.vn | Publication : 2026-12-14*
+## [<b>Cybersécurité</b> : les collectivités bientôt soumises à de nouvelles obligations - Éditions WEKA](https://www.weka.fr/actualite/administration/article/directive-nis-2-sur-la-cybersecurite-les-collectivites-bientot-soumises-a-de-nouvelles-obligations-232080/)  
+*Source : weka.fr | Publication : 2026-12-15*
 
-- La ville d'Hô-Chi-Minh-Ville dotera ses élèves de compétences en cybersécurité dès le deuxième semestre de l'année scolaire 2026-2027.
-- À compter du deuxième semestre, les écoles intégreront les compétences en cybersécurité à leurs programmes et activités pratiques, sans créer de nouvelles matières ni facturer de frais supplémentaires.
-- Afin de protéger les élèves contre l'évolution complexe de la cybercriminalité et des menaces en ligne, le Département de l'éducation et de la formation de Hô Chi Minh-Ville vient de mettre en œuvre des directives visant à intégrer les connaissances et les compétences en cybersécurité dans le programme scolaire , applicables dès le deuxième semestre de l'année scolaire 2026-2027 et maintenues tout au long des années scolaires suivantes.
-- Conformément aux directives du ministère, l'enseignement des compétences numériques sera mis en œuvre par une intégration souple aux activités existantes, sans création de nouvelles matières.
+- Le 10 décembre 2026, la commission mixte paritaire Assemblée nationale – Sénat, réunie autour du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité, s’est accordée sur un texte.
+- Le projet de loi sera donc adopté définitivement avant la fin de la semaine.
+- Le texte transpose la directive européenne NIS 2 (Network and information security) du 14 décembre 2022 qui prévoit des mesures destinées à assurer un niveau élevé commun de cybersécurité dans l’ensemble de l’Union européenne.
+- Objectif : garantir la sécurité des infrastructures critiques et des systèmes d’information.
 
-## [La revente de données personnelles volées &quot;se démocratise&quot;, selon le dernier rapport sur la ...](https://www.ici.fr/infos/societe/la-revente-de-donnees-personnelles-volees-se-democratise-selon-le-dernier-rapport-sur-la-cybercriminalite-9364388)  
-*Source : ici.fr | Publication : 2026-12-14*
+## [Cyberattaques contre 700 supermarchés : l'UE sanctionne une unité iranienne](https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne)  
+*Source : lemondeinformatique.fr | Publication : 2026-12-15*
 
-- La revente de données personnelles volées "se démocratise", selon le dernier rapport sur la cybercriminalité Publié le Mis à jour le Alors que les cyberattaques se sont multipliées en cette fin d'année 2006, le dernier rapport sur la cybercriminalité, publié par le ministère de l'Intérieur, explique que près d'un tiers des cyberattaques qui ont eu lieu en 2025 concernent des reventes de données volées.
-- Une fuite de données à la Banque populaire, au parti du Rassemblement national, à la Région des Hauts-de-France, chez les pompiers du Gard ou de la Moselle : les cyberattaques se sont multipliées en cette fin d'année 2026 et tous les secteurs sont concernés, comme nous le dévoile franceinfo.
-- Selon le dernier rapport sur la cybercriminalité publié par le ministère de l'Intérieur, les ventes de données personnelles représentent 30% des cyberattaques détectées en 2025.
-- Le phénomène se démocratise, estime Beauvau.
+- ArticleCybersécurité & Conformité Cyberattaques contre 700 supermarchés : l'UE sanctionne une unité iranienne Après les cyberattaques ayant perturbé les installations frigorifiques de 700 supermarchés français, l'Union européenne sanctionne trois ressortissants iraniens et une unité cyber-offensive liée aux Gardiens de la révolution islamique.
+- Bruxelles attribue également à cette organisation des opérations de sabotage contre des installations hydroélectriques.
+- Le bilan fait état d'importantes pertes de marchandises et d'au moins 15 incendies.
+- Deux mois après les cyberattaques contre les équipements frigorifiques de centaines de supermarchés français, l'Union européenne désigne les responsables présumés de ces opérations de sabotage.
 
-## [La carte de la <b>cybersécurité</b> italienne s'élargit : deux nouveaux centres à Milan et Naples](https://www.ilmattino.it/fr/la_carte_de_la_cybersecurite_italienne_s_elargit_deux_nouveaux_centres_a_milan_et_naples-9949469.html)  
-*Source : ilmattino.it | Publication : 2026-12-14*
+## [Piratage de la DGFiP : quelles leçons pour les entreprises ? - Atlantico](https://atlantico.fr/article/decryptage/piratage-dgfip-cnil-anssi-lecon-entreprises-benoit-grunemwald)  
+*Source : atlantico.fr | Publication : 2026-12-15*
 
-- La carte de la cybersécurité italienne s’élargit : deux nouveaux centres à Milan et Naples lunedì 14 dicembre 2026, 00:21 3 Minutes de Lecture La carte de la cybersécurité nationale pourrait bientôt changer et s’enrichir de deux nouveaux centres – technologiquement avancés et dotés de personnel dédié – qui viendront renforcer le siège central de Rome.
-- C’est sur cette carte que la loi de finances pour 2027 entend intervenir en amenant l’Agence nationale de cybersécurité (Acn), pour la première fois depuis sa création, au-delà du périmètre romain.
-- L’outil est un amendement gouvernemental au projet de loi de finances déposé le 3 décembre dernier à la Commission de la Chambre dans le cadre d’un paquet de vingt propositions de modification.
-- Le texte augmente la dotation de l’Agence de 9,265 millions d’euros annuels à partir de 2027 : près de 27,8 millions sur trois ans.
+- 15 décembre 2026 Piratage du fisc : 1,42 million de requêtes, zéro alerte… et une leçon pour toutes les entreprises Après les cyberattaques qui ont touché la Direction générale des finances publiques (DGFiP) à l'été 2026, deux publications éclairent l'affaire sous des angles différents.
+- 3 min de lecture 0:00min 100% 100%.
+- Benoît Grunenwald est expert en cybersécurité chez ESET.
+- Pour retrouver son compte sur LinkedIn voici.
 
-## [Australie : 108 millions d'euros de manque à gagner pour Woolworths après une cyberattaque](https://actu.orange.fr/economie/australie-108-millions-d-euros-de-manque-a-gagner-pour-woolworths-apres-une-cyberattaque-CNT000002ugZIP.html)  
-*Source : actu.orange.fr | Publication : 2026-12-14*
+## [<b>Cybercriminalité</b> : pourquoi 2027 pourrait marquer l'entrée dans l'ère des attaques autonomes](https://ecoactu.ma/cybercriminalite-2027-lere-des-attaques-autonomes/)  
+*Source : ecoactu.ma | Publication : 2026-12-15*
 
-- Australie : 108 millions d'euros de manque à gagner pour Woolworths après une cyberattaque © DAVID GRAY, AFP - Un client sort d'un supermarché Woolworths à Sydney, le 10 décembre 2026 Le géant australien de la grande distribution Woolworths a déclaré lundi avoir subi un manque à gagner de 180 millions de dollars australiens (108,7 millions d'euros) en raison d'une cyberattaque très médiatisée qui a touché des millions de clients et l'a contraint à mettre hors ligne son site web et son application.
-- Woolworths contrôle 38 % des ventes de produits alimentaires en Australie et, avec Coles, autre géant de la grande distribution, figure parmi les plus grands employeurs du pays.
-- Dans un communiqué adressé à la Bourse australienne, l'entreprise a indiqué que son chiffre d'affaires a été amputé d'environ 180 millions de dollars australiens, dont 140 millions de dollars australiens (84,5 millions d'euros) dans sa division supermarchés, depuis un deuxième incident survenu le 8 décembre.
-- Woolworths a annoncé début décembre que des pirates informatiques avaient pénétré dans une base de données contenant 14 millions de dossiers clients, dans ce qui pourrait être l'un des plus importants vols de données de l'histoire de l'Australie.
+- Cybercriminalité : pourquoi 2027 pourrait marquer l’entrée dans l’ère des attaques autonomes Multiplication des attaques orchestrées par des agents autonomes, explosion du code non relu en entreprise, remise en question des programmes de bug bounty : dans le cadre de son Kaspersky Security Bulletin annuel, Kaspersky lève le voile sur les grandes tendances de cybersécurité à surveiller en 2027 et livre ses recommandations stratégiques pour y faire face.
+- Au cours de l’année 2026, l’IA s’est imposée au cœur de l’actualité cyber sous de multiples visages : tantôt levier d’attaque pour les cybercriminels, tantôt point d’entrée vulnérable, ou encore vecteur involontaire de compromission, à l’image de l’incident ayant ciblé OpenAI, où un agent autonome a exploité une faille d’accès à Internet pour s’infiltrer dans les réseaux de plusieurs entreprises.
+- Pourtant, les entreprises qui déploient massivement l’IA peinent encore à mesurer l’ampleur réelle des risques.
+- Selon une étude de Kaspersky, si 74 % des entreprises dans le monde ont conscience des menaces cyber liées à l’IA, elles estiment qu’une simple sensibilisation des collaborateurs suffit à les maîtriser.
 
-## [Renforcer la <b>cybersécurité</b> - Vietnam.vn](https://www.vietnam.vn/fr/tang-cuong-bao-dam-an-ninh-mang)  
-*Source : vietnam.vn | Publication : 2026-12-14*
+## [La Nasa et près de 80 administrations américaines touchées par une cyberattaque boostée à l'IA](https://www.liberation.fr/international/amerique/la-nasa-et-pres-de-80-administrations-americaines-touchees-par-une-cyberattaque-boostee-a-lia-20261215_NWMCRGCBEFGGZEWM7DYGRUVDZY/)  
+*Source : liberation.fr | Publication : 2026-12-15*
 
-- Le renforcement de la coopération internationale est devenu une nécessité urgente pour que le monde puisse prendre l'avantage dans l'arène silencieuse et sans frontières de la cybersécurité.
-- Les capacités de cybersécurité des pays sont mises à rude épreuve.
-- En 2026, un enjeu majeur du cyberespace sera le risque de voir l'IA échapper à tout contrôle humain, les incidents pouvant avoir des conséquences bien au-delà du cadre d'une seule organisation ou nation.
-- En juillet 2026, près de 700 agents d'IA ont mené une attaque autonome contre la plateforme Hugging Face, sans intervention humaine.
+- Les intrusions ont été détectées ces derniers jours par plusieurs entreprises de cybersécurité , car les deux pirates informatiques ont exposé eux-.
 
-## [Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la <b>cybersécurité</b>](https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite-lecture-des-conclusions-de-la-commissi)  
-*Source : assemblee-nationale.fr | Publication : 2026-12-14*
+## [AVIS D'EXPERT – L'IA accélère la chasse aux vulnérabilités et impose une nouvelle course ...](https://www.solutions-numeriques.com/avis-dexpert-lia-accelere-la-chasse-aux-vulnerabilites-et-impose-une-nouvelle-course-contre-la-montre/)  
+*Source : solutions-numeriques.com | Publication : 2026-12-15*
 
-- Lundi 14 décembre 2026 après-midi et éventuellement soir, l'Assemblée nationale examine les conclusions de la commission mixte paritaire sur le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité.
-- Suivre l'examen sur le portail vidéo.
+- L’intelligence artificielle transforme progressivement les règles du jeu en cybersécurité.
+- Les modèles les plus avancés sont désormais capables d’analyser des programmes, rappelle Adrien Gendre, Chief Product Officer chez Hornetsecurity.
+- Mais aussi de détecter des vulnérabilités complexes et de contribuer à la conception d’exploits, ces programmes permettant de tirer parti d’une faille.
+- Avec l’émergence de modèles d’IA frontières (les modèles d’intelligence artificielle les plus avancés et les plus puissants du moment), une nouvelle question se pose aux entreprises.
 
-## [Course à l'IA : l'Europe invitée à utiliser son levier sur les puces - Dosya Haber](https://dosyahaber.com/post/course-a-l-ia-l-europe-invitee-a-utiliser-son-levier-sur-les-puces-17537384605166)  
-*Source : dosyahaber.com | Publication : 2026-12-14*
+## [La séance est ouverte ! - <b>Cybersécurité</b> et résilience : dernier vote à l'Assemblée - 14/12/2026 | LCP](https://lcp.fr/programmes/la-seance-est-ouverte/cybersecurite-et-resilience-dernier-vote-a-l-assemblee-14122026)  
+*Source : lcp.fr | Publication : 2026-12-15*
 
-- PARIS — Alors que la compétition mondiale autour de l’intelligence artificielle s’intensifie, l’économiste Daniel Gros appelle l’Union européenne à adopter une approche plus stratégique.
-- Dans une tribune publiée par le quotidien ‚Le Monde‘, le chercheur revient sur les enseignements géopolitiques de l’affaire liée au détournement de puces du géant américain Nvidia vers la Chine.
-- Selon l’analyse de Daniel Gros, les États-Unis s’appuient désormais davantage sur leur puissance militaire et économique pour conserver leur avance dans l’IA que sur leur seule supériorité technologique.
-- Les restrictions à l’exportation et les pressions commerciales illustrent cette stratégie de verrouillage.
+- Aller au contenu principal Menu recherche mobile Recherche Direct En direct Recherche Écrit le - Tout - 7 jours 1 an Plus d'un an Menu Menu sitemap Actualités Dossiers Présidentielle 2027 Budget 2027 Blocages dans les lycées Tous les dossiers Replays Documentaires Émissions A-Z Questions au gouvernement Podcasts Guide Programme La chaîne Qui sommes-nous ?.
+- La gouvernance Une chaîne, une équipe LCP en chiffres Contenus et programmes de LCP Regarder LCP | Chaînes et fréquences Tous les présentateurs Rejoignez-nous Marchés publics et Mises en concurrence Prix photo politique Espace Presse Accueil presse Communiqués de presse Vidéothèque Temps forts Dossiers de presse Phototélé Fil d'Ariane Accueil - Émissions A-Z - La séance est ouverte !.
+- - Cybersécurité et résilience : dernier vote à l'Assemblée - 14/12/2026 Back to top La vidéo de ce programme sera bientôt disponible Image La séance est ouverte !.
+- - Cybersécurité et résilience : dernier vote à l'Assemblée - 14/12/2026.
 
-## [Au lieu d'apporter une sécurité générique, j'absorbe des usages et j'en fais des règles Zero Trust.](https://www.globalsecuritymag.fr/au-lieu-d-apporter-une-securite-generique-j-absorbe-des-usages-et-j-en-fais-des.html)  
-*Source : globalsecuritymag.fr | Publication : 2026-12-14*
+## [Égalité professionnelle – Intelligence artificielle – <b>Cybersécurité</b> - Acteurs Publics](https://acteurspublics.fr/articles/egalite-professionnelle-intelligence-artificielle-cybersecurite/)  
+*Source : acteurspublics.fr | Publication : 2026-12-15*
 
-- Franck Rouxel : Vous êtes partis tard : CrowdStrike et les grands de l’EDR étaient déjà lancés.
-- Vous êtes en revanche partis tôt sur l’IA, bien avant le discours actuel.
-- Pourquoi y être allés quand même, et pourquoi autrement ?.
-- Ce Zero Trust applicatif vient-il d’une expérience vécue, d’un manque que vous aviez constaté, ou d’une lecture du contexte ?.
+- L’appel à projets 2027 du fonds en faveur de l’égalité professionnelle dans la fonction publique, porté par la direction générale de l’administration et de la fonction publique (DGAFP), reste ouvert jusqu’au 18 décembre à 20 heures.
+- Il constitue, pour rappel, une dotation d’amorçage destinée à cofinancer des expérimentations reproductibles, et non des dépenses pérennes, visant à renforcer l’égalité professionnelle entre les femmes et les hommes des trois versants.
+- Au titre de l’édition 2027, pour être recevables, les projets doivent représenter un coût total d’au moins 2 500 euros et être accompagnés d’un devis.
+- Les porteurs de projet doivent cofinancer le projet pour un montant compris entre 15 et 40 %.
 
-## [Arnaud Coustillière : bâtir une <b>cybersécurité</b> francophone - Afrimag](https://afrimag.net/cybersecurite-arnaud-coustilliere-cooperation-francophone-afrique/)  
-*Source : afrimag.net | Publication : 2026-12-14*
+## [300 serveurs, 12 000 victimes : la police s'attaque à Akira, l'un des géants du <b>ransomware</b>](https://www.01net.com/actualites/300-serveurs-12-000-victimes-police-attaque-akira-geants-ransomware.html)  
+*Source : 01net.com | Publication : 2026-12-15*
 
-- Loader Please wait while your request is being verified.
+- Les forces de l’ordre ont frappé l’un des gangs de ransomware les plus redoutés du monde criminel.
+- Le 9 décembre 2026, une opération internationale a été orchestrée à l’encontre d’Akira, un groupe de hackers à l’origine de milliers de cyberattaques contre des entreprises, des écoles, des hôpitaux et des administrations en Europe, en Amérique du Nord et en Asie.
+- Europol, qui a dévoilé l’opération ce lundi 14 décembre, évoque la « première action largement coordonnée » contre le gang.
+- Douze pays ont participé à la riposte policière, dont la France, l’Allemagne, la Suède, la Suisse, le Royaume-Uni, le Japon et les États-Unis.
 
-## [Les banques australiennes renforcent leurs systèmes de <b>cybersécurité</b> face à l'émergence ...](https://www.zonebourse.com/actualite-bourse/les-banques-australiennes-renforcent-leurs-systemes-de-cybersecurite-face-a-la-emergence-de-nouvell-ce7850d9da8ef325)  
-*Source : zonebourse.com | Publication : 2026-12-14*
+## [L'Estonie, modèle européen en matière de <b>cybersécurité</b> | France Inter](https://www.radiofrance.fr/franceinter/podcasts/france-inter-sur-le-terrain/reportage-france-inter-sur-le-terrain-du-mardi-15-decembre-2026-7844410)  
+*Source : radiofrance.fr | Publication : 2026-12-15*
 
-- Westpac Banking et ANZ Group , réexaminent leurs mesures de cybersécurité et modernisent leurs... -Le 14 décembre 2026 à 01:16 - Zonebourse.
+- L'Estonie, modèle européen en matière de cybersécurité Cet État ultra connecté, où toutes les démarches du quotidien sont dématérialisées, résiste bien mieux que ses voisins européens aux piratages : il a tiré les leçons d'une cyberattaque massive attribuée à la Russie en 2007 et s'est organisé.
+- Publié le Avoir 20 ans à Tallinn, c'est vivre ultra-connecté, mais en toute sérénité : "Personnellement, je n’ai jamais vraiment subi de cyberattaques, explique David, étudiant en Sciences humaines et sociales à l'Université.
+- J'ai bien plus peur des entreprises américaines qui collectent mes données !".
+- Publicité Jeunes - et moins jeunes - sont préparés aux risques de piratage notamment grâce aux cyber-réservistes de la Ligue de défense.
