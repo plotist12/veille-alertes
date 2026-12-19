@@ -1,150 +1,141 @@
-# Résumés – 2026-12-18
+# Résumés – 2026-12-19
 
 
-## [Ce que l'IA change dans le métier d'expert en <b>cybersécurité</b> - ZATAZ.COM](https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/)  
-*Source : zataz.com | Publication : 2026-12-17*
+## [Une stratégie de <b>cybersécurité</b> pour accompagner tout le canton | État de Vaud - Vd.ch](https://www.vd.ch/actualites/actualite/news/26949-une-strategie-de-cybersecurite-pour-accompagner-tout-le-canton)  
+*Source : vd.ch | Publication : 2026-12-18*
 
-- L’intelligence artificielle transforme le quotidien des experts en cybersécurité.
-- Entre accélération des attaques, automatisation de la défense et nouvelles responsabilités, les professionnels doivent repenser leurs compétences techniques et stratégiques.
-- L’intelligence artificielle (IA) redéfinit les méthodes de travail des spécialistes de la sécurité informatique.
-- Si les cybercriminels exploitent cette technologie pour perfectionner leurs attaques, les équipes de défense disposent également de nouveaux moyens pour identifier les menaces, analyser les comportements suspects et accélérer leurs interventions.
+- Il vient d’adopter une Stratégie cantonale de cybersécurité : un programme d’actions qui touche autant les individus que les entreprises et les collectivités publiques et parapubliques.
+- L’objectif est de renforcer la résilience numérique globale.
+- Une stratégie de cybersécurité pour accompagner tout le canton Les données de chaque personne qui vit ou travaille dans le canton doivent être protégées.
+- Avec une Stratégie cantonale de cybersécurité, le Conseil d’Etat se dote d’un plan d’actions concrètes qui engagent le Canton pour coordonner, appuyer et sensibiliser à l’échelle du territoire.
 
-## [Quelque 100 000 clients d'Énergir affectés par une cyberattaque - Le Devoir](https://www.ledevoir.com/economie/techno/1033430/quelque-100-000-clients-energir-affectes-cyberattaque)  
-*Source : ledevoir.com | Publication : 2026-12-17*
+## [Les dépenses d'Accenture dans l'IA et la <b>cybersécurité</b> pourraient évincer celles consacrées ...](https://www.zonebourse.com/actualite-bourse/les-depenses-da-accenture-dans-la-ia-et-la-cybersecurite-pourraient-evincer-celles-consacrees-a-da-ce7850d2db81f724)  
+*Source : zonebourse.com | Publication : 2026-12-18*
 
-- L’entreprise de distribution de gaz naturel au Québec Énergir indique jeudi avoir été touchée par un incident de cybersécurité début décembre.
-- L’ancienne Gaz Métro précise dans un communiqué que les renseignements personnels d’environ 100 000 comptes de ses clients résidentiels et commerciaux ont été affectés.
-- Elle ajoute néanmoins que les informations bancaires sensibles et les mots de passe n’ont pas été compromis.
-- La société établie à Montréal a découvert des activités suspectes sur certains de ses espaces en ligne le 3 décembre dernier.
+- La croissance des projets pilotes dans l'intelligence artificielle et des dépenses de cybersécurité d'Accenture devrait probablement évincer les.
 
-## [<b>Cybersécurité</b> : L'Inde impose le SIM Binding à WhatsApp, Telegram et autres appl](https://www.sikafinance.com/marches/cybersecurite-linde-impose-le-sim-binding-a-whatsapp-telegram-et-autres-applications-de-messagerie_66430)  
-*Source : sikafinance.com | Publication : 2026-12-17*
+## [Cyberattaques: Vaud appelle les PME à se préparer face aux menaces croissantes](https://www.20min.ch/fr/story/vaud-face-aux-cyberattaques-le-canton-veut-proteger-ses-entreprises-103687625)  
+*Source : 20min.ch | Publication : 2026-12-18*
 
-- Par Gaëlle Koanda, CISA, CISM, CCA | Experte en cybersécurité Face à la multiplication des fraudes numériques et à la sophistication croissante des réseaux de cybercriminels, l'Inde franchit une nouvelle étape dans la sécurisation de son écosystème numérique.
-- Une initiative qui mérite une attention particulière en Afrique, où la digitalisation des services financiers progresse rapidement.
-- Dans un communiqué officiel publié le 12 décembre 2026, le ministère indien des Communications a confirmé l'application, à compter du 1ᵉʳ janvier 2027, d'une mesure baptisée "SIM Binding" (liaison du compte à la carte SIM).
-- Cette mesure, dont les premières directives remontent au 28 novembre 2025, concerne huit plateformes de communication numérique : WhatsApp, Telegram, Signal, Snapchat, Arattai, ShareChat, Josh et JioChat.
+- VaudFace aux cyberattaques, le Canton veut protéger ses entreprises En 2025, les cyberescroqueries ont engendré plus de 28 millions de francs de préjudices dans le canton de Vaud.
+- Les autorités veulent mieux armer les petites entreprises.
+- Face à une menace informatique en constante évolution, le canton de Vaud entend renforcer la protection de son territoire.
+- Le Conseil d'État a présenté vendredi sa nouvelle stratégie de cybersécurité, principalement axée sur la prévention et la sensibilisation.
 
-## [&quot;A quelques jours de Noël, une vigilance accrue s'impose&quot;: JouéClub alerte sur des ... - BFM](https://www.bfmtv.com/tech/intelligence-artificielle/a-quelques-jours-de-noel-une-vigilance-accrue-s-impose-joue-club-alerte-sur-des-arnaques-aux-faux-jouets-des-publicites-generees-par-ia-cherchent-a-tromper-les-parents_AD-202612170491.html)  
-*Source : bfmtv.com | Publication : 2026-12-17*
+## [Cyberdétection dans 20 hôpitaux | Cybersecurity Services - Thales Group](https://www.thalesgroup.com/fr/catalogue-de-solutions/cybersecurite/services-de-cybersecurite/20-hopitaux-20-000-equipements-un)  
+*Source : thalesgroup.com | Publication : 2026-12-18*
 
-- "A quelques jours de Noël, une vigilance accrue s'impose": JouéClub alerte sur des arnaques aux faux jouets, des publicités générées par IA cherchent à tromper les parents L'enseigne JouéClub a donné l'alerte jeudi, à une semaine de Noël.
-- En cause de fausses publicités de jouets générées par intelligence artificielle et publiées sur les réseaux sociaux, utilisant des logos connus pour vendre des articles en réalité inexistants ou aux performances moindres.
-- "Des vidéos publicitaires présentant des jouets aux fonctionnalités spectaculaires circulent sur les réseaux sociaux, certaines cumulant plusieurs millions de vues.
-- L'intelligence artificielle permet aujourd'hui de créer des démonstrations de produits particulièrement convaincantes, mais toujours très éloignées de la réalité", a dénoncé JouéClub dans un communiqué.
+- La solution associe l'expertise Thales en matière d'architecture, d'intégration et de déploiement de solutions de cybersécurité aux technologies de.
 
-## [Des fuites de données annoncées chez les francs-maçons et les fans de Jacquie &amp; Michel](https://fr.news.yahoo.com/cyberattaques-fuites-données-annoncées-chez-211301970.html)  
-*Source : fr.news.yahoo.com | Publication : 2026-12-17*
+## [Les pays arabes appelés à peser davantage sur la <b>cybersécurité</b> mondiale - Atlasinfo](https://atlasinfo.fr/les-pays-arabes-appeles-a-peser-davantage-sur-la-cybersecurite-mondiale)  
+*Source : atlasinfo.fr | Publication : 2026-12-18*
 
-- Cyberattaques : Des fuites de données annoncées chez les francs-maçons et les fans de Jacquie & Michel CYBERCRIMINALITÉ - Le site porno Jacquie et Michel et le Grand Orient de France auraient été victimes de vastes fuites de données personnelles, rapporte FrenchBreaches ce jeudi.
-- Des milliers d'informations seraient concernées Le site pornographique Jacquie et Michel et le Grand Orient de France n'ont, a priori, pas grand-chose en commun.
-- Pourtant, tous deux seraient victimes de fuites de données de grande ampleur, selon deux articles publiés ce jeudi par le site FrenchBreaches.
-- Les revendications émanent de deux pirates différents, sans qu'un lien entre les affaires ait été établi.
+- Le Conseil des ministres arabes de la Cybersécurité , placé sous l'égide de la Ligue arabe, appelle les pays arabes à participer activement aux.
 
-## [Apprenez à utiliser un gestionnaire de mots de passe, implore un consultant en <b>cybersécurité</b>](https://www.tvanouvelles.ca/2026/12/17/apprenez-a-utiliser-un-gestionnaire-de-mots-de-passe-implore-un-consultant-en-cybersecurite)  
-*Source : tvanouvelles.ca | Publication : 2026-12-17*
+## [Détection des <b>cybermenaces</b> : sécuriser 20 hôpitaux et 20 000 actifs connectés | Thales Group](https://www.thalesgroup.com/fr/search/cybersecurite/services-de-cybersecurite/detection-des-cybermenaces-securiser-20-hopitaux-et)  
+*Source : thalesgroup.com | Publication : 2026-12-18*
 
-- Il faut apprendre à se protéger davantage en ligne, surtout dans une ère où les malfaiteurs trouvent de nouvelles façons de compromettre nos.
+- Les établissements de santé font face à une pression croissante en matière de cybersécurité dans des environnements numériques toujours plus complexes.
 
-## [BZHunt repris par deux dirigeants pour poursuivre son activité en <b>cybersécurité</b> offensive en ...](https://www.jaimelesstartups.fr/news/bzhunt-reprise-cybersecurite-offensive-bretagne/)  
-*Source : jaimelesstartups.fr | Publication : 2026-12-17*
+## [Ghana : 19,4 millions USD de pertes liées à la <b>cybercriminalité</b> en 10 mois - Africa24 TV](https://africa24tv.com/ghana-194-millions-usd-de-pertes-liees-a-la-cybercriminalite-en-10-mois/)  
+*Source : africa24tv.com | Publication : 2026-12-18*
 
-- BZHunt repris par deux dirigeants pour poursuivre son activité en cybersécurité offensive en Bretagne L'actualité en bref Reprise de BZHunt à Guipavas : l’entreprise de cybersécurité offensive veut préserver son indépendance et accélérer sa feuille de route 2027.
-- Sept mois après la disparition de son fondateur, BZHunt, spécialiste finistérien de la cybersécurité offensive, engage une nouvelle étape avec deux repreneurs.
-- Installée à Guipavas, près de Brest, l’entreprise conserve son ancrage breton et s’appuie sur une équipe de douze salariés.
-- Cette reprise intervient alors que les attaques informatiques pèsent fortement sur les PME, les collectivités et les opérateurs sensibles.
+- Ghana : 19,4 millions USD de pertes liées à la cybercriminalité en 10 mois Recevez notre newsletter NewsExpress 18 décembre 2026 Guinée équatoriale : renforcement de la coopération parlementaire avec la Russie - 18 décembre 2026 Fiscalité : le Cameroun rétablit la taxe sur les commandes des entreprises publiques - 18 décembre 2026 Congo – CAN féminine de handball : des appartements offerts aux Diablesses rouges, championnes d’Afrique - 18 décembre 2026 Tchad : 250 millions USD de la Banque mondiale pour soutenir les PME et créer des emplois - 18 décembre 2026 Gabon – Sénat : le gouvernement clarifie la question des 70 sièges - 16 décembre 2026 Somalie : la compagnie aérienne Somali Airlines reprend ses activités après 35 ans d’absence - 16 décembre 2026 RD Congo : le président Tshisekedi appelle à l’application des accords de paix dans l’Est du pays - 16 décembre 2026 Afrique : la carte biométrique reconnue comme document de voyage dans la Cédéao dès janvier 2027 - Agenda Notice Il n’y a pas d’évènements à venir.
 
-## [La Mauritius Bankers Association appelle à la vigilance face aux <b>cybermenaces</b>](https://lexpress.mu/s/la-mauritius-bankers-association-appelle-a-la-vigilance-face-aux-cybermenaces-565928)  
-*Source : lexpress.mu | Publication : 2026-12-17*
+## [Piratage des frigos : l'ANSSI alerte sur des installations encore vulnérables en France](https://www.01net.com/actualites/piratage-des-frigos-lanssi-alerte-sur-des-installations-encore-vulnerables-en-france.html)  
+*Source : 01net.com | Publication : 2026-12-18*
 
-- Publicité Fêtes de fin d'année La Mauritius Bankers Association appelle à la vigilance face aux cybermenaces Par Partager cet article Fêtes de fin d'année La Mauritius Bankers Association appelle à la vigilance face aux cybermenaces À l'approche des fêtes, la Mauritius Bankers Association (MBA) appelle la population et les entreprises à redoubler de vigilance face aux risques de cybercriminalité.
-- Dans un communiqué daté de ce jeudi 17 décembre, l'association rappelle que les cyberattaques prennent des formes de plus en plus sophistiquées à travers le monde : hameçonnage, usurpation d'identité, logiciels malveillants, vols de données ou perturbations de services numériques.
-- Particuliers et entreprises sont concernés.
-- Si le secteur bancaire mauricien dit rester mobilisé pour protéger ses opérations et les données personnelles de ses clients, la MBA insiste sur la vigilance de chacun.
+- C’était l’une des cyberattaques les plus spectaculaires de l’année.
+- Dans la nuit du 11 au 12 octobre 2026, des pirates ont pris le contrôle des systèmes de réfrigération de supermarchés français.
+- Les températures de certains équipements ont été réglées « à plus de 50 °C », provoquant « au moins 15 départs de feu », selon Cybermalveillance.gouv.fr.
+- Ce sont les installations de 700 supermarchés qui ont été sabotées.
 
-## [La Suisse lance une alerte rouge face à la multiplication des cyberattaques menées avec l ...](https://www.letemps.ch/cyber/cybersecurite/la-suisse-lance-une-alerte-rouge-face-a-la-multiplication-des-cyberattaques-menees-avec-l-ia-contre-ses-infrastructures-critiques)  
-*Source : letemps.ch | Publication : 2026-12-17*
+## [Cyberattaques: la stratégie de défense du Canton de Vaud - 24 Heures](https://www.24heures.ch/cyberattaques-la-strategie-de-defense-du-canton-de-vaud-115882412034)  
+*Source : 24heures.ch | Publication : 2026-12-18*
 
-- Ce n’est plus une menace, c’est une réalité.
-- Et la situation évolue à une vitesse folle.
-- Les pirates informatiques utilisent massivement des outils d’intelligence artificielle (IA) pour attaquer des entreprises suisses.
-- Et de plus en plus, ce sont des infrastructures critiques qui sont visées.
+- Abo Multiplication des cyberattaques Face Ã lâÃ©pidÃ©mie de cyberescroqueries boostÃ©es Ã lâIA, le Canton mise sur lâhygiÃ¨ne numÃ©rique, le coaching des PME et une meilleure coordination en cas de crise.
+- En bref: Dans le canton de Vaud, les cyberescroqueries ont causÃ© au moins 28,6Â millions de francs de prÃ©judices en 2025.
+- - Face Ã cette menace grandissante, le Conseil dâÃtat vaudois veut mieux protÃ©ger la population, les entreprises et les collectivitÃ©s publiques.
+- - Une centaine de PME romandes ont dÃ©jÃ bÃ©nÃ©ficiÃ© d'un coaching en cybersÃ©curitÃ© depuis 2022.
 
-## [Batterie de nouveaux LLM chez Google, dont Gemini Titanium pour la <b>cybersécurité</b> - Next](https://next.ink/274414/batterie-de-nouveaux-llm-chez-google-dont-gemini-titanium-pour-la-cybersecurite/)  
-*Source : next.ink | Publication : 2026-12-17*
+## [Demande de rançon, enquête ouverte… Ce que l'on sait de la cyberattaque qui a visé Ardian](https://www.nouvelobs.com/justice/20261218.OBS258634/demande-de-rancon-enquete-ouverte-ce-que-l-on-sait-de-la-cyberattaque-qui-a-vise-ardian.html)  
+*Source : nouvelobs.com | Publication : 2026-12-18*
 
-- Batterie de nouveaux LLM chez Google, dont Gemini Titanium pour la cybersécurité Reine d'un jour Le 17 décembre à 13h47 Google vient de lancer plusieurs nouveaux modèles, tous spécialisés.
-- L’annonce principale est Titanium, qui permet à l’entreprise de venir jouer sur le terrain des LLM spécialisés dans la cybersécurité, à la manière de Fable/Mythos chez Anthropic et GPT-6 Cyber chez OpenAI.
-- Les autres modèles sont tous en lien avec la retransmission vidéo et la traduction.
-- Batterie de nouveaux LLM chez Google, dont Gemini Titanium pour la cybersécurité Google vient de lancer plusieurs nouveaux modèles, tous spécialisés.
+- JavaScript is disabled in your browser.
+- Please enable JavaScript to proceed.
+- A required part of this site couldn’t load.
+- This may be due to a browser extension, network issues, or browser settings.
 
-## [Votre solde et vos dernières dépenses entre les mains de pirates ? Si vous utilisez cette ...](https://www.capital.fr/conso/votre-solde-et-vos-dernieres-depenses-entre-les-mains-de-pirates-si-vous-utilisez-cette-application-mefiez-vous-1532739)  
-*Source : capital.fr | Publication : 2026-12-17*
+## [Les analystes haussiers sur Accenture misent sur la <b>cybersécurité</b> et l'IA - Investing.com](https://fr.investing.com/news/stock-market-news/les-analystes-haussiers-sur-accenture-misent-sur-la-cybersecurite-et-lia-3741603)  
+*Source : fr.investing.com | Publication : 2026-12-18*
 
-- Rien de plus pratique qu'une application bancaire pour gérer ses comptes.
-- En quelques clics, vous pouvez accéder à l'historique de vos transactions, vos soldes, mais aussi effectuer des virements ou encore télécharger un RIB.
-- Parmi ces outils figure notamment Linxo, application bien connue des clients du Crédit Agricole.
-- Mais attention si vous faites partie de ceux qui l'utilisent !.
+- L'activité de cybersécurité d'Accenture, qui représente désormais environ 12 milliards $ de chiffre d'affaires annuel, affiche une croissance à deux.
 
-## [<b>Cybersécurité</b> : Les géants de la tech s'inquiètent de l'évolution de l'IA - Medi1 News](https://www.medi1news.com/fr/article/419991.html)  
-*Source : medi1news.com | Publication : 2026-12-17*
+## [<b>Cybersécurité</b>: Vaud présente son plan contre les cyberattaques - RTS](https://www.rts.ch/info/regions/vaud/2026/article/cybersecurite-vaud-presente-son-plan-contre-les-cyberattaques-29452646.html)  
+*Source : rts.ch | Publication : 2026-12-18*
 
-- Entre les capacités croissantes de l'IA à identifier des failles de chiffrement et les perspectives de l'informatique quantique, la cybersécurité fait.
+- Le canton de Vaud présente son plan contre les cyberattaques Pour Marc Barbezat, délégué cantonal à la cybersécurité, il s'agit d'abord d'instaurer "une culture commune" en matière de prévention et de favoriser "les bons réflexes".
+- Cela passe notamment par des campagnes de sensibilisation et de formation, de l'école au monde professionnel, a-t-il souligné devant la presse.
+- Le deuxième axe consiste à se préparer aux attaques pour développer "une cyberrésilience".
+- Cela nécessite, par exemple, de promouvoir "une hygiène numérique pour tous" (mots de passe robustes, sauvegardes, mises à jour, etc.).
 
-## [Adoption de NIS 2 : Une victoire en trompe-l'œil - L'Usine Digitale](https://www.usine-digitale.fr/cybersecurite/le-recap-cyber/adoption-de-nis-2-une-victoire-en-trompe-loeil.A47JA7MWNNFLDNDK3DN6BX46HQ.html)  
-*Source : usine-digitale.fr | Publication : 2026-12-17*
+## [L'Ukraine, championne des arnaques téléphoniques visant l'Europe et la Russie](https://www.courrierinternational.com/article/criminalite-l-ukraine-championne-des-arnaques-telephoniques-visant-l-europe-et-la-russie_296382)  
+*Source : courrierinternational.com | Publication : 2026-12-18*
 
-- cybersécurité , qui transpose notamment la directive européenne NIS 2.
-- Le texte issu de la commission mixte paritaire (CMP) du 10 décembre a.
+- JavaScript is disabled in your browser.
+- Please enable JavaScript to proceed.
+- A required part of this site couldn’t load.
+- This may be due to a browser extension, network issues, or browser settings.
 
-## [Le gestionnaire d'actifs français Ardian victime d'un incident de <b>cybersécurité</b> &quot;majeur&quot;](https://www.boursorama.com/bourse/actualites/le-gestionnaire-d-actifs-francais-ardian-victime-d-un-incident-de-cybersecurite-majeur-86ddc3aeac3ae03e84879fcfb0c5249a)  
-*Source : boursorama.com | Publication : 2026-12-17*
+## [Ghana : La <b>cybercriminalité</b> gagne en ampleur - L'Observateur du Maroc](https://lobservateur.info/article/120865/afrique/ghana-la-cybercriminalite-gagne-en-ampleur)  
+*Source : lobservateur.info | Publication : 2026-12-18*
 
-- Le gestionnaire d'actifs français Ardian a déclaré jeudi qu'il faisait face à un incident de cybersécurité "majeur" et que sa plateforme Trustview.
+- Ghana : La cybercriminalité gagne en ampleur Le Ghana fait face à une recrudescence des incidents de cybersécurité aux lourdes conséquences financières.
+- Entre janvier et octobre 2026, les pertes liées à ces actes ont atteint 229,7 millions de cedis, soit près de 19,4 millions de dollars, selon l’Autorité ghanéenne de cybersécurité (CSA).
+- Lilia HabboulIllustration générée par IA Au cours des dix premiers mois de l’année, le Centre national de réponse aux incidents informatiques (CERT-GH) a recensé 5.183 cyber incidents, dépassant ainsi le bilan de l’ensemble de l’année 2025, a indiqué le directeur général de la CSA, Divine Selase Agbeti, cité par l’Agence ghanéenne de presse (GNA).
+- Les fraudes en ligne arrivent en tête des incidents signalés avec 2.526 cas, suivis du chantage sur Internet (1.065 cas), du cyberharcèlement (944 cas) et des accès non autorisés aux systèmes informatiques (200 cas).
 
-## [Adecco : les données bancaires de salariés français exposées après une cyberattaque](https://www.cyberattaque.org/adecco-akkodis-les-donnees-bancaires-de-salaries-francais-exposees-apres-une-cyberattaque/)  
-*Source : cyberattaque.org | Publication : 2026-12-17*
+## [Un chercheur chinois alerte sur les capacités de l'IA contre le chiffrement - Orange Actu](https://actu.orange.fr/societe/high-tech/un-chercheur-chinois-alerte-sur-les-capacites-de-l-ia-contre-le-chiffrement-CNT000002uhP8K.html)  
+*Source : actu.orange.fr | Publication : 2026-12-18*
 
-- Après la Belgique, où environ 60 000 personnes sont concernées par une fuite de données, le groupe Adecco est également touché en France.
-- Cyberattaque.org s’est procuré une notification adressée aux salariés et anciens salariés d’Akkodis, la branche du groupe spécialisée dans l’ingénierie et les technologies numériques.
-- L’entreprise confirme avoir été impactée par un incident de cybersécurité impliquant un prestataire externe, ayant entraîné la compromission de données personnelles et bancaires de ses collaborateurs.
-- Akkodis, un poids lourd de l’ingénierie du groupe Adecco Née en 2022 du rapprochement d’AKKA Technologies et de Modis, Akkodis constitue l’une des trois grandes branches d’activité du groupe suisse Adecco, aux côtés d’Adecco et de LHH.
+- Un chercheur chinois alerte sur les capacités de l'IA contre le chiffrement © Fabrice COFFRINI, AFP - Un chercheur d'une université chinoise affirme que l'intelligence artificielle l'a aidé à trouver un nouveau moyen de contourner le chiffrement, procédé qui sécurise de nombreux secteurs, des services bancaires en ligne au bitcoin Un chercheur d'une université chinoise affirme que l'intelligence artificielle l'a aidé à trouver un nouveau moyen de contourner le chiffrement, procédé qui sécurise de nombreux secteurs, des services bancaires en ligne au bitcoin.
+- Les conclusions de Kaiyi Zhang sont théoriques et ne représentent pas une menace immédiate, mais le chercheur a déclaré à l'AFP être "sincèrement inquiet" que les derniers modèles d'IA aient le pouvoir de semer le chaos en ligne.
+- "Ce qui m'inquiète le plus, c'est le peu de ressources qu'il a fallu pour obtenir mon résultat", a confié Kaiyi Zhang, chercheur postdoctoral à l'université Tsinghua de Pékin.
+- "Je n'ai utilisé que des modèles d'IA accessibles au public", explique-t-il, en calculant que cela lui a coûté "probablement moins de 1.000 dollars".
 
-## [<b>Cybersécurité</b> : la directive NIS 2 élargit les obligations des entreprises](https://www.lyon-entreprises.com/actualites/article/cybersecurite-la-directive-nis-2-elargit-les-obligations-des-entreprises)  
-*Source : lyon-entreprises.com | Publication : 2026-12-17*
+## [L'essor des cyberattaques propulse les valeurs cyber - BFM Bourse](https://www.tradingsat.com/actualites/informations-societes/l-essor-des-cyberattaques-propulse-les-valeurs-cyber-1175991.html)  
+*Source : tradingsat.com | Publication : 2026-12-18*
 
-- Cybersécurité : la directive NIS 2 élargit les obligations des entreprises Le Parlement français a définitivement adopté, le 15 décembre 2026, le texte transposant la directive européenne NIS 2.
-- Cette réforme devrait porter à environ 15 000 le nombre d’organisations soumises à des obligations renforcées en matière de cybersécurité en France, contre près de 500 jusqu’à présent.
-- À Lyon, des entreprises spécialisées comme Basilis se positionnent sur ce marché de la mise en conformité.
-- De nouvelles responsabilités pour les dirigeants La réglementation élargit le périmètre des organisations concernées par les obligations de cybersécurité, en fonction notamment de leur taille et de leur secteur d’activité.
+- (Zonebourse.com) - Les spécialistes de la cybersécurité figurent parmi les grands gagnants de la séance à Wall Street ce vendredi.
+- Les géants CrowdStrike ( 6,6%), Zscaler ( 6,6%), SentinelOne ( 6,4%), Fortinet ( 6,2%) et Palo Alto Networks ( 5,3%) bondissent à la suite de révélations du Financial Times qui donnent la mesure de l'accélération des cyberattaques rendue possible par l'intelligence artificielle.
+- Marsh, le premier courtier en assurances au monde, a propulsé les valeurs de la cybersécurité vendredi en révélant avoir enregistré 141 déclarations de cybersinistres aux États-Unis la semaine dernière, soit près de onze fois la moyenne hebdomadaire de 2025.
+- Son concurrent Aon avait déjà fait état d'une augmentation de 50% du nombre de sinistres au troisième trimestre.
 
-## [NIS2 : mêmes obligations, pas les mêmes sanctions pour le public et le privé - Solutions-Numeriques](https://www.solutions-numeriques.com/nis2-memes-obligations-pas-les-memes-sanctions-pour-le-public-et-le-prive/)  
-*Source : solutions-numeriques.com | Publication : 2026-12-17*
+## [Le canton de Vaud a présenté sa stratégie de <b>cybersécurité</b>: interview de Valérie Dittli | RTS](https://www.rts.ch/audio-podcast/2026/audio/le-canton-de-vaud-a-presente-sa-strategie-de-cybersecurite-interview-de-valerie-dittli-29452903.html)  
+*Source : rts.ch | Publication : 2026-12-18*
 
-- La loi Résilience, définitivement adoptée le 15 décembre, impose les mêmes obligations de cybersécurité aux entreprises et aux collectivités.
-- Les sanctions, elles, ne sont pas les mêmes.
-- Un dirigeant d’entreprise peut se voir interdire d’exercer ; un exécutif local, non.
-- Les mêmes règles pour tous Sur le papier, NIS 2 ne fait pas de différence.
+- Le canton de Vaud a présenté sa stratégie de cybersécurité: interview de Valérie Dittli Interview de Valérie Dittli, conseillère d'Etat en charge notamment du numérique.
+- Episode d'hier à 18:06 Le sommaire de l’émission Le Conseil fédéral veut limiter la vitesse à 80 km/h sur l'autoroute en cas de pénurie de carburant Le Conseil fédéral veut limiter la vitesse à 80 km/h sur l'autoroute: débat entre Jacques Nicolet et Christophe Clivaz Débat entre les conseillers nationaux Jacques Nicolet (UDC/VD), et Christophe Clivaz (Les Vert-e-s/VS).
+- Le National coule l'augmentation de la TVA pour l'armée, mais soutient la création d'un fonds spécial Que peut faire le canton de Vaud pour les employés de l'entreprise Leclanché qui ne sont plus payés?.
+- Interview d'Isabelle Moret Interview d'Isabelle Moret, conseillère d'Etat vaudoise en charge de l'économie.
 
-## [La société de gestion Ardian et l'application du Crédit Agricole Linxo victimes de cyberattaques](https://www.liberation.fr/economie/la-societe-de-gestion-ardian-et-lapplication-du-credit-agricole-linxo-victimes-de-cyberattaques-20261217_WDWXGBLYPBFI5J5VA6PDGW3WWA/)  
-*Source : liberation.fr | Publication : 2026-12-17*
+## [La Corée du Sud renforce sa <b>cybersécurité</b> face aux piratages utilisant l'IA - KBS WORLD](https://world.kbs.co.kr/service/news_view.htm?lang=f&Seq_Code=97520)  
+*Source : world.kbs.co.kr | Publication : 2026-12-18*
 
-- L'incident ayant touché le Crédit Agricole est, lui, «circonscrit», selon la banque.
-- Cybercriminalité ... CybercriminalitéCybersécurité.
-- Dans la même.
+- Joyeux Noël depuis Séoul (Ⅰ) 2026-12-16 Write: 2026-12-18 13:18:12 / Update: 2026-12-18 13:35:10 Photo : YONHAP News 2026-12-16 2026-12-04 2026-12-17 Notre site utilise des cookies et d'autres techniques pour offrir une meilleure qualité de services.
+- En continuant à visiter le site, vous acceptez l'usage de ces techniques et notre politique.
+- Voir en détail >.
 
-## [Ardian est victime à son tour d'une cyberattaque - L'Agefi](https://www.agefi.fr/private-equity/actualites/ardian-serait-victime-a-son-tour-dune-cyberattaque)  
-*Source : agefi.fr | Publication : 2026-12-17*
+## [Royaume-Uni: les autorités sonnent l'alarme face à un nombre inédit de cyberattaques - RFI](https://www.rfi.fr/fr/europe/20261218-royaume-uni-les-autorités-sonnent-l-alarme-face-à-un-nombre-inédit-de-cyberattaques)  
+*Source : rfi.fr | Publication : 2026-12-18*
 
-- Ardian est victime à son tour d’une cyberattaque Le fonds d’investissement Ardian est visé par une cyberattaque d’envergure révélée le 16 décembre par le site FrenchBreaches.
-- - Des pirates affirment avoir volé 581 gigas de données confidentielles et réclament une rançon de 10 millions de dollars.
-- - Ce vol contiendrait plus de 232 000 messages électroniques ainsi que près de 136 000 fiches de contacts d’investisseurs.
-- - Après les banques, les fintechs et les gestionnaires de patrimoine, place aux fonds d’investissement.
+- Royaume-Uni: les autorités sonnent l'alarme face à un nombre inédit de cyberattaques Des supermarchés, des ministères, des cabinets médicaux : les cyberattaques se multiplient au Royaume-Uni, facilitées par le développement de l’intelligence artificielle (IA).
+- À l'approche des fêtes de fin d'année, le gendarme britannique de la protection des données appelle citoyens et entreprises à la vigilance.
+- Publié le : Plus de 100 cyberattaques par semaine, selon l’Information Commissioner's Office (ICO), l'autorité britannique chargée de la protection des données personnelles.
+- Rien que sur les neuf premiers mois de l’année 2026, le nombre d’incidents compromettant les données personnelles des Britanniques a dépassé celui enregistré sur l'ensemble de l'année 2025, rapporte notre correspondante à Londres, Emeline Vin.
 
-## [Gemini Titanium : un modèle de <b>cybersécurité</b> frontière sous accès restreint | LeMagIT](https://www.lemagit.fr/actualites/366655831/Gemini-Titanium-un-modele-de-cybersecurite-frontiere-sous-acces-restreint)  
-*Source : lemagit.fr | Publication : 2026-12-17*
+## [Vaud présente sa nouvelle stratégie pour lutter contre la <b>cybercriminalité</b>: interview de Marc Barbezat](https://www.rts.ch/audio-podcast/2026/audio/vaud-presente-sa-nouvelle-strategie-pour-lutter-contre-la-cybercriminalite-interview-de-marc-barbezat-29452451.html)  
+*Source : rts.ch | Publication : 2026-12-18*
 
-- Zaleman - stock.adobe.com Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint Google DeepMind lance Gemini Titanium, modèle frontière de cybersécurité réservé à des partenaires approuvés.
-- Avec Wiz, les progrès annoncés sont nets en test d’intrusion autonome.
-- Google DeepMind vient de présenter Gemini Titanium, décrit comme un modèle de pointe pour la cyberdéfense.
-- L’accès au modèle est réservé à des partenaires approuvés via Fairwind Beacon, nouveau palier du Fairwind Program avec filtrage additionnel et contrôles renforcés.
+- Vaud présente sa nouvelle stratégie pour lutter contre la cybercriminalité: interview de Marc Barbezat Interview de Marc Barbezat, délégué cantonal vaudois à la cybersécurité.
+- Episode d'hier à 12:36 Le sommaire de l’émission La Suisse va se doter d’un fonds pour l’armement, mais qui ne sera pas financé par une hausse de la TVA Le Conseil fédéral veut limiter la vitesse à 80 km/h sur l'autoroute en cas de pénurie de carburant Les avocats des "Frères de Genève" condamnent l'acharnement du Ministère public de la Confédération Vaud présente sa nouvelle stratégie pour lutter contre la cybercriminalité: interview de Marc Barbezat Interview de Marc Barbezat, délégué cantonal vaudois à la cybersécurité.
