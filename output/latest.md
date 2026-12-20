@@ -1,141 +1,160 @@
-# Résumés – 2026-12-19
+# Résumés – 2026-12-20
 
 
-## [Une stratégie de <b>cybersécurité</b> pour accompagner tout le canton | État de Vaud - Vd.ch](https://www.vd.ch/actualites/actualite/news/26949-une-strategie-de-cybersecurite-pour-accompagner-tout-le-canton)  
-*Source : vd.ch | Publication : 2026-12-18*
+## [Nouvelle vague de cyberattaques en Europe - Radio-Canada](https://ici.radio-canada.ca/article/info/2308605/attaques-cybersecurite-espagne-australie-suisse-belgique)  
+*Source : ici.radio-canada.ca | Publication : 2026-12-19*
 
-- Il vient d’adopter une Stratégie cantonale de cybersécurité : un programme d’actions qui touche autant les individus que les entreprises et les collectivités publiques et parapubliques.
-- L’objectif est de renforcer la résilience numérique globale.
-- Une stratégie de cybersécurité pour accompagner tout le canton Les données de chaque personne qui vit ou travaille dans le canton doivent être protégées.
-- Avec une Stratégie cantonale de cybersécurité, le Conseil d’Etat se dote d’un plan d’actions concrètes qui engagent le Canton pour coordonner, appuyer et sensibiliser à l’échelle du territoire.
+- Nouvelle vague de cyberattaques à travers l’Occident Pour contrer les risques de fuites, les experts recommandent une « sobriété numérique » stricte, y compris le refus systématique de la géolocalisation.
+- Photo : getty images/istockphoto / NicoElNino Radio-Canada - Alors que les renseignements personnels de plus de 350 000 Albertains auraient été touchés la semaine dernière, les cyberattaques se multiplient partout en Occident.
+- Des entreprises d'Espagne, de la Suisse et d'Australie ont rapporté des incidents samedi, tandis que les services financiers belges ont été compromis vendredi.
+- Ces événements surviennent au moment où de nombreux experts en cybersécurité sonnent l'alarme sur les risques de cyberattaques, autant chez des entreprises privées que chez les gouvernements.
 
-## [Les dépenses d'Accenture dans l'IA et la <b>cybersécurité</b> pourraient évincer celles consacrées ...](https://www.zonebourse.com/actualite-bourse/les-depenses-da-accenture-dans-la-ia-et-la-cybersecurite-pourraient-evincer-celles-consacrees-a-da-ce7850d2db81f724)  
-*Source : zonebourse.com | Publication : 2026-12-18*
+## [Cyberattaque contre les supermarchés Aldi en Australie - La Provence](https://www.laprovence.com/article/france-monde/1535764191054514/cyberattaque-contre-les-supermarches-aldi-en-australie)  
+*Source : laprovence.com | Publication : 2026-12-19*
 
-- La croissance des projets pilotes dans l'intelligence artificielle et des dépenses de cybersécurité d'Accenture devrait probablement évincer les.
+- Cyberattaque contre les supermarchés Aldi en Australie Par AFP Aldi, qui détient environ 10 % du marché australien de l’alimentation, a indiqué qu’un incident de sécurité avait perturbé certains de ses systèmes internes PHOTO AFP / Niklas HALLE'N L'enseigne allemande de supermarchés à bas prix Aldi a annoncé avoir subi samedi un incident de cybersécurité de nature non précisée en Australie, ont rapporté les médias locaux, dernière cyberattaque en date d'une longue liste Ces dernières semaines, des pirates ont lancé des vagues d'attaques contre des entreprises australiennes, paralysant des services bancaires, dérobant des documents confidentiels et infiltrant des organismes publics.
+- Woolworths, la plus grande chaîne de supermarchés australienne, estime avoir perdu plus de 100 millions de dollars américains après que des pirates ont perturbé ses services en ligne plus tôt ce mois-ci.
+- Les autorités ont mis en garde les Australiens contre les achats de panique et la constitution de stocks en réaction à ces attaques.
+- Aldi, qui détient environ 10 % du marché australien de l'alimentation, a indiqué qu'un incident de sécurité avait perturbé certains de ses systèmes internes.
 
-## [Cyberattaques: Vaud appelle les PME à se préparer face aux menaces croissantes](https://www.20min.ch/fr/story/vaud-face-aux-cyberattaques-le-canton-veut-proteger-ses-entreprises-103687625)  
-*Source : 20min.ch | Publication : 2026-12-18*
+## [Le Récap suisse du 19 décembre 2026 - DCOD](https://dcod.ch/2026/12/19/recap-suisse-19-decembre-2026/)  
+*Source : dcod.ch | Publication : 2026-12-19*
 
-- VaudFace aux cyberattaques, le Canton veut protéger ses entreprises En 2025, les cyberescroqueries ont engendré plus de 28 millions de francs de préjudices dans le canton de Vaud.
-- Les autorités veulent mieux armer les petites entreprises.
-- Face à une menace informatique en constante évolution, le canton de Vaud entend renforcer la protection de son territoire.
-- Le Conseil d'État a présenté vendredi sa nouvelle stratégie de cybersécurité, principalement axée sur la prévention et la sensibilisation.
+- 1 Cyberattaque Des énergéticiens suisses créent un centre commun Trente entreprises de l’énergie en Suisse ont lancé l’Energy Cyber Security Centre (E-CSC) avec le NCSC.
+- Le centre réunit électricité, eau, gaz et chauffage à distance, ainsi que des autorités, pour limiter le risque qu’une attaque sur un acteur perturbe tout le réseau.
+- 2 Fuite de données Mobiliar ferme son portail après une intrusion L’assureur a détecté en début de semaine des accès inhabituels à une interface qui sert à identifier sa clientèle.
+- Les attaquants auraient consulté des données de plus de 10’000 assurés; le portail et l’app « Meine Mobiliar » ont été bloqués, l’exfiltration reste à vérifier.
 
-## [Cyberdétection dans 20 hôpitaux | Cybersecurity Services - Thales Group](https://www.thalesgroup.com/fr/catalogue-de-solutions/cybersecurite/services-de-cybersecurite/20-hopitaux-20-000-equipements-un)  
-*Source : thalesgroup.com | Publication : 2026-12-18*
+## [Emperador revendique l'attaque contre Gucci, Prada, Loro Piana et Cucinelli](https://pasqualepillitteri.it/fr/news/44471/emperador-revendique-attaque-gucci-prada-loro-piana-cucinelli)  
+*Source : pasqualepillitteri.it | Publication : 2026-12-19*
 
-- La solution associe l'expertise Thales en matière d'architecture, d'intégration et de déploiement de solutions de cybersécurité aux technologies de.
+- Emperador revendique l'attaque contre Gucci, Prada, Loro Piana et Cucinelli Le groupe de rançongiciel Emperador revendique Gucci, Prada, Loro Piana et Cucinelli : 1,55 million de dollars de rançon, moins de 18 Mo de données.
+- Ce qui est confirmé.
+- 1.Qu'est-ce qu'Emperador a revendiqué ?.
+- - 2.Que répondent les sociétés ?.
 
-## [Les pays arabes appelés à peser davantage sur la <b>cybersécurité</b> mondiale - Atlasinfo](https://atlasinfo.fr/les-pays-arabes-appeles-a-peser-davantage-sur-la-cybersecurite-mondiale)  
-*Source : atlasinfo.fr | Publication : 2026-12-18*
+## [Konami, l'éditeur de Metal Gear Solid, a pu perdre 23 ans de données clients de sa ...](https://www.clubic.com/actualite-645196-konami-piratage-konami-style-2-24-millions-comptes-2003.html)  
+*Source : clubic.com | Publication : 2026-12-19*
 
-- Le Conseil des ministres arabes de la Cybersécurité , placé sous l'égide de la Ligue arabe, appelle les pays arabes à participer activement aux.
+- Un pirate a pu copier les données de 2,24 millions de comptes clients de Konami Style, la boutique en ligne de l'éditeur de Metal Gear Solid au Japon.
+- Les comptes concernés ont été ouverts depuis juillet 2003, et l'intrus a aussi pu emporter des codes de jeux PC vendus aux clients.
+- Konami a repéré la tentative d'intrusion le mercredi 16 décembre.
+- L'éditeur japonais a aussitôt coupé l'accès externe à Konami Style, suspendu la boutique et lancé une maintenance d'urgence.
 
-## [Détection des <b>cybermenaces</b> : sécuriser 20 hôpitaux et 20 000 actifs connectés | Thales Group](https://www.thalesgroup.com/fr/search/cybersecurite/services-de-cybersecurite/detection-des-cybermenaces-securiser-20-hopitaux-et)  
-*Source : thalesgroup.com | Publication : 2026-12-18*
+## [Fausses primes de Noël : attention à la vague d'arnaques qui déferle en France - 01net.com](https://www.01net.com/actualites/fausses-primes-de-noel-attention-a-la-vague-darnaques-qui-deferle-en-france.html)  
+*Source : 01net.com | Publication : 2026-12-19*
 
-- Les établissements de santé font face à une pression croissante en matière de cybersécurité dans des environnements numériques toujours plus complexes.
+- Depuis ce 15 décembre 2026, la CAF a commencé à verser la prime de Noël aux bénéficiaires éligibles.
+- Sans grande surprise, des personnes mal intentionnées utilisent ce moment pour mettre en place des arnaques.
+- En effet, comme l’alertent nos confrères de la plateforme « Tout sur la Cyber », les messages frauduleux promettant une prime de Noël se sont multipliés ces prochains jours.
+- Ces messages peuvent prendre la forme d’un SMS, d’un mail ou encore d’une lettre papier déposée dans votre boîte aux lettres.
 
-## [Ghana : 19,4 millions USD de pertes liées à la <b>cybercriminalité</b> en 10 mois - Africa24 TV](https://africa24tv.com/ghana-194-millions-usd-de-pertes-liees-a-la-cybercriminalite-en-10-mois/)  
-*Source : africa24tv.com | Publication : 2026-12-18*
+## [92% des grandes banques européennes présentent des failles de sécurité : votre argent est ...](https://www.melty.fr/societe/92-des-grandes-banques-europeennes-presentent-des-failles-de-securite-votre-argent-est-il-vraiment-a-labri-dun-cyberbraquage-2370501.html)  
+*Source : melty.fr | Publication : 2026-12-19*
 
-- Ghana : 19,4 millions USD de pertes liées à la cybercriminalité en 10 mois Recevez notre newsletter NewsExpress 18 décembre 2026 Guinée équatoriale : renforcement de la coopération parlementaire avec la Russie - 18 décembre 2026 Fiscalité : le Cameroun rétablit la taxe sur les commandes des entreprises publiques - 18 décembre 2026 Congo – CAN féminine de handball : des appartements offerts aux Diablesses rouges, championnes d’Afrique - 18 décembre 2026 Tchad : 250 millions USD de la Banque mondiale pour soutenir les PME et créer des emplois - 18 décembre 2026 Gabon – Sénat : le gouvernement clarifie la question des 70 sièges - 16 décembre 2026 Somalie : la compagnie aérienne Somali Airlines reprend ses activités après 35 ans d’absence - 16 décembre 2026 RD Congo : le président Tshisekedi appelle à l’application des accords de paix dans l’Est du pays - 16 décembre 2026 Afrique : la carte biométrique reconnue comme document de voyage dans la Cédéao dès janvier 2027 - Agenda Notice Il n’y a pas d’évènements à venir.
+- 92% des grandes banques européennes présentent des failles de sécurité : votre argent est-il vraiment à l’abri d’un cyberbraquage ?.
+- En novembre 2026, la BCE révèle que 92% des grandes banques européennes traînent encore des failles de cybersécurité critiques.
+- Entre IA offensive, prestataires fragiles et arnaques ciblant les clients, la question de la sécurité de vos dépôts reste plus que jamais ouverte.
+- 92 % des « établissements importants » supervisés par la Banque centrale européenne présentent des déficiences dans leur cybersécurité.
 
-## [Piratage des frigos : l'ANSSI alerte sur des installations encore vulnérables en France](https://www.01net.com/actualites/piratage-des-frigos-lanssi-alerte-sur-des-installations-encore-vulnerables-en-france.html)  
-*Source : 01net.com | Publication : 2026-12-18*
+## [Magic Box : quand les pirates jouent à la boîte mystère - ZATAZ.COM](https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/)  
+*Source : zataz.com | Publication : 2026-12-19*
 
-- C’était l’une des cyberattaques les plus spectaculaires de l’année.
-- Dans la nuit du 11 au 12 octobre 2026, des pirates ont pris le contrôle des systèmes de réfrigération de supermarchés français.
-- Les températures de certains équipements ont été réglées « à plus de 50 °C », provoquant « au moins 15 départs de feu », selon Cybermalveillance.gouv.fr.
-- Ce sont les installations de 700 supermarchés qui ont été sabotées.
+- À quelques jours de Noël, un pirate informatique distribue une base de données personnelles sans en révéler l’origine, transposant le concept de la boîte mystère à la cybercriminalité.
+- Un pirate informatique a publié une annonce singulière sur un forum pirate analysé par ZATAZ depuis des années.
+- Il propose aux membres actifs de cette communauté de récupérer des données personnelles sans identifier l’organisation dont elles proviennent.
+- L’auteur affirme avoir volontairement supprimé les informations susceptibles de révéler leur origine.
 
-## [Cyberattaques: la stratégie de défense du Canton de Vaud - 24 Heures](https://www.24heures.ch/cyberattaques-la-strategie-de-defense-du-canton-de-vaud-115882412034)  
-*Source : 24heures.ch | Publication : 2026-12-18*
+## [<b>Cybersécurité</b>. Un géant suisse du commerce en ligne victime d'un vol de données](https://www.destimed.fr/cybersecurite-un-geant-suisse-du-commerce-en-ligne-victime-dun-vol-de-donnees/)  
+*Source : destimed.fr | Publication : 2026-12-19*
 
-- Abo Multiplication des cyberattaques Face Ã lâÃ©pidÃ©mie de cyberescroqueries boostÃ©es Ã lâIA, le Canton mise sur lâhygiÃ¨ne numÃ©rique, le coaching des PME et une meilleure coordination en cas de crise.
-- En bref: Dans le canton de Vaud, les cyberescroqueries ont causÃ© au moins 28,6Â millions de francs de prÃ©judices en 2025.
-- - Face Ã cette menace grandissante, le Conseil dâÃtat vaudois veut mieux protÃ©ger la population, les entreprises et les collectivitÃ©s publiques.
-- - Une centaine de PME romandes ont dÃ©jÃ bÃ©nÃ©ficiÃ© d'un coaching en cybersÃ©curitÃ© depuis 2022.
+- Publié le 19 décembre 2026 à 19h20 - Dernière mise à jour le 19 décembre 2026 à 19h20 Le groupe suisse de commerce électronique Digitec Galaxus a confirmé vendredi 18 décembre le vol de données provenant d’un ancien prestataire de services avec lequel il ne travaille plus depuis 2024.
+- Un groupe de cybercriminels affirme détenir quelque 450 000 données relatives à des clients et menace de les divulguer.
+- Les informations concernées comprennent notamment des noms, des adresses électroniques, des dates de naissance et des numéros de téléphone.
+- L’ampleur exacte de la fuite reste à confirmer.
 
-## [Demande de rançon, enquête ouverte… Ce que l'on sait de la cyberattaque qui a visé Ardian](https://www.nouvelobs.com/justice/20261218.OBS258634/demande-de-rancon-enquete-ouverte-ce-que-l-on-sait-de-la-cyberattaque-qui-a-vise-ardian.html)  
-*Source : nouvelobs.com | Publication : 2026-12-18*
+## [Paris : les entreprises face aux cyberattaques par IA à Noël - Presse Agence](https://presseagence.fr/paris-cybersecurite-les-entreprises-face-aux-menaces-dopees-par-lintelligence-artificielle-pendant-les-fetes/)  
+*Source : presseagence.fr | Publication : 2026-12-19*
+
+- PARIS : Cybersécurité – Les entreprises face aux mena… Partager : PARIS : Cybersécurité – Les entreprises face aux menaces dopées par l’intelligence artificielle pendant les fêtes À l’approche des congés de fin d’année, la baisse des effectifs expose les entreprises à des cyberattaques automatisées par l’IA.
+- Alors que de nombreuses organisations s’apprêtent à tourner au ralenti pour les vacances de Noël, les périodes de trêve hivernale représentent historiquement un créneau privilégié pour les réseaux criminels.
+- Avec des équipes informatiques dispersées, des effectifs réduits et des délais de réaction potentiellement rallongés, le risque d’incident augmente sensiblement sur les parcs informatiques.
+- Cette situation est aujourd’hui accentuée par l’essor des outils d’intelligence artificielle mis au service d’actions malveillantes.
+
+## [ISSeP victime d'une cyberattaque : 200 Go revendiqués - RTL Info](https://www.rtl.be/actu/belgique/societe/linstitut-scientifique-de-service-public-victime-dune-cyberattaque-des-pirates/2026-12-19/article/810487)  
+*Source : rtl.be | Publication : 2026-12-19*
+
+- Partager: Les services de l’ISSeP sont fortement perturbés depuis mardi.
+- L’Institut scientifique de service public, basé en Wallonie, a été victime d’une cyberattaque qui rend notamment son site internet, ses lignes téléphoniques et ses autres outils en ligne indisponibles.
+- L’organisme a signalé l’incident sur sa page Facebook.
+- Son porte-parole a également confirmé à Belga que l’attaque avait été signalée au Centre pour la cybersécurité Belgique (CCB).
+
+## [L'enseigne E.Leclerc de nouveau piratée juste avant Noël : vos données personnelles sont ...](https://www.midilibre.fr/2026/12/19/lenseigne-eleclerc-de-nouveau-piratee-juste-avant-noel-vos-donnees-personnelles-sont-elles-concernees-par-cette-fuite-13712180.php)  
+*Source : midilibre.fr | Publication : 2026-12-19*
+
+- L’enseigne E.Leclerc de nouveau piratée juste avant Noël : vos données personnelles sont-elles concernées par cette fuite ?.
+- E.Leclerc a détecté vendredi 18 décembre une intrusion dans une base de données contenant les informations personnelles de ses clients détenteurs d’une carte de fidélité.
+- Le nombre de personnes touchées reste inconnu.
+- E.Leclerc a détecté vendredi 18 décembre une intrusion dans une base de données contenant les informations personnelles de ses clients détenteurs d’une carte de fidélité.
+
+## [Cyberattaques: cet expert craint pour la stabilité de la Suisse - Watson](https://www.watson.ch/fr/suisse/economie/908903420-cyberattaques-cet-expert-craint-pour-la-stabilite-de-la-suisse)  
+*Source : watson.ch | Publication : 2026-12-19*
+
+- Cyberattaques: cet expert craint pour la stabilité de la Suisse Des modèles d'IA toujours plus performants pourraient, à terme, menacer la sécurité des services bancaires en ligne.
+- Vous inquiétez-vous pour votre propre argent?.
+- Non.
+- Un pirate devrait franchir de trop nombreux obstacles, avant d'atteindre mon compte.
+
+## [Espagne : de nouvelles cyberattaques contre des entreprises touchent Renfe et GLS](https://fr.tradingview.com/news/afp:f59c25e8d6cdc:0/)  
+*Source : fr.tradingview.com | Publication : 2026-12-19*
+
+- Espagne : de nouvelles cyberattaques contre des entreprises touchent Renfe et GLS 2 min de lecture La compagnie ferroviaire publique espagnole, la Renfe, et l'entreprise de livraison de colis GLS ont annoncé samedi avoir été la cible d'une cyberattaque ayant compromis certaines informations d'usagers, dans un contexte marqué récemment par les attaques similaires d'autres organismes.
+- "Un incident Lire l'article complet Obtenez un accès illimité aux articles de AFP et à toutes les autres sources d'actualités sur TradingView.
+
+## [Ces Américains qui se préparent à l'apocalypse numérique - Courrier international](https://www.courrierinternational.com/long-format/etats-unis-ces-americains-qui-se-preparent-a-l-apocalypse-numerique_289920)  
+*Source : courrierinternational.com | Publication : 2026-12-19*
 
 - JavaScript is disabled in your browser.
 - Please enable JavaScript to proceed.
 - A required part of this site couldn’t load.
 - This may be due to a browser extension, network issues, or browser settings.
 
-## [Les analystes haussiers sur Accenture misent sur la <b>cybersécurité</b> et l'IA - Investing.com](https://fr.investing.com/news/stock-market-news/les-analystes-haussiers-sur-accenture-misent-sur-la-cybersecurite-et-lia-3741603)  
-*Source : fr.investing.com | Publication : 2026-12-18*
+## [<b>Cybersécurité</b> : les dirigeants au bord de l'épuisement face à la vague de piratages](https://www.fredzone.org/cybersecurite-les-dirigeants-au-bord-de-lepuisement-face-a-la-vague-de-piratages/)  
+*Source : fredzone.org | Publication : 2026-12-19*
 
-- L'activité de cybersécurité d'Accenture, qui représente désormais environ 12 milliards $ de chiffre d'affaires annuel, affiche une croissance à deux.
+- Huit mois après les premiers avertissements d’une apocalypse cyber dopée à l’IA, la première vague d’attaques a bel et bien déferlé.
+- Une dizaine de responsables de la sécurité interrogés par TechCrunch décrivent un état de fatigue extrême. «.
+- Épuisés », « débordés », « effrayés » : les mots diffèrent, le constat reste identique.
+- Les assauts informatiques atteignent une échelle inédite.
 
-## [<b>Cybersécurité</b>: Vaud présente son plan contre les cyberattaques - RTS](https://www.rts.ch/info/regions/vaud/2026/article/cybersecurite-vaud-presente-son-plan-contre-les-cyberattaques-29452646.html)  
-*Source : rts.ch | Publication : 2026-12-18*
+## [L'« apocalypse des hackers » de l'IA est en marche — découvrez comment vous y préparer](https://www.bbc.com/afrique/articles/cry49e40y019o)  
+*Source : bbc.com | Publication : 2026-12-19*
 
-- Le canton de Vaud présente son plan contre les cyberattaques Pour Marc Barbezat, délégué cantonal à la cybersécurité, il s'agit d'abord d'instaurer "une culture commune" en matière de prévention et de favoriser "les bons réflexes".
-- Cela passe notamment par des campagnes de sensibilisation et de formation, de l'école au monde professionnel, a-t-il souligné devant la presse.
-- Le deuxième axe consiste à se préparer aux attaques pour développer "une cyberrésilience".
-- Cela nécessite, par exemple, de promouvoir "une hygiène numérique pour tous" (mots de passe robustes, sauvegardes, mises à jour, etc.).
+- L'« apocalypse des hackers » de l'IA est en marche — découvrez comment vous y préparer Vous avez peut-être déjà entendu parler de prévisions concernant une « apocalypse des hackers » imminente — un effondrement de la cybersécurité, alimenté par l'intelligence artificielle, si grave que la vie moderne serait paralysée de manière durable, voire définitive.
+- J'ai une bonne et une mauvaise nouvelle : les experts affirment que cette préoccupation est réelle, mais ils estiment que le scénario ne sera pas aussi extrême.
+- Grâce à l'IA, des systèmes qui ont permis à notre monde de fonctionner sans heurts pendant des décennies commencent à présenter des défaillances.
+- En d'autres termes, attendez-vous à des turbulences.
 
-## [L'Ukraine, championne des arnaques téléphoniques visant l'Europe et la Russie](https://www.courrierinternational.com/article/criminalite-l-ukraine-championne-des-arnaques-telephoniques-visant-l-europe-et-la-russie_296382)  
-*Source : courrierinternational.com | Publication : 2026-12-18*
+## [L'intrusion a permis de recueillir des adresses mails, numéros de téléphone et mots de passe - BFM](https://www.bfmtv.com/economie/entreprises/transports/l-intrusion-a-permis-de-recueillir-des-adresses-mails-numeros-de-telephone-et-mots-de-passe-la-renfe-compagnie-ferroviaire-publique-espagnole-a-ete-la-cible-d-une-cyberattaque_AD-202612190258.html)  
+*Source : bfmtv.com | Publication : 2026-12-19*
 
-- JavaScript is disabled in your browser.
-- Please enable JavaScript to proceed.
-- A required part of this site couldn’t load.
-- This may be due to a browser extension, network issues, or browser settings.
+- L'intrusion a permis de recueillir des adresses mails, numéros de téléphone et mots de passe: la Renfe, compagnie ferroviaire publique espagnole, a été la cible d'une cyberattaque La Renfe s'ajoute aux cibles des récentes cyberattaques.
+- La compagnie ferroviaire publique espagnole a annoncé, dans un communiqué diffusé ce samedi 19 décembre, qu'"un incident de cybersécurité a affecté certains systèmes d'information et compromis des données personnelles" d'usagers.
+- Cette annonce intervient après des attaques informatiques ou des intrusions non autorisées, a priori non coordonnées, dans les systèmes de l'Agence des impôts ou de la plateforme de paiement Redsys.
+- La Renfe a détecté "un accès non autorisé à certains systèmes de l'entreprise par un tiers" le 14 décembre, les investigations ultérieures ayant révélé que l'incident "aurait débuté le 11 décembre", selon le communiqué.
 
-## [Ghana : La <b>cybercriminalité</b> gagne en ampleur - L'Observateur du Maroc](https://lobservateur.info/article/120865/afrique/ghana-la-cybercriminalite-gagne-en-ampleur)  
-*Source : lobservateur.info | Publication : 2026-12-18*
+## [Black-out numérique: Préparez-vous avec ces documents essentiels sur papier - lematin.ch](https://www.lematin.ch/story/situations-d-urgence-black-out-numerique-ces-documents-a-avoir-sur-papier-103687916)  
+*Source : lematin.ch | Publication : 2026-12-19*
 
-- Ghana : La cybercriminalité gagne en ampleur Le Ghana fait face à une recrudescence des incidents de cybersécurité aux lourdes conséquences financières.
-- Entre janvier et octobre 2026, les pertes liées à ces actes ont atteint 229,7 millions de cedis, soit près de 19,4 millions de dollars, selon l’Autorité ghanéenne de cybersécurité (CSA).
-- Lilia HabboulIllustration générée par IA Au cours des dix premiers mois de l’année, le Centre national de réponse aux incidents informatiques (CERT-GH) a recensé 5.183 cyber incidents, dépassant ainsi le bilan de l’ensemble de l’année 2025, a indiqué le directeur général de la CSA, Divine Selase Agbeti, cité par l’Agence ghanéenne de presse (GNA).
-- Les fraudes en ligne arrivent en tête des incidents signalés avec 2.526 cas, suivis du chantage sur Internet (1.065 cas), du cyberharcèlement (944 cas) et des accès non autorisés aux systèmes informatiques (200 cas).
+- Situations d'urgenceCes documents à avoir sur papier en cas de black-out numérique Les experts recommandent de se préparer à une panne numérique totale et de posséder les informations importantes sous forme physique.
+- Mercredi, l'Office fédéral de la cybersécurité (OFCS) a annoncé que 101 signalements de cyberattaques sur des infrastructures critiques avaient été reçus au cours des deux premières semaines de décembre.
+- Le même jour, le plus grand fournisseur d'électricité de Suisse, Axpo, a informé avoir été la cible d'une cyberattaque, tout comme les Transports publics de la ville de Lausanne (TL).
+- Avec l'augmentation mondiale des cyberattaques, souvent perpétrées à l'aide d'agents d'intelligence artificielle disponibles gratuitement, la crainte d'une panne numérique totale s'intensifie.
 
-## [Un chercheur chinois alerte sur les capacités de l'IA contre le chiffrement - Orange Actu](https://actu.orange.fr/societe/high-tech/un-chercheur-chinois-alerte-sur-les-capacites-de-l-ia-contre-le-chiffrement-CNT000002uhP8K.html)  
-*Source : actu.orange.fr | Publication : 2026-12-18*
+## [&quot;Quand le moment est venu de presser la détente, ils n'hésitent pas&quot; : Sandworm, les ... - Orange Actu](https://actu.orange.fr/monde/quand-le-moment-est-venu-de-presser-la-detente-ils-n-hesitent-pas-sandworm-les-hackers-russes-qui-veulent-semer-le-chaos-en-europe-l-express-CNT000002uhZah.html)  
+*Source : actu.orange.fr | Publication : 2026-12-19*
 
-- Un chercheur chinois alerte sur les capacités de l'IA contre le chiffrement © Fabrice COFFRINI, AFP - Un chercheur d'une université chinoise affirme que l'intelligence artificielle l'a aidé à trouver un nouveau moyen de contourner le chiffrement, procédé qui sécurise de nombreux secteurs, des services bancaires en ligne au bitcoin Un chercheur d'une université chinoise affirme que l'intelligence artificielle l'a aidé à trouver un nouveau moyen de contourner le chiffrement, procédé qui sécurise de nombreux secteurs, des services bancaires en ligne au bitcoin.
-- Les conclusions de Kaiyi Zhang sont théoriques et ne représentent pas une menace immédiate, mais le chercheur a déclaré à l'AFP être "sincèrement inquiet" que les derniers modèles d'IA aient le pouvoir de semer le chaos en ligne.
-- "Ce qui m'inquiète le plus, c'est le peu de ressources qu'il a fallu pour obtenir mon résultat", a confié Kaiyi Zhang, chercheur postdoctoral à l'université Tsinghua de Pékin.
-- "Je n'ai utilisé que des modèles d'IA accessibles au public", explique-t-il, en calculant que cela lui a coûté "probablement moins de 1.000 dollars".
-
-## [L'essor des cyberattaques propulse les valeurs cyber - BFM Bourse](https://www.tradingsat.com/actualites/informations-societes/l-essor-des-cyberattaques-propulse-les-valeurs-cyber-1175991.html)  
-*Source : tradingsat.com | Publication : 2026-12-18*
-
-- (Zonebourse.com) - Les spécialistes de la cybersécurité figurent parmi les grands gagnants de la séance à Wall Street ce vendredi.
-- Les géants CrowdStrike ( 6,6%), Zscaler ( 6,6%), SentinelOne ( 6,4%), Fortinet ( 6,2%) et Palo Alto Networks ( 5,3%) bondissent à la suite de révélations du Financial Times qui donnent la mesure de l'accélération des cyberattaques rendue possible par l'intelligence artificielle.
-- Marsh, le premier courtier en assurances au monde, a propulsé les valeurs de la cybersécurité vendredi en révélant avoir enregistré 141 déclarations de cybersinistres aux États-Unis la semaine dernière, soit près de onze fois la moyenne hebdomadaire de 2025.
-- Son concurrent Aon avait déjà fait état d'une augmentation de 50% du nombre de sinistres au troisième trimestre.
-
-## [Le canton de Vaud a présenté sa stratégie de <b>cybersécurité</b>: interview de Valérie Dittli | RTS](https://www.rts.ch/audio-podcast/2026/audio/le-canton-de-vaud-a-presente-sa-strategie-de-cybersecurite-interview-de-valerie-dittli-29452903.html)  
-*Source : rts.ch | Publication : 2026-12-18*
-
-- Le canton de Vaud a présenté sa stratégie de cybersécurité: interview de Valérie Dittli Interview de Valérie Dittli, conseillère d'Etat en charge notamment du numérique.
-- Episode d'hier à 18:06 Le sommaire de l’émission Le Conseil fédéral veut limiter la vitesse à 80 km/h sur l'autoroute en cas de pénurie de carburant Le Conseil fédéral veut limiter la vitesse à 80 km/h sur l'autoroute: débat entre Jacques Nicolet et Christophe Clivaz Débat entre les conseillers nationaux Jacques Nicolet (UDC/VD), et Christophe Clivaz (Les Vert-e-s/VS).
-- Le National coule l'augmentation de la TVA pour l'armée, mais soutient la création d'un fonds spécial Que peut faire le canton de Vaud pour les employés de l'entreprise Leclanché qui ne sont plus payés?.
-- Interview d'Isabelle Moret Interview d'Isabelle Moret, conseillère d'Etat vaudoise en charge de l'économie.
-
-## [La Corée du Sud renforce sa <b>cybersécurité</b> face aux piratages utilisant l'IA - KBS WORLD](https://world.kbs.co.kr/service/news_view.htm?lang=f&Seq_Code=97520)  
-*Source : world.kbs.co.kr | Publication : 2026-12-18*
-
-- Joyeux Noël depuis Séoul (Ⅰ) 2026-12-16 Write: 2026-12-18 13:18:12 / Update: 2026-12-18 13:35:10 Photo : YONHAP News 2026-12-16 2026-12-04 2026-12-17 Notre site utilise des cookies et d'autres techniques pour offrir une meilleure qualité de services.
-- En continuant à visiter le site, vous acceptez l'usage de ces techniques et notre politique.
-- Voir en détail >.
-
-## [Royaume-Uni: les autorités sonnent l'alarme face à un nombre inédit de cyberattaques - RFI](https://www.rfi.fr/fr/europe/20261218-royaume-uni-les-autorités-sonnent-l-alarme-face-à-un-nombre-inédit-de-cyberattaques)  
-*Source : rfi.fr | Publication : 2026-12-18*
-
-- Royaume-Uni: les autorités sonnent l'alarme face à un nombre inédit de cyberattaques Des supermarchés, des ministères, des cabinets médicaux : les cyberattaques se multiplient au Royaume-Uni, facilitées par le développement de l’intelligence artificielle (IA).
-- À l'approche des fêtes de fin d'année, le gendarme britannique de la protection des données appelle citoyens et entreprises à la vigilance.
-- Publié le : Plus de 100 cyberattaques par semaine, selon l’Information Commissioner's Office (ICO), l'autorité britannique chargée de la protection des données personnelles.
-- Rien que sur les neuf premiers mois de l’année 2026, le nombre d’incidents compromettant les données personnelles des Britanniques a dépassé celui enregistré sur l'ensemble de l'année 2025, rapporte notre correspondante à Londres, Emeline Vin.
-
-## [Vaud présente sa nouvelle stratégie pour lutter contre la <b>cybercriminalité</b>: interview de Marc Barbezat](https://www.rts.ch/audio-podcast/2026/audio/vaud-presente-sa-nouvelle-strategie-pour-lutter-contre-la-cybercriminalite-interview-de-marc-barbezat-29452451.html)  
-*Source : rts.ch | Publication : 2026-12-18*
-
-- Vaud présente sa nouvelle stratégie pour lutter contre la cybercriminalité: interview de Marc Barbezat Interview de Marc Barbezat, délégué cantonal vaudois à la cybersécurité.
-- Episode d'hier à 12:36 Le sommaire de l’émission La Suisse va se doter d’un fonds pour l’armement, mais qui ne sera pas financé par une hausse de la TVA Le Conseil fédéral veut limiter la vitesse à 80 km/h sur l'autoroute en cas de pénurie de carburant Les avocats des "Frères de Genève" condamnent l'acharnement du Ministère public de la Confédération Vaud présente sa nouvelle stratégie pour lutter contre la cybercriminalité: interview de Marc Barbezat Interview de Marc Barbezat, délégué cantonal vaudois à la cybersécurité.
+- "Quand le moment est venu de presser la détente, ils n'hésitent pas" : Sandworm, les hackers russes qui veulent semer le chaos en Europe © Sandworm, les cyberhackers russes qui veulent semer le chaos.
+- Secret-défense.
+- Le groupe de cyberpirates russes associé au renseignement militaire (GRU) est accusé de cyberattaques d'ampleur en Ukraine, aux Etats-Unis... et en France.
+- Des coupures du réseau d'électricité en Ukraine.
