@@ -1,148 +1,151 @@
-# Résumés – 2026-12-22
+# Résumés – 2026-12-23
 
 
-## [GPT-6.2 Cyber : l'IA d'OpenAI patche des firmwares sans avoir le code source - IT-Connect](https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/)  
-*Source : it-connect.fr | Publication : 2026-12-22*
+## [Cyberincident chez Xacte: des médecins craignent pour les données de leurs patients](https://www.tvanouvelles.ca/2026/12/22/cyberincident-chez-xacte-des-medecins-craignent-pour-les-donnees-de-leurs-patients)  
+*Source : tvanouvelles.ca | Publication : 2026-12-23*
 
-- GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source Le firmware d'un routeur, pas de code source, et une IA qui écrit quand même le correctif, puis vérifie sur l'appareil que l'attaque ne fonctionne plus.
-- C'est l'un des résultats mis en avant par OpenAI pour présenter GPT-6.2 Cyber, son nouveau modèle IA dédié à la cybersécurité.
-- Évoqué début décembre lors d'AWS re:Invent, GPT-6.2 Cyber est désormais disponible depuis ce lundi 21 décembre 2026, un mois et demi après GPT-6 Cyber.
-- Il s'agit d'une variante de GPT-6.2 Astra, spécialisée en cybersécurité.
+- Depuis une semaine, la plateforme Xacte est paralysée par un incident de cybersécurité , une situation qui inquiète des médecins.
+- • À lire aussi.
 
-## [Fnac Darty, Ikea, E. Leclerc : une série de cyberattaques &quot;historique&quot; et ... - Radio France](https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/fnac-darty-ikea-e-leclerc-une-serie-de-cyberattaques-historique-et-spectaculaire-note-l-expert-vincent-trely-1458350)  
-*Source : radiofrance.fr | Publication : 2026-12-22*
+## [La Société canadienne du sang fait face à une faille de <b>cybersécurité</b> | L'actualité](https://lactualite.com/actualites/la-societe-canadienne-du-sang-fait-face-a-une-faille-de-cybersecurite/)  
+*Source : lactualite.com | Publication : 2026-12-23*
 
-- Fnac Darty, Ikea, E. Leclerc : une série de cyberattaques "historique" et "spectaculaire", note l'expert Vincent Trély En quelques jours, E. Leclerc, Ikea, Fnac Darty et même la Commission de la carte de presse ont été victimes de vols de données.
-- Selon l'expert en cybersécurité Vincent Trély, les cyberattaques se multiplient de manière "historique" et "spectaculaire" depuis juin 2026.
-- Publié le Les cyberattaques se multiplient et elles touchent tous les domaines, des hôpitaux aux frigos connectés des supermarchés.
-- La Banque centrale européenne (BCE) conseille, lundi 21 décembre, de conserver de l'argent liquide chez soi face à la multiplication des cyberattaques visant les banques européennes.
+- TORONTO — La Société canadienne du sang indique qu’elle fait face à une faille de cybersécurité, mais que ses centres de don restent ouverts.
+- Les services en ligne de l’organisme sont «temporairement indisponibles» depuis mardi après-midi.
+- Un message publié sur son site web souligne qu’elle a «pris des mesures» pour maîtriser ce problème de cybersécurité.
+- Le message précise que la Société canadienne du sang a identifié lundi des problèmes techniques liés à un accès non autorisé à son réseau.
 
-## [Conférence: La poursuite des cybercriminels au quotidien - Ville de Morges](https://www.morges.ch/agenda/conference-la-poursuite-des-cybercriminels-au-quotidien-214618)  
-*Source : morges.ch | Publication : 2026-12-22*
+## [Cyberattaques : l'hygiène numérique, grande cause nationale - l'Opinion](https://www.lopinion.fr/economie/cyberattaques-lhygiene-numerique-grande-cause-nationale)  
+*Source : lopinion.fr | Publication : 2026-12-23*
 
-- 29 janvier 2027 Conférence: La poursuite des cybercriminels au quotidien Comment s'organise la police pour faire face à la cybercriminalité?.
-- Tel est le sujet d'une conférence qui a lieu le 29 janvier, de 14h30 à 16h, au grenier bernois.
-- Phishing, logiciels malveillants, fausses annonces, vols de cryptomonnaies, escroqueries sentimentales ou rançongiciels: les cybercriminels multiplient les stratégies pour piéger leurs victimes.
-- Mais que fait la police?.
+- Cyberattaques : l’hygiène numérique, grande cause nationale Il y a six ans, la planète découvrait, sidérée, qu’elle pouvait être mise à l’arrêt en quelques semaines par le Covid.
+- Vivons-nous, en pire, les prémices d’une pandémie numérique ?.
+- De l’infiniment grand (Leclerc, Fnac, Ikea, Eurostar, banques, administrations, hôpitaux…) à l’infiniment petit (les particuliers), la liste des victimes de cyberattaques enfle à une vitesse vertigineuse.
+- En France, à l’étranger, le phénomène est général.
 
-## [La Commission de la carte de presse visée par une cyberattaque - France 24](https://www.france24.com/fr/info-en-continu/20261221-la-commission-de-la-carte-de-presse-visée-par-une-cyberattaque)  
-*Source : france24.com | Publication : 2026-12-21*
+## [Cyberattaques : comment expliquer leur multiplication ? Les cibles ont-elles changé](https://www.youtube.com/watch?v=TNFwqNrBNKM)  
+*Source : youtube.com | Publication : 2026-12-22*
 
-- La Commission de la carte de presse visée par une cyberattaque Paris (France) (AFP) – La Commission de la carte d'identité des journalistes professionnels (CCIJP), qui abrite les données des quelque 35.000 détenteurs de la carte de presse, a été victime d'une cyberattaque, a-t-on appris lundi auprès du parquet de Paris.
-- Publié le : Modifié le : Sa section cybercriminalité a ouvert une enquête "des chefs d'atteintes à un système de traitement automatisé de données", qui a été confiée à la Brigade de lutte contre la cybercriminalité, a indiqué le parquet, sollicité par l'AFP.
-- "Au regard de la particularité de la profession concernée, le parquet de Paris apportera sa vigilance à toute situation sensible portée à sa connaissance", a-t-il précisé.
-- Contactée par l'AFP, la CCIJP, qui délivre les cartes de presse après examen des dossiers, a précisé avoir mandaté son prestataire pour confirmer une éventuelle fuite de données.
+- Terms Privacy More About Press Copyright Contact us Creators Advertise Developers Policy & Safety How YouTube works Test new features NFL Sunday Ticket.
 
-## [Season's greetings! - <b>Cybercriminalité</b> - The Council of Europe](https://www.coe.int/fr/web/cybercrime/-/season-s-greetings-3)  
-*Source : coe.int | Publication : 2026-12-21*
+## [Christophe Axen, enquêteur cyber à la PJ : « L'ampleur des évolutions liées à l'IA est telle ...](https://www.lesoir.be/789932/article/2026-12-22/christophe-axen-enqueteur-cyber-la-pj-lampleur-des-evolutions-liees-lia-est)  
+*Source : lesoir.be | Publication : 2026-12-22*
 
-- Season's greetings and best wishes for a peaceful and joyful end of year from the Cybercrime Division of the Council of Europe!.
+- Le chef de service de la Computer Crime Unit de Liège revient sur l'actualité brûlante en matière de cybercriminalité en levant un coin du voile.
 
-## [« Vos données ont déjà été volées » : le Centre belge pour la <b>cybersécurité</b> met en garde ...](https://www.lesoir.be/789603/article/2026-12-21/vos-donnees-ont-deja-ete-volees-le-centre-belge-pour-la-cybersecurite-met-en)  
-*Source : lesoir.be | Publication : 2026-12-21*
+## [On refait la séance : <b>Cybersécurité</b>, quelle est la valeur française la plus avancée ? - 22/12](https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-on-refait-la-seance-cybersecurite-quelle-est-la-valeur-francaise-la-plus-avancee-22-12_VN-202612220533.html)  
+*Source : bfmtv.com | Publication : 2026-12-22*
 
-- Après les cyberattaques visant bpost et le SPF Finances, le Centre pour la cybersécurité Belgique appelle les citoyens à redoubler de vigilance.
+- On refait la séance : Cybersécurité, quelle est la valeur française la plus avancée ?.
+- - 22/12 Ce mardi 22 décembre, Clémence de Rothiacob, gérante chez Richelieu, a débriefé la séance du jour, dans l'émission BFM Bourse présentée par Guillaume Sommerer.
+- BFM Bourse est à voir ou écouter du lundi au vendredi sur BFM Business.
+- | Durée : 11:13.
 
-## [Des données personnelles volées ? La Commission de la carte de presse visée par une ...](https://www.leprogres.fr/defense-guerre-conflit/2026/12/21/des-donnees-personnelles-volees-la-commission-de-la-carte-de-presse-visee-par-une-cyberattaque)  
-*Source : leprogres.fr | Publication : 2026-12-21*
+## [Maroc Telecom s'offre Dataprotect et accélère sa diversification dans la <b>cybersécurité</b>](https://fr.le360.ma/economie/maroc-telecom-soffre-dataprotect-et-accelere-sa-diversification-dans-la-cybersecurite_NJTX6UX3AVHCTFLCAIV5UEB7MA/)  
+*Source : fr.le360.ma | Publication : 2026-12-22*
 
-- Cybersécurité Des données personnelles volées ?.
-- La Commission de la carte de presse visée par une cyberattaque La Commission de la carte d'identité des journalistes professionnels (CCIJP) aurait été visé par une cyberattaque.
-- Selon le site spécialisé FrenchBreaches, des noms, adresses ou encore photographies ont été dérobés au cours d'un piratage.
-- La section cybercriminalité du parquet de Paris a ouvert lundi une enquête après qu'une cyberattaque a visé la Commission de la carte d'identité des journalistes professionnels (CCIJP), a-t-il indiqué, sollicité par l'AFP.
+- Maroc Telecom accélère sa diversification au-delà de son métier historique.
+- Dans un communiqué, l’opérateur annonce avoir signé un contrat avec le fondateur, PDG et unique actionnaire de Dataprotect, société marocaine spécialisée dans la cybersécurité et les services informatiques, en vue d’en acquérir la totalité du capital.
+- L’opération prévoit une première prise de participation de 75% à sa réalisation, les 25% restants devant être acquis au cours des cinq années suivantes.
+- Le fondateur de Dataprotect continuera d’en assurer la direction après la réalisation de l’opération.
 
-## [Cybermois 2025 : découvrez les actions de Pix pour sensibiliser à la <b>cybersécurité</b>](https://pix.fr/actualites/cybermois-2025-decouvrez-les-actions-de-pix)  
-*Source : pix.fr | Publication : 2026-12-21*
+## [Cyberattaques : «Face à l'IA, il faut s'inquiéter, mais pas paniquer - Libération](https://www.liberation.fr/economie/economie-numerique/cyberattaques-face-a-lia-il-faut-sinquieter-mais-pas-paniquer-20261222_WGLQ2O343JALLOBHSGVZDJ4ELM/)  
+*Source : liberation.fr | Publication : 2026-12-22*
 
-- Cybermois 2025 : découvrez les actions de Pix pour sensibiliser à la cybersécurité Annonce • 01 octobre 2025 Chaque mois d’octobre, le Cybermois met la cybersécurité à l’honneur à travers l’Europe.
-- Cet événement international a pour objectif de rappeler que la sécurité numérique est l’affaire de tous, et qu’adopter les bons réflexes peut faire la différence face aux menaces qui se multiplient.
-- En 2025, Pix s’associe à cette mobilisation en proposant une série d’actions pour aider les organisations à mieux comprendre les risques, à renforcer la vigilance de leurs collaborateurs et à instaurer une véritable culture de la cybersécurité.
-- Temps fort de cette campagne : 🎥 Une vidéo de sensibilisation au piratage en entreprise Parce qu’un scénario vaut mieux qu’un long discours, Pix met en lumière, de manière concrète et accessible, les erreurs courantes qui ouvrent la porte aux cyberattaques… et les bons réflexes à adopter pour les éviter.
-
-## [Ministères français ciblés, chaos dans les supermarchés australiens, FBI en alerte… L'IA fait ...](https://www.liberation.fr/economie/economie-numerique/chaos-dans-les-supermarches-australiens-fbi-en-alerte-ministeres-francais-cibles-lia-fait-elle-buguer-la-cybersecurite-20261221_7EPI5KOIXVBYZO5D3LOZKZ3ETM/)  
-*Source : liberation.fr | Publication : 2026-12-21*
-
+- Intelligence artificielle (IA) Cybersécurité.
+- Dans la même rubrique.
 - L'IA fait-elle buguer la cybersécurité ?.
-- Réservé aux abonnés.
-- La fin d.
-- Intelligence artificielle (IA) CybersécuritéCybercriminalité.
+- Abonnés · En haut de la pile.
 
-## [Ingérences numériques : comprendre et contrer la menace - Orange - Tech Insights](https://techinsights.orange.com/fr/cybersecurite/cybermenaces/lesprit-critique-et-la-cybersecurite-des-organisations-face-aux-ingerences-numeriques-massifiees-a-lia)  
-*Source : techinsights.orange.com | Publication : 2026-12-21*
+## [La Société canadienne du sang fait face à une faille de <b>cybersécurité</b> - Le Devoir](https://www.ledevoir.com/actualites/1034450/societe-canadienne-sang-fait-face-faille-cybersecurite)  
+*Source : ledevoir.com | Publication : 2026-12-22*
 
-- En industrialisant la production de contenus trompeurs, l’intelligence artificielle générative ouvre de nouvelles perspectives pour les opérations d’ingérence numérique.
-- Afin de nuire aux intérêts d’un pays ou d’une organisation, ces dernières exploitent les algorithmes de recommandation, les infrastructures technologiques et les mécanismes cognitifs qui façonnent nos représentations du monde.
-- D’après Jérôme Clech, spécialiste du sujet et fondateur d’Inceptive Purple, cabinet spécialisé en prospective et anticipation stratégiques : « L’ingérence numérique relève à la fois de la guerre informationnelle et cognitive car le but est d’agir sur les représentations à partir desquelles les individus interprètent la réalité. ».
-- Les opérations d’ingérence numérique s’appuient sur des écosystèmes associant faux sites d’information, comptes fictifs, identités usurpées et réseaux de diffusion coordonnés pour produire en masse des contenus trompeurs.
+- La Société canadienne du sang indique qu’elle fait face à une faille de cybersécurité, mais que ses centres de don restent ouverts.
+- Les services en ligne de l’organisme sont « temporairement indisponibles » depuis mardi après-midi.
+- Un message publié sur son site web souligne qu’elle a « pris des mesures » pour maîtriser ce problème de cybersécurité.
+- Le message précise que la Société canadienne du sang a identifié lundi des problèmes techniques liés à un accès non autorisé à son réseau.
 
-## [Israël Confronté À Une Vague De Cyberattaques : Des Milliers De Données Personnelles Dérobées](https://www.i24news.tv/fr/actu/technologie/artc-israel-confronte-a-une-vague-de-cyberattaques-des-milliers-de-donnees-personnelles-derobees)  
-*Source : i24news.tv | Publication : 2026-12-21*
+## [Faille de <b>cybersécurité</b> à la Société canadienne du sang - Les Affaires](https://www.lesaffaires.com/secteurs/techno-et-ia/faille-de-cybersecurite-a-la-societe-canadienne-du-sang/)  
+*Source : lesaffaires.com | Publication : 2026-12-22*
 
-- i24NEWS - Technologie - Israël confronté à une vague de cyberattaques : des milliers de données personnelles dérobées - Israël confronté à une vague de cyberattaques : des milliers de données personnelles dérobées Les données compromises comprennent des noms, des adresses et des numéros de téléphone.
-- À ce stade, aucune information bancaire n'aurait été dérobée Une vague mondiale de cyberattaques, qui s'est intensifiée au cours de la semaine écoulée, touche également Israël.
-- Trois prestataires de services numériques ont été victimes de piratages ayant entraîné la divulgation de milliers de données personnelles, selon un bilan publié lundi par la Direction nationale israélienne de la cybersécurité.
-- Aucune infrastructure critique du pays n'a toutefois été touchée.
+- Faille de cybersÃ©curitÃ© Ã la SociÃ©tÃ© canadienne du sang La Presse Canadienne|PubliÃ© Ã 14h57 | Mis Ã jour il y a 1 minuteUne collecte de sang dans un centre commercial Ã Calgary, en Alberta, le vendredi 27 mars 2020.
+- (Photo: Jeff McIntosh / La Presse Canadienne) Toronto â La SociÃ©tÃ© canadienne du sang indique qu’elle fait face Ã une faille de cybersÃ©curitÃ©, mais que ses centres de don restent ouverts.
+- Les services en ligne de l’organisme sont Â«temporairement indisponiblesÂ» depuis mardi aprÃ¨s-midi.
+- Un message publiÃ© sur son site web souligne qu’elle a Â«pris des mesuresÂ» pour maÃ®triser ce problÃ¨me de cybersÃ©curitÃ©.
 
-## [les banques belges investissent en permanence pour protéger leurs clients et leur épargne](https://febelfin.be/fr/presse/fraude-et-securite/cybersecurite-les-banques-belges-investissent-en-permanence-pour-proteger-leurs-clients-et-leur-epargne)  
-*Source : febelfin.be | Publication : 2026-12-21*
+## [<b>Cybersécurité</b> : Maroc Telecom signe un accord pour acquérir 100% de Dataprotect](https://snrtnews.com/fr/article/cybersecurite-maroc-telecom-signe-un-accord-pour-acquerir-100-de-dataprotect-164624)  
+*Source : snrtnews.com | Publication : 2026-12-22*
 
-- cybermenaces actuelles et futures.
-- Les banques belges investissent en permanence dans la cybersécurité et disposent de dispositifs de sécurité.
+- L'opération se déroulera en deux phases : Maroc Telecom prendra le contrôle de 75% du capital social dès la finalisation de la transaction, puis acquerra les 25% restants au cours des cinq années suivantes.
+- À l'issue de l'opération, l'actuel fondateur et PDG conservera la direction de l'entreprise.
+- Selon le communiqué de l'opérateur publié ce mardi 22 décembre, cette acquisition constitue une étape structurante dans sa stratégie de transformation vers un modèle de « TechCo », au-delà de son activité historique dans les télécommunications.
+- Elle vise à renforcer son positionnement dans la confiance numérique et la protection de l’écosystème digital marocain.
 
-## [<b>Cybercriminalité</b>: le Maroc, les États-Unis et la Nouvelle-Zélande démantèlent un réseau de ...](https://fr.le360.ma/politique/cybercriminalite-le-maroc-les-etats-unis-et-la-nouvelle-zelande-demantelent-un-reseau-de_77BQ7YNAGRBF3LLBNBWSZSENJU/)  
-*Source : fr.le360.ma | Publication : 2026-12-21*
+## [Au Japon, Rakuten en pleine crise après une gigantesque fuite de données](https://www.courrierinternational.com/article/economie-au-japon-rakuten-en-pleine-crise-apres-une-gigantesque-fuite-de-donnees_297279)  
+*Source : courrierinternational.com | Publication : 2026-12-22*
 
-- Selon le quotidien Assabah du 22 déccembre, les autorités marocaines ont interpellé un Marocain soupçonné d’avoir participé à la gestion d’un réseau international spécialisé dans le piratage, le chantage informatique et les demandes de rançon.
-- L’arrestation fait suite à une opération conjointe menée par des services marocains, américains et néo-zélandais.
-- Celle-ci a permis de démanteler une infrastructure numérique soupçonnée d’avoir servi à des attaques contre des établissements et des installations vitales dans plusieurs pays.
-- La police néo-zélandaise a précisé que le suspect avait été arrêté au Maroc, sous la supervision du parquet compétent, au terme d’enquêtes ouvertes à la suite de la cyberattaque qui a visé la plateforme de services de santé Manage My Health en décembre 2025.
+- JavaScript is disabled in your browser.
+- Please enable JavaScript to proceed.
+- A required part of this site couldn’t load.
+- This may be due to a browser extension, network issues, or browser settings.
 
-## [Cyberattaques, piratages, vols de données : comment reconnaître et signaler une tentative ... - RTBF](https://www.rtbf.be/article/cyberattaques-piratages-vols-de-donnees-comment-reconnaitre-et-signaler-une-tentative-de-phishing-11833259)  
-*Source : rtbf.be | Publication : 2026-12-21*
+## [<b>Cybersécurité</b> : Maroc Telecom s'offre Dataprotect - Boursenews.ma](https://boursenews.ma/article/marches/cybersecurite-maroc-telecom-dataprotect)  
+*Source : boursenews.ma | Publication : 2026-12-22*
 
-- Des cyberattaques en série touchent notre pays depuis plusieurs mois.
-- Parmi les dernières entreprises visées, il y a Bpost, Eurostar, la Banque Argenta ou encore les magasins Carrefours, Hema et Ikea.
-- Ces cyberattaques sont souvent utilisées pour subtiliser vos données (personnelles ou bancaires) et vous envoyer ensuite des faux emails ou sms.
-- C'est ce que l'on appelle la technique du phishing ou hameçonnage.
+- Maroc Telecom a annoncé, mardi 22 décembre, la signature d’un accord portant sur l’acquisition de 100% du capital de Dataprotect.
+- La société marocaine de cybersécurité table sur un chiffre d’affaires de 340 MDH en 2026, assorti d’une marge d’EBITDA de près de 25%.
+- L’opération sera réalisée en deux temps.
+- Maroc Telecom acquerra dans un premier temps 75% du capital de Dataprotect auprès de son fondateur, PDG et actionnaire unique, avant de racheter les 25% restants au cours des cinq années suivantes.
 
-## [Voya Financial révèle un incident de <b>cybersécurité</b> ayant exposé les informations ... - Zonebourse](https://ch.zonebourse.com/actualite-bourse/voya-financial-revele-un-incident-de-cybersecurite-ayant-expose-les-informations-personnelles-de-con-ce7850d3db89f526)  
-*Source : ch.zonebourse.com | Publication : 2026-12-21*
+## [&quot;Tout-numérique&quot; : à quel point sommes-nous vulnérables face aux cyberattaques](https://www.france24.com/fr/éco-tech/20261222-tout-numérique-à-quel-point-sommes-nous-vulnérables-face-aux-cyberattaques)  
+*Source : france24.com | Publication : 2026-12-22*
 
-- Voya Financial a indiqué lundi avoir identifié un incident de cybersécurité impliquant un accès non autorisé à deux portails en ligne le 29.
+- "Tout-numérique" : à quel point sommes-nous vulnérables face aux cyberattaques ?.
+- La Banque centrale européenne a recommandé aux résidents européens de garder une petite somme d'argent liquide chez eux, en réaction aux multiples cyberattaques ayant notamment touché le secteur financier ces derniers mois.
+- Si aucun secteur économique ne semble épargné, tous les acteurs ne sont pas tous aussi impréparés face à cette menace.
+- Publié le : Approvisionnement de grandes surfaces à l’arrêt, sites d'e-commerce en maintenance, banques ciblées par des vols de données… Depuis plusieurs mois – et de façon accélérée ces derniers jours –, les cyberattaques se sont multipliées partout dans le monde, avec des conséquences de plus en plus concrètes sur le quotidien.
 
-## [&quot;Établir des règles de sécurité incendie alors que le feu fait déjà rage&quot;: parce que l'IA facilite ...](https://www.bfmtv.com/tech/cybersecurite/etablir-des-regles-de-securite-incendie-alors-que-le-feu-fait-deja-rage-parce-que-l-ia-facilite-trop-la-tache-des-attaquants-le-patron-de-microsoft-plaide-pour-des-solutions-moins-couteuses-qui-redonneront-l-avantage-aux-defenseurs_AN-202612210606.html)  
-*Source : bfmtv.com | Publication : 2026-12-21*
+## [DGSN : narcotrafic, <b>cybercriminalité</b> et terrorisme au cœur du bilan 2026 - L'Opinion](https://lopinion.ma/fr/actu-maroc/dgsn--narcotrafic-cybercriminalite-et-terrorisme-au-cur-du-bilan-2026_a98608?articleId=2f2a1cf7-599d-491b-9603-d52be0c093b6)  
+*Source : lopinion.ma | Publication : 2026-12-22*
 
-- "Établir des règles de sécurité incendie alors que le feu fait déjà rage": parce que l'IA facilite trop la tâche des attaquants, le patron de Microsoft plaide pour des solutions moins coûteuses qui redonneront l'avantage aux défenseurs Changer l'équilibre pour donner l'avantage aux défenseurs.
-- Ayant gagné en capacités en matière de cybersécurité, les outils d'IA permettent aujourd'hui aux cybercriminels de mener des attaques plus rapidement et de les automatiser.
-- S'ils gagnent encore plus facilement la partie avec ces derniers, le combat n'est pas totalement perdu pour le patron de Microsoft.
-- Dans un article publié le 20 décembre sur le réseau social X, Satya Nadella avance qu'il est nécessaire de rééquilibrer le rapport entre attaque et défense, ce qui nécessite d'inverser la tendance actuelle.
+- Actu Maroc DGSN : narcotrafic, cybercriminalité et terrorisme au cœur du bilan 2026 La DGSN a enregistré en 2026 un total de 110.350 affaires de trafic de stupéfiants, ayant conduit à l’interpellation de 136.268 suspects.
+- Son bilan fait également état de 17.835 affaires de cybercriminalité et de sept personnes déférées devant la justice pour des faits liés au terrorisme.
+- Par Mariem LEMRAJNI mardi 22 décembre 20264 min de lecture Fonctionnalité audio bientôt disponible Actu Maroc Bilan 2026 de la DGSN : Un taux d’élucidation de 94,50 % il y a 11h|2 min de lecture International Corne de l’Afrique : La Somalie accuse des pays étrangers de chercher à affaiblir son armée il y a 1j|2 min de lecture Actu Maroc Hammouchi remet des Wissams Royaux aux cadres distingués de la DGSN il y a 2j|2 min de lecture Ad Ad Actu Maroc Refus d’obtempérer : Faut-il repenser nos méthodes d’intervention ?.
+- 09/12/2026|6 min de lecture Régions Coup de filet : un présumé baron de la cocaïne interpellé à Zaouia Sidi Ismail et Sebt Saiss 04/12/2026|1 min de lecture Actu Maroc Lutte contre la criminalité : le Maroc et la Russie s’apprêtent à signer un accord de coopération 01/12/2026|1 min de lecture Ad Newsletter Restez informé des dernières actualités et des articles exclusifs.
 
-## [Adresses privées, photos… Les données de &quot;dizaines de milliers de journalistes&quot; fuitent ...](https://www.midilibre.fr/2026/12/21/adresses-privees-photos-les-donnees-de-dizaines-de-milliers-de-journalistes-fuitent-apres-une-cyberattaque-contre-la-commission-de-la-carte-de-presse-13714452.php)  
-*Source : midilibre.fr | Publication : 2026-12-21*
+## [Cyberattaque: la Société canadienne du sang fait face à une faille de <b>cybersécurité</b>](https://www.noovo.info/nouvelles/societe/article/cyberattaque-la-societe-canadienne-du-sang-fait-face-a-une-faille-de-cybersecurite/)  
+*Source : noovo.info | Publication : 2026-12-22*
 
-- Adresses privées, photos… Les données de "dizaines de milliers de journalistes" fuitent après une cyberattaque contre la Commission de la carte de presse La Commission de la carte de presse a subi un vol massif de données, touchant des dizaines de milliers de journalistes, selon FrenchBreaches.
-- Un pirate, "hanot1", a diffusé 6,01 Go de données incluant 87 378 e-mails et 138 769 numéros de carte de presse.
-- Cette fuite expose les journalistes à des risques accrus de harcèlement.
-- Photos, identité, e-mail… La Commission de la carte de presse a été victime d’un vol de données touchant les informations "personnelles" de "dizaines de milliers de journalistes", a rapporté ce lundi 21 décembre 2026 le site spécialisé FrenchBreaches.
+- La Société canadienne du sang indique qu’elle fait face à une faille de cybersécurité, mais que ses centres de don restent ouverts.
+- Les services en ligne de l’organisme sont «temporairement indisponibles» depuis mardi après-midi.
+- Un message publié sur son site web souligne qu’elle a «pris des mesures» pour maîtriser ce problème de cybersécurité.
+- Le message précise que la Société canadienne du sang a identifié lundi des problèmes techniques liés à un accès non autorisé à son réseau.
 
-## [Piratage massif de la CCIJP : les données de dizaines de milliers de journalistes dans la nature](https://www.presse-citron.net/piratage-massif-de-la-ccijp-les-donnees-de-dizaines-de-milliers-de-journalistes-dans-la-nature/)  
-*Source : presse-citron.net | Publication : 2026-12-21*
+## [<b>Cybersécurité</b> : l'IA pourrait déclencher un nouveau cycle d'investissement majeur dès 2027](https://www.boursorama.com/bourse/actualites/cybersecurite-l-ia-pourrait-declencher-un-nouveau-cycle-d-investissement-majeur-des-2027-67c42cef65dd8d23b0bd02aef1970845)  
+*Source : boursorama.com | Publication : 2026-12-22*
 
-- Pas une semaine sans une cyberattaque d’ampleur.
-- Comme le signale French Breaches, la Commission de la carte d’identité des journalistes professionnels (CCIJP) aurait été piratée.
-- Un piratage massif revendiqué par un hacker qui se surnomme hanot1.
-- French Breaches assure avoir pu consulter les données concernées et vérifier leur exactitude.
+- (Zonebourse.com) - Alors que les progrès de l'intelligence artificielle nourrissent de nombreuses inquiétudes quant aux perspectives de croissance de l'industrie du logiciel, ils sembleraient au contraire ouvrir un âge d'or pour les spécialistes de la cybersécurité.
+- Dans une étude publiée ce mardi, le gestionnaire d'actifs Global X estime que l'industrie pourrait s'engager dès 2027 dans un vaste cycle de renouvellement des infrastructures de sécurité, appelé à s'étendre sur plusieurs années.
+- Il faut dire que l'intelligence artificielle contribue non seulement à l'industrialisation des cyberattaques, mais également à l'obsolescence prématurée des dispositifs de protection existants.
+- Près de 37 000 vulnérabilités logicielles ont été recensées au troisième trimestre, soit trois fois plus qu'un an auparavant, tandis que le nombre d'attaques par rançongiciel a bondi de 54% sur un an en novembre.
 
-## [Cyberattaques dopées à l'IA : l'urgence de la riposte - Libération](https://www.liberation.fr/idees-et-debats/editorial/cyberattaques-dopees-a-lia-lurgence-de-la-riposte-20261221_A4SVWLDP7FDTXCO2Z6TYKGVD2M/)  
-*Source : liberation.fr | Publication : 2026-12-21*
+## [Victime d'une cyberattaque, la Commission de la carte de presse reconnaît une fuite ... - LeMonde.fr](https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html)  
+*Source : lemonde.fr | Publication : 2026-12-22*
 
-- Ils vont plus vite, font plus fort, tout ça grâce… à l'intelligence artificielle.
-- En face, la cybersécurité ne progresse pas au même rythme.
-- Les.
+- JavaScript is disabled in your browser.
+- Please enable JavaScript to proceed.
+- A required part of this site couldn’t load.
+- This may be due to a browser extension, network issues, or browser settings.
 
-## [Cyberattaques : un premier pas indispensable et à la portée de tous pour s'en protéger](https://www.lesoir.be/789716/article/2026-12-21/cyberattaques-un-premier-pas-indispensable-et-la-portee-de-tous-pour-sen)  
-*Source : lesoir.be | Publication : 2026-12-21*
+## [<b>Cybersécurité</b> : L'IA pourrait déclencher un nouveau cycle d'investissement majeur dès 2027](https://www.tradingsat.com/actualites/informations-societes/cybersecurite-l-ia-pourrait-declencher-un-nouveau-cycle-d-investissement-majeur-des-2027-1176170.html)  
+*Source : tradingsat.com | Publication : 2026-12-22*
 
-- cybersécurité.
-- Dès qu'une mise à jour est publiée, les pirates ... Keanu Nys s'appuie sur des données du Centre pour la cybersécurité.
+- (Zonebourse.com) - Alors que les progrès de l'intelligence artificielle nourrissent de nombreuses inquiétudes quant aux perspectives de croissance de l'industrie du logiciel, ils sembleraient au contraire ouvrir un âge d'or pour les spécialistes de la cybersécurité.
+- Dans une étude publiée ce mardi, le gestionnaire d'actifs Global X estime que l'industrie pourrait s'engager dès 2027 dans un vaste cycle de renouvellement des infrastructures de sécurité, appelé à s'étendre sur plusieurs années.
+- Il faut dire que l'intelligence artificielle contribue non seulement à l'industrialisation des cyberattaques, mais également à l'obsolescence prématurée des dispositifs de protection existants.
+- Près de 37 000 vulnérabilités logicielles ont été recensées au troisième trimestre, soit trois fois plus qu'un an auparavant, tandis que le nombre d'attaques par rançongiciel a bondi de 54% sur un an en novembre.
+
+## [<b>Cybersécurité</b> : Guillaume Loiseau dévoile les précautions pour ne pas se faire hacker](https://www.dailymotion.com/video/xc7jlue)  
+*Source : dailymotion.com | Publication : 2026-12-22*
+
+- CNEWSCybersécurité : Guillaume Loiseau dévoile les précautions pour ne pas se faire hacker.
