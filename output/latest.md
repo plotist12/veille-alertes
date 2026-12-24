@@ -1,151 +1,146 @@
-# Résumés – 2026-12-23
+# Résumés – 2026-12-24
 
 
-## [Cyberincident chez Xacte: des médecins craignent pour les données de leurs patients](https://www.tvanouvelles.ca/2026/12/22/cyberincident-chez-xacte-des-medecins-craignent-pour-les-donnees-de-leurs-patients)  
-*Source : tvanouvelles.ca | Publication : 2026-12-23*
+## [Fuite de données de journalistes : un suspect arrêté pour la cyberattaque de la Commission ... - RTL](https://www.rtl.fr/actu/justice-faits-divers/fuite-de-donnees-de-journalistes-un-suspect-arrete-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-7900710453)  
+*Source : rtl.fr | Publication : 2026-12-23*
 
-- Depuis une semaine, la plateforme Xacte est paralysée par un incident de cybersécurité , une situation qui inquiète des médecins.
-- • À lire aussi.
+- - 02m03s 2 min de lecture Ne laissez pas Google décider de vos sources.
+- Ajouter RTL comme source préféréeBienvenue sur RTL Ne manquez rien de l'actualité en activant les notifications sur votre navigateur Cliquez sur “Autoriser” pour poursuivre votre navigation en recevant des notifications.
+- Vous recevrez ponctuellement sous forme de notifciation des actualités RTL.
+- Pour vous désabonner, modifier vos préférences, rendez-vous à tout moment dans le centre de notification de votre équipement.
 
-## [La Société canadienne du sang fait face à une faille de <b>cybersécurité</b> | L'actualité](https://lactualite.com/actualites/la-societe-canadienne-du-sang-fait-face-a-une-faille-de-cybersecurite/)  
-*Source : lactualite.com | Publication : 2026-12-23*
+## [DÉCRYPTAGE. Pourquoi autant de cyberattaques en ce moment ? &quot;On est entrés dans une ...](https://www.ladepeche.fr/2026/12/23/decryptage-pourquoi-autant-de-cyberattaques-en-ce-moment-on-est-entres-dans-une-nouvelle-ere-comment-lintelligence-artificielle-a-accelere-la-menace-13715949.php)  
+*Source : ladepeche.fr | Publication : 2026-12-23*
 
-- TORONTO — La Société canadienne du sang indique qu’elle fait face à une faille de cybersécurité, mais que ses centres de don restent ouverts.
-- Les services en ligne de l’organisme sont «temporairement indisponibles» depuis mardi après-midi.
-- Un message publié sur son site web souligne qu’elle a «pris des mesures» pour maîtriser ce problème de cybersécurité.
-- Le message précise que la Société canadienne du sang a identifié lundi des problèmes techniques liés à un accès non autorisé à son réseau.
+- DÉCRYPTAGE.
+- Pourquoi autant de cyberattaques en ce moment ?.
+- "On est entrés dans une nouvelle ère" Comment l'intelligence artificielle a accéléré la menace en France l'essentiel Entre fuites de données à répétition et alerte de la BCE, 2026 marque un tournant dans la menace cyber en France.
+- L'accès d'assaillants peu aguerris à l'IA offensive et le retard des défenses font craindre des impacts directs sur les paiements et la logistique.
 
-## [Cyberattaques : l'hygiène numérique, grande cause nationale - l'Opinion](https://www.lopinion.fr/economie/cyberattaques-lhygiene-numerique-grande-cause-nationale)  
-*Source : lopinion.fr | Publication : 2026-12-23*
+## [Cyberattaque chez Isautier : plusieurs gigaoctets de données dérobés, une enquête ouverte](https://www.zinfos974.com/cyberattaque-chez-isautier-plusieurs-gigaoctets-de-donnees-derobes-une-enquete-ouverte/)  
+*Source : zinfos974.com | Publication : 2026-12-23*
 
-- Cyberattaques : l’hygiène numérique, grande cause nationale Il y a six ans, la planète découvrait, sidérée, qu’elle pouvait être mise à l’arrêt en quelques semaines par le Covid.
-- Vivons-nous, en pire, les prémices d’une pandémie numérique ?.
-- De l’infiniment grand (Leclerc, Fnac, Ikea, Eurostar, banques, administrations, hôpitaux…) à l’infiniment petit (les particuliers), la liste des victimes de cyberattaques enfle à une vitesse vertigineuse.
-- En France, à l’étranger, le phénomène est général.
+- cybercriminalité a été saisi.
+- Après le dépôt d'une plainte auprès de la gendarmerie, l'Office anti- cybercriminalité.
 
-## [Cyberattaques : comment expliquer leur multiplication ? Les cibles ont-elles changé](https://www.youtube.com/watch?v=TNFwqNrBNKM)  
-*Source : youtube.com | Publication : 2026-12-22*
+## [Une partie du site d'Élections Canada hors ligne par prévention des cyberattaques - Le Devoir](https://www.ledevoir.com/economie/techno/1034657/partie-site-elections-canada-hors-ligne-prevention-cyberattaques)  
+*Source : ledevoir.com | Publication : 2026-12-23*
 
-- Terms Privacy More About Press Copyright Contact us Creators Advertise Developers Policy & Safety How YouTube works Test new features NFL Sunday Ticket.
+- Il ne sera pas possible de consulter la page Web qui présente les résultats des récentes élections partielles tenues au Canada pendant la période des Fêtes, puisqu’elle est fermée par « précaution » vu le risque accru de piratage informatique. «.
+- Par mesure de précaution face à la hausse des cybermenaces, l’application des résultats du soir de l’élection sera indisponible du 23 décembre 2026 au 4 janvier 2027 », lit-on dans le message qui s’affiche au lieu des résultats des partielles de décembre.
+- Il s’agit de la page qui compile les résultats de scrutins passés, directement accessible par la page d’accueil du site d’Élections Canada.
+- Le reste du site Web demeure en ligne.
 
-## [Christophe Axen, enquêteur cyber à la PJ : « L'ampleur des évolutions liées à l'IA est telle ...](https://www.lesoir.be/789932/article/2026-12-22/christophe-axen-enqueteur-cyber-la-pj-lampleur-des-evolutions-liees-lia-est)  
-*Source : lesoir.be | Publication : 2026-12-22*
+## [Cyberattaque : le site répertoire des drones en France visé, une enquête ouverte](https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-repertoire-des-drones-en-france-vise-une-enquete-ouverte-62525602-fed3-11f1-83ca-55352d6cd7ec)  
+*Source : ouest-france.fr | Publication : 2026-12-23*
 
-- Le chef de service de la Computer Crime Unit de Liège revient sur l'actualité brûlante en matière de cybercriminalité en levant un coin du voile.
+- Ce mercredi 23 décembre 2026, le parquet de Paris a confirmé auprès de l'Agence France-Presse (AFP) l'Unité nationale cyber (UNC) enquête sur une.
 
-## [On refait la séance : <b>Cybersécurité</b>, quelle est la valeur française la plus avancée ? - 22/12](https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-on-refait-la-seance-cybersecurite-quelle-est-la-valeur-francaise-la-plus-avancee-22-12_VN-202612220533.html)  
-*Source : bfmtv.com | Publication : 2026-12-22*
+## [Un suspect interpellé pour la cyberattaque visant la Commission de la carte de presse](https://www.liberation.fr/societe/un-suspect-interpelle-pour-la-cyberattaque-visant-la-commission-de-la-carte-de-presse-20261223_XIQPAQCUYZF7FJRRF64VDT3VJE/)  
+*Source : liberation.fr | Publication : 2026-12-23*
 
-- On refait la séance : Cybersécurité, quelle est la valeur française la plus avancée ?.
-- - 22/12 Ce mardi 22 décembre, Clémence de Rothiacob, gérante chez Richelieu, a débriefé la séance du jour, dans l'émission BFM Bourse présentée par Guillaume Sommerer.
-- BFM Bourse est à voir ou écouter du lundi au vendredi sur BFM Business.
-- | Durée : 11:13.
+- Quelque 35 000 journalistes en activité en sont détenteurs.
+- Pour aller plus loin : CybercriminalitéCybersécurité Données personnelles.
+- Dans la même.
 
-## [Maroc Telecom s'offre Dataprotect et accélère sa diversification dans la <b>cybersécurité</b>](https://fr.le360.ma/economie/maroc-telecom-soffre-dataprotect-et-accelere-sa-diversification-dans-la-cybersecurite_NJTX6UX3AVHCTFLCAIV5UEB7MA/)  
-*Source : fr.le360.ma | Publication : 2026-12-22*
+## [Cyberattaques : pourquoi la Banque centrale européenne conseille de garder de l'argent ...](https://www.europe1.fr/economie/cyberattaques-pourquoi-la-banque-centrale-europeenne-conseille-de-garder-de-largent-liquide-chez-soi-1262900)  
+*Source : europe1.fr | Publication : 2026-12-23*
 
-- Maroc Telecom accélère sa diversification au-delà de son métier historique.
-- Dans un communiqué, l’opérateur annonce avoir signé un contrat avec le fondateur, PDG et unique actionnaire de Dataprotect, société marocaine spécialisée dans la cybersécurité et les services informatiques, en vue d’en acquérir la totalité du capital.
-- L’opération prévoit une première prise de participation de 75% à sa réalisation, les 25% restants devant être acquis au cours des cinq années suivantes.
-- Le fondateur de Dataprotect continuera d’en assurer la direction après la réalisation de l’opération.
+- Face à la multiplication des cyberattaques, faut-il conserver des espèces à domicile comme le conseille la BCE ?.
+- Invité de «Pascal Praud et vous» sur Europe 1, ce mardi, l'expert en cybersécurité Laurent Maréchal explique pourquoi une attaque informatique pourrait temporairement empêcher les Français d'accéder à leur argent.
+- Et si une cyberattaque empêchait les Français de retirer de l'argent ou de payer leurs achats ?.
+- C'est l'un des scénarios évoqués par Laurent Maréchal, expert en cybersécurité, ce mardi sur Europe 1.
 
-## [Cyberattaques : «Face à l'IA, il faut s'inquiéter, mais pas paniquer - Libération](https://www.liberation.fr/economie/economie-numerique/cyberattaques-face-a-lia-il-faut-sinquieter-mais-pas-paniquer-20261222_WGLQ2O343JALLOBHSGVZDJ4ELM/)  
-*Source : liberation.fr | Publication : 2026-12-22*
+## [<b>Cybersécurité</b> : Kaspersky identifie 7 grandes menaces à surveiller en 2027 - Algerie360](https://www.algerie360.com/cybersecurite-kaspersky-identifie-7-grandes-menaces-a-surveiller-en-2027/)  
+*Source : algerie360.com | Publication : 2026-12-23*
 
-- Intelligence artificielle (IA) Cybersécurité.
-- Dans la même rubrique.
-- L'IA fait-elle buguer la cybersécurité ?.
-- Abonnés · En haut de la pile.
+- Cybersécurité : Kaspersky identifie 7 grandes menaces à surveiller en 2027 Attaques pilotées par des agents autonomes, multiplication du code généré par l’intelligence artificielle et remise en question des programmes de bug bounty : Kaspersky dévoile les principales tendances qui devraient façonner le paysage de la cybersécurité en 2027.
+- L’entreprise alerte également sur les risques liés à l’utilisation croissante de l’IA dans les organisations et présente ses recommandations pour mieux s’en protéger.
+- L’intelligence artificielle s’impose désormais comme un nouvel enjeu majeur de la cybersécurité.
+- Si elle offre de nouvelles possibilités aux entreprises, elle constitue également un outil de plus en plus exploité par les cybercriminels.
 
-## [La Société canadienne du sang fait face à une faille de <b>cybersécurité</b> - Le Devoir](https://www.ledevoir.com/actualites/1034450/societe-canadienne-sang-fait-face-faille-cybersecurite)  
-*Source : ledevoir.com | Publication : 2026-12-22*
+## [Avant les Fêtes, la Suisse se place en alerte maximale face aux cyberattaques - Le Temps](https://www.letemps.ch/cyber/cybersecurite/avant-les-fetes-redoutant-le-pire-la-suisse-se-place-en-alerte-maximale-face-aux-cyberattaques)  
+*Source : letemps.ch | Publication : 2026-12-23*
 
-- La Société canadienne du sang indique qu’elle fait face à une faille de cybersécurité, mais que ses centres de don restent ouverts.
-- Les services en ligne de l’organisme sont « temporairement indisponibles » depuis mardi après-midi.
-- Un message publié sur son site web souligne qu’elle a « pris des mesures » pour maîtriser ce problème de cybersécurité.
-- Le message précise que la Société canadienne du sang a identifié lundi des problèmes techniques liés à un accès non autorisé à son réseau.
+- Visilab, la Vaudoise Assurances, Interhome, Ikea Suisse, Rolex, Transa, Digitec Galaxus, Axpo, les Transports publics lausannois, Swica, Feldschlösschen, Nestlé, La Mobilière, Bedag, les Chemins de fer rhétiques, Läderach ou encore Abacus… Il ne se passe plus un jour, voire une heure, sans qu’une annonce de cyberattaque réussie soit communiquée.
+- Et le pire est sans doute à venir: profitant des Fêtes et des congés de spécialistes en cybersécurité, les hackers pourraient intensifier leurs attaques.
+- Dotés d’outils d’intelligence artificielle (IA) extrêmement puissants, capables de pénétrer automatiquement les meilleures défenses, les pirates feront des ravages.
+- En face, les défenses se préparent.
 
-## [Faille de <b>cybersécurité</b> à la Société canadienne du sang - Les Affaires](https://www.lesaffaires.com/secteurs/techno-et-ia/faille-de-cybersecurite-a-la-societe-canadienne-du-sang/)  
-*Source : lesaffaires.com | Publication : 2026-12-22*
+## [<b>Cybersécurité</b>: partenariat entre BAM et l'Administration de la Défense nationale](https://www.challenge.ma/cybersecurite-partenariat-entre-bam-et-ladministration-de-la-defense-nationale-328530/)  
+*Source : challenge.ma | Publication : 2026-12-23*
 
-- Faille de cybersÃ©curitÃ© Ã la SociÃ©tÃ© canadienne du sang La Presse Canadienne|PubliÃ© Ã 14h57 | Mis Ã jour il y a 1 minuteUne collecte de sang dans un centre commercial Ã Calgary, en Alberta, le vendredi 27 mars 2020.
-- (Photo: Jeff McIntosh / La Presse Canadienne) Toronto â La SociÃ©tÃ© canadienne du sang indique qu’elle fait face Ã une faille de cybersÃ©curitÃ©, mais que ses centres de don restent ouverts.
-- Les services en ligne de l’organisme sont Â«temporairement indisponiblesÂ» depuis mardi aprÃ¨s-midi.
-- Un message publiÃ© sur son site web souligne qu’elle a Â«pris des mesuresÂ» pour maÃ®triser ce problÃ¨me de cybersÃ©curitÃ©.
+- Le ministre délégué chargé de l’Administration de la Défense nationale, Abdeltif Loudyi, et le Wali de Bank Al-Maghrib (BAM), Abdellatif Jouahri, ont signé, mercredi 23 décembre à Rabat, une convention de partenariat portant sur le domaine de la cybersécurité, en présence du Général de Brigade Abdellah Boutrig, Directeur Général de la sécurité des systèmes d’information (DGSSI).
+- Cette convention, qui intervient conformément aux hautes instructions royales, vise le renforcement de la cyber résilience du secteur bancaire national à travers la formalisation de l’échange d’informations portant sur les cybermenaces susceptibles de l’impacter, la coordination des mesures correctives et préventives ainsi que le renforcement des capacités des acteurs de ce secteur, indique un communiqué conjoint.
+- Lire aussi | Cybersécurité: Maroc Telecom rachète Dataprotect Les deux partenaires coordonneront aussi leurs initiatives portant sur l’organisation de formations spécialisées, la sensibilisation et la diffusion des bonnes pratiques de cybersécurité destinées aussi bien aux établissements de crédit qu’à leur clientèle, fait savoir le communiqué.
+- Cette convention pourrait également servir pour la réalisation des études sectorielles portant notamment sur l’évaluation de la cybersécurité dans le secteur bancaire ainsi que l’analyse des cyber risques affectant ce secteur, souligne la même source.
 
-## [<b>Cybersécurité</b> : Maroc Telecom signe un accord pour acquérir 100% de Dataprotect](https://snrtnews.com/fr/article/cybersecurite-maroc-telecom-signe-un-accord-pour-acquerir-100-de-dataprotect-164624)  
-*Source : snrtnews.com | Publication : 2026-12-22*
+## [Cyberattaques contre la presse : des abonnés aux journalistes, des données sensibles ...](https://www.usine-digitale.fr/cybersecurite/cyberattaques-contre-la-presse-des-abonnes-aux-journalistes-des-donnees-sensibles-dans-la-nature.DTMHO4XGTJGN3O5FC3F7CMMVWU.html)  
+*Source : usine-digitale.fr | Publication : 2026-12-23*
 
-- L'opération se déroulera en deux phases : Maroc Telecom prendra le contrôle de 75% du capital social dès la finalisation de la transaction, puis acquerra les 25% restants au cours des cinq années suivantes.
-- À l'issue de l'opération, l'actuel fondateur et PDG conservera la direction de l'entreprise.
-- Selon le communiqué de l'opérateur publié ce mardi 22 décembre, cette acquisition constitue une étape structurante dans sa stratégie de transformation vers un modèle de « TechCo », au-delà de son activité historique dans les télécommunications.
-- Elle vise à renforcer son positionnement dans la confiance numérique et la protection de l’écosystème digital marocain.
+- cybersécurité.
+- A cette liste s'ajoute la Commission de la carte d'identité des journalistes professionnels (CCIJP), l'organisme chargé d'attribuer.
 
-## [Au Japon, Rakuten en pleine crise après une gigantesque fuite de données](https://www.courrierinternational.com/article/economie-au-japon-rakuten-en-pleine-crise-apres-une-gigantesque-fuite-de-donnees_297279)  
-*Source : courrierinternational.com | Publication : 2026-12-22*
+## [La NMFTA met en garde les flottes contre les risques de <b>cybersécurité</b> dans les ateliers d'entretien](https://www.transportroutier.ca/nouvelles/la-nmfta-met-en-garde-les-flottes-contre-les-risques-de-cybersecurite-dans-les-ateliers-dentretien/)  
+*Source : transportroutier.ca | Publication : 2026-12-23*
 
-- JavaScript is disabled in your browser.
-- Please enable JavaScript to proceed.
-- A required part of this site couldn’t load.
-- This may be due to a browser extension, network issues, or browser settings.
+- La NMFTA mène depuis près de 15 ans des recherches en cybersécurité propres aux camions de classe 8 et aux véhicules lourds.
+- Cinq menaces pour les.
 
-## [<b>Cybersécurité</b> : Maroc Telecom s'offre Dataprotect - Boursenews.ma](https://boursenews.ma/article/marches/cybersecurite-maroc-telecom-dataprotect)  
-*Source : boursenews.ma | Publication : 2026-12-22*
+## [Face aux <b>cybermenaces</b>, Genève suspend des services en ligne durant les fêtes - L'Agefi](https://agefi.com/actualites/politique/face-aux-cybermenaces-geneve-suspend-des-services-en-ligne-durant-les-fetes)  
+*Source : agefi.com | Publication : 2026-12-23*
 
-- Maroc Telecom a annoncé, mardi 22 décembre, la signature d’un accord portant sur l’acquisition de 100% du capital de Dataprotect.
-- La société marocaine de cybersécurité table sur un chiffre d’affaires de 340 MDH en 2026, assorti d’une marge d’EBITDA de près de 25%.
-- L’opération sera réalisée en deux temps.
-- Maroc Telecom acquerra dans un premier temps 75% du capital de Dataprotect auprès de son fondateur, PDG et actionnaire unique, avant de racheter les 25% restants au cours des cinq années suivantes.
+- Le canton désactive plusieurs sites et applications jusqu'au 4 janvier et renforce ses équipes de cybersécurité pour assurer une surveillance.
 
-## [&quot;Tout-numérique&quot; : à quel point sommes-nous vulnérables face aux cyberattaques](https://www.france24.com/fr/éco-tech/20261222-tout-numérique-à-quel-point-sommes-nous-vulnérables-face-aux-cyberattaques)  
-*Source : france24.com | Publication : 2026-12-22*
+## [<b>Cybersécurité</b> pour les PME et TPE : quelques secondes suffisent pour vider votre compte](https://www.clubic.com/actualite-643423-cybersecurite-pour-les-pme-et-tpe-quelques-secondes-suffisent-pour-vider-les-comptes-d-une-entreprise.html)  
+*Source : clubic.com | Publication : 2026-12-23*
 
-- "Tout-numérique" : à quel point sommes-nous vulnérables face aux cyberattaques ?.
-- La Banque centrale européenne a recommandé aux résidents européens de garder une petite somme d'argent liquide chez eux, en réaction aux multiples cyberattaques ayant notamment touché le secteur financier ces derniers mois.
-- Si aucun secteur économique ne semble épargné, tous les acteurs ne sont pas tous aussi impréparés face à cette menace.
-- Publié le : Approvisionnement de grandes surfaces à l’arrêt, sites d'e-commerce en maintenance, banques ciblées par des vols de données… Depuis plusieurs mois – et de façon accélérée ces derniers jours –, les cyberattaques se sont multipliées partout dans le monde, avec des conséquences de plus en plus concrètes sur le quotidien.
+- Gagner de l’argent, c’est bien.
+- Éviter qu’il ne finisse dans les poches des cybercriminels, c’est quand même mieux !.
+- Selon le rapport Hiscox 2026, les cyberattaques coûtent en moyenne plus de 52 000 dollars par an aux entreprises.
+- Entre pertes financières, activité paralysée et confiance des clients ébranlée, la facture peut vite tourner au cauchemar.
 
-## [DGSN : narcotrafic, <b>cybercriminalité</b> et terrorisme au cœur du bilan 2026 - L'Opinion](https://lopinion.ma/fr/actu-maroc/dgsn--narcotrafic-cybercriminalite-et-terrorisme-au-cur-du-bilan-2026_a98608?articleId=2f2a1cf7-599d-491b-9603-d52be0c093b6)  
-*Source : lopinion.ma | Publication : 2026-12-22*
+## [Le Portugal en état d'alerte face à l'accélération des cyberattaques - Boursier.com](https://www.boursier.com/actualites/economie/le-portugal-en-etat-d-alerte-face-a-l-acceleration-des-cyberattaques-55732.html)  
+*Source : boursier.com | Publication : 2026-12-23*
 
-- Actu Maroc DGSN : narcotrafic, cybercriminalité et terrorisme au cœur du bilan 2026 La DGSN a enregistré en 2026 un total de 110.350 affaires de trafic de stupéfiants, ayant conduit à l’interpellation de 136.268 suspects.
-- Son bilan fait également état de 17.835 affaires de cybercriminalité et de sept personnes déférées devant la justice pour des faits liés au terrorisme.
-- Par Mariem LEMRAJNI mardi 22 décembre 20264 min de lecture Fonctionnalité audio bientôt disponible Actu Maroc Bilan 2026 de la DGSN : Un taux d’élucidation de 94,50 % il y a 11h|2 min de lecture International Corne de l’Afrique : La Somalie accuse des pays étrangers de chercher à affaiblir son armée il y a 1j|2 min de lecture Actu Maroc Hammouchi remet des Wissams Royaux aux cadres distingués de la DGSN il y a 2j|2 min de lecture Ad Ad Actu Maroc Refus d’obtempérer : Faut-il repenser nos méthodes d’intervention ?.
-- 09/12/2026|6 min de lecture Régions Coup de filet : un présumé baron de la cocaïne interpellé à Zaouia Sidi Ismail et Sebt Saiss 04/12/2026|1 min de lecture Actu Maroc Lutte contre la criminalité : le Maroc et la Russie s’apprêtent à signer un accord de coopération 01/12/2026|1 min de lecture Ad Newsletter Restez informé des dernières actualités et des articles exclusifs.
+- Le gouvernement portugais renforce son dispositif de cybersécurité face à l'accélération des attaques informatiques, favorisée par les outils d'IA.
 
-## [Cyberattaque: la Société canadienne du sang fait face à une faille de <b>cybersécurité</b>](https://www.noovo.info/nouvelles/societe/article/cyberattaque-la-societe-canadienne-du-sang-fait-face-a-une-faille-de-cybersecurite/)  
-*Source : noovo.info | Publication : 2026-12-22*
+## [Piratage d'Adecco : des hackers menacent de publier des données - FrenchBreaches](https://frenchbreaches.com/alertes/adecco-group-piratage-cyberattaque-ransomware-fuite-donnees-france-belgique-my05oszw4ls1so96rh)  
+*Source : frenchbreaches.com | Publication : 2026-12-23*
 
-- La Société canadienne du sang indique qu’elle fait face à une faille de cybersécurité, mais que ses centres de don restent ouverts.
-- Les services en ligne de l’organisme sont «temporairement indisponibles» depuis mardi après-midi.
-- Un message publié sur son site web souligne qu’elle a «pris des mesures» pour maîtriser ce problème de cybersécurité.
-- Le message précise que la Société canadienne du sang a identifié lundi des problèmes techniques liés à un accès non autorisé à son réseau.
+- L’essentiel Organisation - Adecco Group AG - Date de l’incident - 23/12/2026 - Statut - Revendication crédible, non confirmée - Secteur - Commerce - Cyberattaque : des hackers menacent de dévoiler les données internes du géant mondial de l'intérim Adecco Mise à jour du 23 décembre 2026 : Interrogé par l'agence de presse suisse AWP, un porte-parole d'Adecco confirme que le groupe enquête sur un potentiel incident de cybersécurité.
+- Aucune perturbation de ses activités n'a été constatée à ce stade.
+- Le vol de données et un éventuel lien avec les incidents révélés en France et en Belgique restent à confirmer.
+- Le groupe suisse Adecco, l'un des leaders mondiaux du recrutement et du travail temporaire, fait l'objet d'une revendication de piratage informatique ce mercredi 23 décembre 2026.
 
-## [<b>Cybersécurité</b> : l'IA pourrait déclencher un nouveau cycle d'investissement majeur dès 2027](https://www.boursorama.com/bourse/actualites/cybersecurite-l-ia-pourrait-declencher-un-nouveau-cycle-d-investissement-majeur-des-2027-67c42cef65dd8d23b0bd02aef1970845)  
-*Source : boursorama.com | Publication : 2026-12-22*
+## [Cyberattaque contre la Commission de la carte de presse : un suspect interpellé à Tours](https://www.leparisien.fr/faits-divers/cyberattaque-contre-la-commission-de-la-carte-de-presse-un-suspect-interpelle-a-tours-23-12-2026-W5NOZXNMGZERJIGJ2FLAOY32KA.php)  
+*Source : leparisien.fr | Publication : 2026-12-23*
 
-- (Zonebourse.com) - Alors que les progrès de l'intelligence artificielle nourrissent de nombreuses inquiétudes quant aux perspectives de croissance de l'industrie du logiciel, ils sembleraient au contraire ouvrir un âge d'or pour les spécialistes de la cybersécurité.
-- Dans une étude publiée ce mardi, le gestionnaire d'actifs Global X estime que l'industrie pourrait s'engager dès 2027 dans un vaste cycle de renouvellement des infrastructures de sécurité, appelé à s'étendre sur plusieurs années.
-- Il faut dire que l'intelligence artificielle contribue non seulement à l'industrialisation des cyberattaques, mais également à l'obsolescence prématurée des dispositifs de protection existants.
-- Près de 37 000 vulnérabilités logicielles ont été recensées au troisième trimestre, soit trois fois plus qu'un an auparavant, tandis que le nombre d'attaques par rançongiciel a bondi de 54% sur un an en novembre.
+- cybercriminalité (BL2C).
+- À voir aussi.
+- Vidéo.
+- Nouvelles séries, interviews exclusives, enquêtes... Retrouvez toutes nos vidéos au sein de notre.
 
-## [Victime d'une cyberattaque, la Commission de la carte de presse reconnaît une fuite ... - LeMonde.fr](https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html)  
-*Source : lemonde.fr | Publication : 2026-12-22*
+## [<b>Cybersécurité</b>, défense, métaux stratégiques… 6 grandes tendances à suivre en Bourse en ...](https://bourse.lefigaro.fr/fonds/cybersecurite-defense-metaux-strategiques-6-grandes-tendances-a-suivre-en-bourse-en-2027-et-les-etf-pour-en-profiter-20261223)  
+*Source : bourse.lefigaro.fr | Publication : 2026-12-23*
 
-- JavaScript is disabled in your browser.
-- Please enable JavaScript to proceed.
-- A required part of this site couldn’t load.
-- This may be due to a browser extension, network issues, or browser settings.
+- Cybersécurité, défense, métaux stratégiques… 6 grandes tendances à suivre en Bourse en 2027 et les ETF pour en profiter Voici six grandes thématiques à suivre en 2027, identifiées à partir des perspectives des grands établissements financiers, et les ETF pour s’y exposer.
+- Passer la publicitéL’intelligence artificielle (IA) ne cesse de faire parler d’elle.
+- Dans le même temps, les besoins en électricité et en infrastructures pour accompagner la transition énergétique et alimenter les nombreux centres de données font émerger de nouveaux relais de croissance en Bourse.
+- En 2027, six grandes tendances pourraient offrir des opportunités aux investisseurs particuliers.
 
-## [<b>Cybersécurité</b> : L'IA pourrait déclencher un nouveau cycle d'investissement majeur dès 2027](https://www.tradingsat.com/actualites/informations-societes/cybersecurite-l-ia-pourrait-declencher-un-nouveau-cycle-d-investissement-majeur-des-2027-1176170.html)  
-*Source : tradingsat.com | Publication : 2026-12-22*
+## [OpenAI lance une nouvelle IA qui traque les failles de sécurité : voici ce que GPT-6.2 Cyber ...](https://www.lesnumeriques.com/intelligence-artificielle/openai-lance-une-nouvelle-ia-qui-traque-les-failles-de-securite-voici-ce-que-gpt-6-2-cyber-a-deja-decouvert-n269974.html)  
+*Source : lesnumeriques.com | Publication : 2026-12-23*
 
-- (Zonebourse.com) - Alors que les progrès de l'intelligence artificielle nourrissent de nombreuses inquiétudes quant aux perspectives de croissance de l'industrie du logiciel, ils sembleraient au contraire ouvrir un âge d'or pour les spécialistes de la cybersécurité.
-- Dans une étude publiée ce mardi, le gestionnaire d'actifs Global X estime que l'industrie pourrait s'engager dès 2027 dans un vaste cycle de renouvellement des infrastructures de sécurité, appelé à s'étendre sur plusieurs années.
-- Il faut dire que l'intelligence artificielle contribue non seulement à l'industrialisation des cyberattaques, mais également à l'obsolescence prématurée des dispositifs de protection existants.
-- Près de 37 000 vulnérabilités logicielles ont été recensées au troisième trimestre, soit trois fois plus qu'un an auparavant, tandis que le nombre d'attaques par rançongiciel a bondi de 54% sur un an en novembre.
+- OpenAI lance une nouvelle IA qui traque les failles de sécurité : voici ce que GPT-6.2 Cyber a déjà découvert OpenAI a dévoilé GPT-6.2 Cyber, son nouvel outil d’IA dédié à la cybersécurité.
+- Presque autonome, il a déjà débusqué des failles critiques sur de nombreux appareils.
+- Présenté en début de semaine par OpenAI, GPT-6.2 Cyber est un nouveau modèle d’IA entièrement dédié à la cybersécurité.
+- Repérer des failles, écrire des correctifs et vérifier leur efficacité se fait désormais avec très peu d’intervention humaine.
 
-## [<b>Cybersécurité</b> : Guillaume Loiseau dévoile les précautions pour ne pas se faire hacker](https://www.dailymotion.com/video/xc7jlue)  
-*Source : dailymotion.com | Publication : 2026-12-22*
+## [Bank Al-Maghrib et l'Administration de la Défense nationale s'allient pour renforcer la ... - Le Matin](https://lematin.ma/nation/bam-et-la-defense-coordonnent-la-reponse-des-banques-aux-cybermenaces/382701)  
+*Source : lematin.ma | Publication : 2026-12-23*
 
-- CNEWSCybersécurité : Guillaume Loiseau dévoile les précautions pour ne pas se faire hacker.
+- Conformément aux Hautes Instructions Royales, M. Abdeltif Loudyi, Ministre délégué auprès de la Cheffe du gouvernement, chargé de l'Administration de la Défense Nationale et M. Abdellatif Jouahri, Wali de Bank Al-Maghrib ont procédé, mercredi à Rabat, à la signature d’une convention de partenariat portant sur le domaine de la cybersécurité, et ce, en présence du Général de Brigade M. Abdellah Boutrig, Directeur Général de la Direction Générale de la Sécurité des Systèmes d’Information (DGSSI).
+- Cette convention vise le renforcement de la cyber résilience du secteur bancaire national à travers la formalisation de l’échange d’informations portant sur les cybermenaces susceptibles de l’impacter, la coordination des mesures correctives et préventives ainsi que le renforcement des capacités des acteurs de ce secteur, indique un communiqué conjoint.
+- Les deux partenaires coordonneront aussi leurs initiatives portant sur l'organisation de formations spécialisées, la sensibilisation et la diffusion des bonnes pratiques de cybersécurité destinées aussi bien aux établissements de crédit qu’à leur clientèle, fait savoir le communiqué.
+- Cette convention pourrait également servir pour la réalisation des études sectorielles portant notamment sur l'évaluation de la cybersécurité dans le secteur bancaire ainsi que l'analyse des cyber risques affectant ce secteur, souligne la même source.
