@@ -1,146 +1,156 @@
-# Résumés – 2026-12-24
+# Résumés – 2026-12-25
 
 
-## [Fuite de données de journalistes : un suspect arrêté pour la cyberattaque de la Commission ... - RTL](https://www.rtl.fr/actu/justice-faits-divers/fuite-de-donnees-de-journalistes-un-suspect-arrete-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-7900710453)  
-*Source : rtl.fr | Publication : 2026-12-23*
+## [La demande d'argent comptant est supérieure à la normale, selon la Banque du Canada](https://ici.radio-canada.ca/article/info/2309475/argent-comptant-cybersecurite)  
+*Source : ici.radio-canada.ca | Publication : 2026-12-25*
 
-- - 02m03s 2 min de lecture Ne laissez pas Google décider de vos sources.
-- Ajouter RTL comme source préféréeBienvenue sur RTL Ne manquez rien de l'actualité en activant les notifications sur votre navigateur Cliquez sur “Autoriser” pour poursuivre votre navigation en recevant des notifications.
-- Vous recevrez ponctuellement sous forme de notifciation des actualités RTL.
-- Pour vous désabonner, modifier vos préférences, rendez-vous à tout moment dans le centre de notification de votre équipement.
+- La demande d’argent comptant est supérieure à la normale, selon la Banque du Canada Les Canadiens ont écouté le gouvernement fédéral, qui a recommandé aux Canadiens de garder sur eux des « petites coupures » d’argent liquide en cas de panne potentielle provoquée par une cyberattaque.
+- (Photo d'archives) Photo : Getty Images / David Ryder La Presse canadienne - La Banque du Canada affirme qu’il y a suffisamment d’argent comptant pour tout le monde, alors que les établissements financiers s’efforcent de se réapprovisionner pour répondre à la demande.
+- Le gouvernement fédéral a encouragé les Canadiens à conserver une petite somme d’argent comptant à portée de main face à la vague de cyberattaques observée ces dernières semaines.
+- Certains consommateurs ont signalé que les banques avaient imposé des limites aux montants qu’ils pouvaient retirer, en raison d’une demande plus forte que d’habitude.
 
-## [DÉCRYPTAGE. Pourquoi autant de cyberattaques en ce moment ? &quot;On est entrés dans une ...](https://www.ladepeche.fr/2026/12/23/decryptage-pourquoi-autant-de-cyberattaques-en-ce-moment-on-est-entres-dans-une-nouvelle-ere-comment-lintelligence-artificielle-a-accelere-la-menace-13715949.php)  
-*Source : ladepeche.fr | Publication : 2026-12-23*
+## [Piratage de la Commission de la carte de presse : un suspect de 19 ans jugé en février, près ...](https://www.nicematin.com/societe/piratage-de-la-commission-de-la-carte-de-presse-un-suspect-de-19-ans-juge-en-fevrier-pres-de-157-000-personnes-concernees-10780293)  
+*Source : nicematin.com | Publication : 2026-12-25*
 
-- DÉCRYPTAGE.
-- Pourquoi autant de cyberattaques en ce moment ?.
-- "On est entrés dans une nouvelle ère" Comment l'intelligence artificielle a accéléré la menace en France l'essentiel Entre fuites de données à répétition et alerte de la BCE, 2026 marque un tournant dans la menace cyber en France.
-- L'accès d'assaillants peu aguerris à l'IA offensive et le retard des défenses font craindre des impacts directs sur les paiements et la logistique.
+- Piratage de la Commission de la carte de presse : un suspect de 19 ans jugé en février, près de 157.000 personnes concernées Interpellé mardi à Tours, un hacker présumé a été déféré ce jeudi 24 décembre 2026, a annoncé la procureure de Paris.
+- Il est soupçonné d’avoir mis en ligne des données personnelles de journalistes.
+- Un suspect de 19 ans sera jugé le 11 février par le tribunal correctionnel de Paris pour la cyberattaque visant la Commission de la carte d’identité des journalistes professionnels (CCIJP).
+- Près de 157.000 personnes sont concernées, a annoncé la procureure de Paris, Laure Beccuau.
 
-## [Cyberattaque chez Isautier : plusieurs gigaoctets de données dérobés, une enquête ouverte](https://www.zinfos974.com/cyberattaque-chez-isautier-plusieurs-gigaoctets-de-donnees-derobes-une-enquete-ouverte/)  
-*Source : zinfos974.com | Publication : 2026-12-23*
+## [L'accès au système de télépaiement des contraventions suspendu après une suspicion de ... - BFM](https://www.bfmtv.com/tech/cybersecurite/l-acces-au-systeme-de-telepaiement-des-contraventions-suspendu-apres-une-suspicion-de-cyberattaque_AV-202612240551.html)  
+*Source : bfmtv.com | Publication : 2026-12-24*
 
-- cybercriminalité a été saisi.
-- Après le dépôt d'une plainte auprès de la gendarmerie, l'Office anti- cybercriminalité.
+- L'accès au système de télépaiement des contraventions suspendu après une suspicion de cyberattaque Une nouvelle attaque informatique?.
+- Après le piratage d'un système de message du ministère de l'Intérieur, le service de télépaiement des contraventions (Antai) a été momentanément suspendu, à la suite d'une suspicion de cyberattaque, a appris jeudi 24 décembre l'AFP auprès du ministère de l'Intérieur.
+- "Aucune donnée personnelle n'est concernée" Selon Beauvau, rien ne permet à ce stade d'affirmer que l'Antai a été victime d'un "accès non autorisé à son système d'information", et "aucune donnée personnelle n'est concernée".
+- Pour autant, "à titre conservatoire", le site "a été suspendu".
 
-## [Une partie du site d'Élections Canada hors ligne par prévention des cyberattaques - Le Devoir](https://www.ledevoir.com/economie/techno/1034657/partie-site-elections-canada-hors-ligne-prevention-cyberattaques)  
-*Source : ledevoir.com | Publication : 2026-12-23*
+## [Une cyberattaque frappe le ministère de l'Intérieur la veille de Noël, que s'est-il passé ?](https://www.01net.com/actualites/une-cyberattaque-frappe-le-ministere-de-linterieur-la-veille-de-noel-que-sest-il-passe.html)  
+*Source : 01net.com | Publication : 2026-12-24*
 
-- Il ne sera pas possible de consulter la page Web qui présente les résultats des récentes élections partielles tenues au Canada pendant la période des Fêtes, puisqu’elle est fermée par « précaution » vu le risque accru de piratage informatique. «.
-- Par mesure de précaution face à la hausse des cybermenaces, l’application des résultats du soir de l’élection sera indisponible du 23 décembre 2026 au 4 janvier 2027 », lit-on dans le message qui s’affiche au lieu des résultats des partielles de décembre.
-- Il s’agit de la page qui compile les résultats de scrutins passés, directement accessible par la page d’accueil du site d’Élections Canada.
-- Le reste du site Web demeure en ligne.
+- L’année 2026 aura été marquée par d’importantes cyberattaques en France.
+- Et visiblement, les pirates n’ont pas l’intention de prendre de vacances, même pendant les fêtes de fin d’année.
+- En effet, ce 24 décembre 2026, le ministère de l’Intérieur a reçu un bien mauvais cadeau : des connexions suspectes malveillantes ont été détectées sur son système de gestion des téléphones mobiles professionnels de ses agents.
+- Une enquête a été ouverte, mais il reste à établir l’ampleur de l’intrusion.
 
-## [Cyberattaque : le site répertoire des drones en France visé, une enquête ouverte](https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-repertoire-des-drones-en-france-vise-une-enquete-ouverte-62525602-fed3-11f1-83ca-55352d6cd7ec)  
-*Source : ouest-france.fr | Publication : 2026-12-23*
+## [Renforcement de la <b>cybersécurité</b> bancaire - L'Economiste](https://www.leconomiste.com/renforcement-de-la-cybersecurite-bancaire/)  
+*Source : leconomiste.com | Publication : 2026-12-24*
 
-- Ce mercredi 23 décembre 2026, le parquet de Paris a confirmé auprès de l'Agence France-Presse (AFP) l'Unité nationale cyber (UNC) enquête sur une.
+- Renforcement de la cybersécurité bancaire.
+- Par Fatim-Zahra TOHRY | Edition N°:7408 Le 27/12/2026.
+- La suite de cet article uniquement avec.
+- Dèjà.
 
-## [Un suspect interpellé pour la cyberattaque visant la Commission de la carte de presse](https://www.liberation.fr/societe/un-suspect-interpelle-pour-la-cyberattaque-visant-la-commission-de-la-carte-de-presse-20261223_XIQPAQCUYZF7FJRRF64VDT3VJE/)  
-*Source : liberation.fr | Publication : 2026-12-23*
+## [<b>Cybercriminalité</b> au Sénégal, la menace passe par le téléphone plus que par les faux sites](https://www.seneplus.com/article/cybercriminalite-au-senegal-la-menace-passe-par-le-telephone-plus-que-par-les-faux-sites)  
+*Source : seneplus.com | Publication : 2026-12-24*
 
-- Quelque 35 000 journalistes en activité en sont détenteurs.
-- Pour aller plus loin : CybercriminalitéCybersécurité Données personnelles.
-- Dans la même.
+- (SenePlus) - Parmi les 393 366 sites frauduleux recensés dans une liste publique, aucun n'usurpe le nom d'Orange Money ou de Wave.
+- C'est l'un des résultats d'une étude publiée le 24 décembre 2026 par RayonGo, une entreprise française installée à Annecy, qui édite Parafuite, un service gratuit de vérification des messages suspects.
+- Elle a examiné la liste arrêtée au 19 décembre et conclut que l'extension sénégalaise « .sn » paraît bien plus touchée qu'elle ne l'est réellement.
+- La liste contient 822 adresses en « .sn ».
 
-## [Cyberattaques : pourquoi la Banque centrale européenne conseille de garder de l'argent ...](https://www.europe1.fr/economie/cyberattaques-pourquoi-la-banque-centrale-europeenne-conseille-de-garder-de-largent-liquide-chez-soi-1262900)  
-*Source : europe1.fr | Publication : 2026-12-23*
+## [Cyberattaques / Banques : Bruno Le Maire fait peur aux Français - Le Revenu](https://www.lerevenu.com/actualite-economique/france/cyberattaques-banques-bruno-le-maire-fait-peur-aux-francais/)  
+*Source : lerevenu.com | Publication : 2026-12-24*
 
-- Face à la multiplication des cyberattaques, faut-il conserver des espèces à domicile comme le conseille la BCE ?.
-- Invité de «Pascal Praud et vous» sur Europe 1, ce mardi, l'expert en cybersécurité Laurent Maréchal explique pourquoi une attaque informatique pourrait temporairement empêcher les Français d'accéder à leur argent.
-- Et si une cyberattaque empêchait les Français de retirer de l'argent ou de payer leurs achats ?.
-- C'est l'un des scénarios évoqués par Laurent Maréchal, expert en cybersécurité, ce mardi sur Europe 1.
+- Les comptes bancaires des particuliers pourraient devenir la prochaine cible majeure des cybercriminels.
+- C’est l’avertissement lancé par Bruno Le Maire, ancien ministre de l’Économie et des Finances, lors de son intervention sur LCI le 22 décembre. «.
+- Ce n’est pas que ça peut se produire, c’est que ça se produira pour les particuliers dans les mois qui viennent, pas dans les années qui viennent », a-t-il prévenu.
+- Il a notamment évoqué le scénario d’un client découvrant un débit frauduleux de 20 000 ou 30 000 euros sur son application bancaire, à la suite d’une intrusion informatique.
 
-## [<b>Cybersécurité</b> : Kaspersky identifie 7 grandes menaces à surveiller en 2027 - Algerie360](https://www.algerie360.com/cybersecurite-kaspersky-identifie-7-grandes-menaces-a-surveiller-en-2027/)  
-*Source : algerie360.com | Publication : 2026-12-23*
+## [<b>Cybercriminalité</b> : l'ONU appelle à une coopération mondiale face à la multiplication des menaces](https://www.infomediaire.net/cybercriminalite-lonu-appelle-a-une-cooperation-mondiale-face-a-la-multiplication-des-menaces/)  
+*Source : infomediaire.net | Publication : 2026-12-24*
 
-- Cybersécurité : Kaspersky identifie 7 grandes menaces à surveiller en 2027 Attaques pilotées par des agents autonomes, multiplication du code généré par l’intelligence artificielle et remise en question des programmes de bug bounty : Kaspersky dévoile les principales tendances qui devraient façonner le paysage de la cybersécurité en 2027.
-- L’entreprise alerte également sur les risques liés à l’utilisation croissante de l’IA dans les organisations et présente ses recommandations pour mieux s’en protéger.
-- L’intelligence artificielle s’impose désormais comme un nouvel enjeu majeur de la cybersécurité.
-- Si elle offre de nouvelles possibilités aux entreprises, elle constitue également un outil de plus en plus exploité par les cybercriminels.
+- À l’occasion de la Journée internationale contre la cybercriminalité, célébrée chaque année le 24 décembre, l’Office des Nations unies contre la drogue et le crime (ONUDC) appelle les pays à renforcer leur coopération pour lutter contre la fraude en ligne, le recrutement criminel et la traite des êtres humains.
+- La cybercriminalité représente une menace croissante pour la sécurité et la prospérité mondiales.
+- Les criminels utilisent des logiciels malveillants, des rançongiciels et le piratage pour voler de l’argent et des données personnelles.
+- Les réseaux criminels organisés exploitent également des centres d’escroquerie, appelés « scam farms », qui utilisent notamment de fausses relations amoureuses et des fraudes à l’investissement en ligne pour escroquer des victimes dans le monde entier.
 
-## [Avant les Fêtes, la Suisse se place en alerte maximale face aux cyberattaques - Le Temps](https://www.letemps.ch/cyber/cybersecurite/avant-les-fetes-redoutant-le-pire-la-suisse-se-place-en-alerte-maximale-face-aux-cyberattaques)  
-*Source : letemps.ch | Publication : 2026-12-23*
+## [La meilleure défense sera-t-elle l'attaque ? Avec le rachat de Terra Security, Palo Alto ...](https://www.usine-digitale.fr/cybersecurite/la-meilleure-defense-sera-t-elle-lattaque-avec-le-rachat-de-terra-security-palo-alto-networks-mise-sur-la-cybersecurite-offensive-agentique.AII4YZ2GRNBYFMTEKS5ARHBF34.html)  
+*Source : usine-digitale.fr | Publication : 2026-12-24*
 
-- Visilab, la Vaudoise Assurances, Interhome, Ikea Suisse, Rolex, Transa, Digitec Galaxus, Axpo, les Transports publics lausannois, Swica, Feldschlösschen, Nestlé, La Mobilière, Bedag, les Chemins de fer rhétiques, Läderach ou encore Abacus… Il ne se passe plus un jour, voire une heure, sans qu’une annonce de cyberattaque réussie soit communiquée.
-- Et le pire est sans doute à venir: profitant des Fêtes et des congés de spécialistes en cybersécurité, les hackers pourraient intensifier leurs attaques.
-- Dotés d’outils d’intelligence artificielle (IA) extrêmement puissants, capables de pénétrer automatiquement les meilleures défenses, les pirates feront des ravages.
-- En face, les défenses se préparent.
+- Avec le rachat de Terra Security, Palo Alto Networks mise sur la cybersécurité offensive agentique.
+- Palo Alto Networks veut compléter son.
 
-## [<b>Cybersécurité</b>: partenariat entre BAM et l'Administration de la Défense nationale](https://www.challenge.ma/cybersecurite-partenariat-entre-bam-et-ladministration-de-la-defense-nationale-328530/)  
-*Source : challenge.ma | Publication : 2026-12-23*
+## [Cyberattaque de la Commission de la carte de presse: le suspect de 19 ans sera jugé en ...](https://www.bfmtv.com/tech/cybersecurite/cyberattaque-de-la-commission-de-la-carte-de-presse-le-suspect-de-19-ans-sera-juge-en-fevrier-apres-la-fuite-des-donnees-de-plus-de-150-000-journalistes_AD-202612240407.html)  
+*Source : bfmtv.com | Publication : 2026-12-24*
 
-- Le ministre délégué chargé de l’Administration de la Défense nationale, Abdeltif Loudyi, et le Wali de Bank Al-Maghrib (BAM), Abdellatif Jouahri, ont signé, mercredi 23 décembre à Rabat, une convention de partenariat portant sur le domaine de la cybersécurité, en présence du Général de Brigade Abdellah Boutrig, Directeur Général de la sécurité des systèmes d’information (DGSSI).
-- Cette convention, qui intervient conformément aux hautes instructions royales, vise le renforcement de la cyber résilience du secteur bancaire national à travers la formalisation de l’échange d’informations portant sur les cybermenaces susceptibles de l’impacter, la coordination des mesures correctives et préventives ainsi que le renforcement des capacités des acteurs de ce secteur, indique un communiqué conjoint.
-- Lire aussi | Cybersécurité: Maroc Telecom rachète Dataprotect Les deux partenaires coordonneront aussi leurs initiatives portant sur l’organisation de formations spécialisées, la sensibilisation et la diffusion des bonnes pratiques de cybersécurité destinées aussi bien aux établissements de crédit qu’à leur clientèle, fait savoir le communiqué.
-- Cette convention pourrait également servir pour la réalisation des études sectorielles portant notamment sur l’évaluation de la cybersécurité dans le secteur bancaire ainsi que l’analyse des cyber risques affectant ce secteur, souligne la même source.
+- Cyberattaque de la Commission de la carte de presse: le suspect de 19 ans sera jugé en février après la fuite des données de plus de 150.000 journalistes Un suspect de 19 ans sera jugé le 11 février pour la cyberattaque visant la Commission de la carte d'identité des journalistes professionnels (CCIJP) et concernant près de 157.000 personnes, a annoncé jeudi Laure Beccuau, procureure de Paris.
+- Ce hacker présumé, interpellé mardi à Tours, a été déféré jeudi pour avoir "mis à disposition, le 21 décembre" des données piratées de la Commission "sur le forum cybercriminel PwnForums, via le pseudonyme hanot1", a précisé Laure Beccuau dans un communiqué.
+- Ce suspect, inconnu de la justice, a ensuite été convoqué par procès-verbal à une audience le 11 février au tribunal correctionnel de Paris.
+- La section de lutte contre la cybercriminalité du parquet a requis son placement sous contrôle judiciaire jusqu'à son procès.
 
-## [Cyberattaques contre la presse : des abonnés aux journalistes, des données sensibles ...](https://www.usine-digitale.fr/cybersecurite/cyberattaques-contre-la-presse-des-abonnes-aux-journalistes-des-donnees-sensibles-dans-la-nature.DTMHO4XGTJGN3O5FC3F7CMMVWU.html)  
-*Source : usine-digitale.fr | Publication : 2026-12-23*
+## [Proximus appelle à la vigilance après un incident de sécurité sur son site internet - RTBF](https://www.rtbf.be/article/proximus-appelle-a-la-vigilance-apres-un-incident-de-securite-sur-son-site-internet-11834642)  
+*Source : rtbf.be | Publication : 2026-12-24*
 
-- cybersécurité.
-- A cette liste s'ajoute la Commission de la carte d'identité des journalistes professionnels (CCIJP), l'organisme chargé d'attribuer.
+- Les équipes techniques ont détecté l’incident et immédiatement pris les mesures nécessaires pour y mettre fin.
+- Le fonctionnement des services fournis aux clients n’a à aucun moment été affecté, assure Proximus.
+- Une enquête interne approfondie est en cours.
+- Les premières analyses font état d’un accès non autorisé à certains fichiers techniques du site internet.
 
-## [La NMFTA met en garde les flottes contre les risques de <b>cybersécurité</b> dans les ateliers d'entretien](https://www.transportroutier.ca/nouvelles/la-nmfta-met-en-garde-les-flottes-contre-les-risques-de-cybersecurite-dans-les-ateliers-dentretien/)  
-*Source : transportroutier.ca | Publication : 2026-12-23*
+## [Le ministère de l'Intérieur a été la cible d'une cyberattaque, touchant une vingtaine ... - Orange Actu](https://actu.orange.fr/videos/france/le-ministere-de-l-interieur-a-ete-la-cible-d-une-cyberattaque-touchant-une-vingtaine-de-comptes-de-messagerie-une-enquete-a-ete-ouverte-CNT000002uiYHV.html)  
+*Source : actu.orange.fr | Publication : 2026-12-24*
 
-- La NMFTA mène depuis près de 15 ans des recherches en cybersécurité propres aux camions de classe 8 et aux véhicules lourds.
-- Cinq menaces pour les.
+- Le ministère de l'Intérieur a été la cible d'une cyberattaque, touchant une vingtaine de comptes de messagerie, une enquête a été ouverte par BFMTV Le ministère de l'Intérieur a été la cible d'une cyberattaque, touchant une vingtaine de comptes de messagerie, une enquête a été ouverte Retrouvez tous nos contenus exclusifs sur la chaîne BFMTV : abonnez-vous et pour ne rien manquer.
+- Retrouvez-nous aussi sur : ► bfmtv.com : https://www.bfmtv.com/► Facebook : https://www.facebook.com/BFMTV/► Instagram : https://www.instagram.com/bfmtv/► Twitter : https://x.com/BFMTV/ Vidéo suivante dans 5 secondes Autres vidéos 01:25Neige, vent et pluies torrentielles : le ciel se déchaîne sur les Américains avant Noël - 00:38Trump n'opposera pas son veto à la loi de restriction des exportations de puces - 24/12Trump dit qu'il décidera dans les "prochaines semaines" d'une éventuelle intervention militaire contre Cuba - 24/12Le pape espère que "la paix de Noël" se répandra sur toute la terre - 24/12Polynésie: alerte cyclonique levée face à la dépression Zita, qui a fait des dégâts matériels - 24/12Un système de messagerie du ministère de l'Intérieur visé par une cyberattaque - 24/12Sur l'ISS, une réparation urgente qui donne du fil à retordre aux astronautes la veille de Noël - 24/12Le BHV fermera définitivement ses portes le 27 décembre au soir, annonce la direction - 24/12Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté - 24/12Bébés défenestrés : à Pantin près de Paris, un quartier sous le choc - 24/12Macron demande au président iranien de cesser les "actions hostiles" contre la France, Téhéran dément - 24/12Médicament contre le cancer du pancréas : sous pression, le laboratoire s'engage à accélérer, un accès espéré "dès janvier" - 24/12Lycées: face aux blocages, ces familles qui quittent à regret le public pour le privé - 24/12À la place de "Casse-Noisette", trop russe, un ballet 100 % ukrainien pour Noël à Kiev - 24/12Australie : l'accès en ligne à plusieurs services suspendu par précaution durant les fêtes - 24/12À New York, un réseau pour accueillir les personnes transgenres en quête de refuge - 24/12Yémen : les Houthis s'emparent d'un sommet surplombant la ville clé de Taëz - 24/12Périscolaire : un animateur poursuivi pour viol sur mineur remis en liberté sous bracelet - 24/12Neige, blizzard et fortes pluies, les Américains incités à se terrer pour Noël - 24/12Les lunettes connectées de Meta interdites à la vente aux Pays-Bas - 24/12À Bethléem, une fresque représente la Vierge Marie coiffée d'un keffieh palestinien - 24/12Dans la ville californienne de Clint Eastwood, des fleurs et le souvenir d'un homme discret - 24/12Wall Street ouvre en hausse avant Noël - 24/12Au Mexique, Noël d'angoisse pour la mère d'un jeune homme enrôlé en Russie - 24/12Shakira annule deux concerts de sa tournée au Brésil - 24/12Plainte contre Cyril Hanouna pour transphobie - 24/12La Bourse de Paris termine en hausse avant de prendre congé pour Noël - 24/12En Ukraine, près du front, un court répit des bombardements russes grâce à la trêve de Noël - 24/12Titres-restaurant : la loi pérennisant leur utilisation au supermarché promulguée - 24/12Japon: la Fédération de keirin, victime d'une cyberattaque, annule ses épreuves - 24/12Université de Cambridge: appels à la démission du chancelier et de la vice-chancelière après un nouveau scandale - 24/12Procès en février pour le hacker de la Commission de la carte de presse - 24/12Accident minier en Inde: deux nouvelles arrestations - 24/12Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts - 24/12"Bassines" : feu vert au remplissage à Sainte-Soline, "passage en force" selon les opposants - 24/12Des maires règlementent la tournée du Père Noël - 24/12Un système d'information du ministère de l'Intérieur ciblé par des "activités malveillantes" - 24/12Grippe aviaire : plus aucun foyer en France mais le risque reste "élevé" - 24/12A Berlin, un stade de foot transformé en chorale géante de Noël - 24/12Le bilan de la coulée de boue dans les Andes au Pérou s'alourdit à 61 morts - 24/12"Seule candidate" écologiste, Batho assure que ses parrainages "avancent pas mal" - 24/12Chine-Etats-Unis : la trêve prolongée, mais Pékin menace sur les puces - 24/12La Bourse de Paris en hausse, pour une séance écourtée - 24/12Bourses européennes : Londres et Paris ouvrent en hausse - 24/12Les supérettes 7-Eleven, dernières victimes du boycott thaïlandais au Cambodge - 24/12Automobile : les rivaux historiques Nissan et Toyota envisageraient une coopération dans l'hybride - 24/12Polynésie : les habitants du nord des Tuamotu confinés face à la dépression Zita -.
 
-## [Face aux <b>cybermenaces</b>, Genève suspend des services en ligne durant les fêtes - L'Agefi](https://agefi.com/actualites/politique/face-aux-cybermenaces-geneve-suspend-des-services-en-ligne-durant-les-fetes)  
-*Source : agefi.com | Publication : 2026-12-23*
+## [<b>Cybersécurité</b> : Bank Al-Maghrib et l'Administration de la Défense nationale renforcent leur ...](https://lopinion.ma/fr/actu-maroc/cybersecurite--bank-al-maghrib-et-ladministration-de-la-defense-nationale-renforcent-leur-cooperation_a30987?articleId=9b649808-8a2b-4624-bfcb-b6bdf30a1577)  
+*Source : lopinion.ma | Publication : 2026-12-24*
 
-- Le canton désactive plusieurs sites et applications jusqu'au 4 janvier et renforce ses équipes de cybersécurité pour assurer une surveillance.
+- Actu Maroc Cybersécurité : Bank Al-Maghrib et l’Administration de la Défense nationale renforcent leur coopération Bank Al-Maghrib et l’Administration de la Défense nationale ont conclu un accord pour renforcer la cybersécurité du secteur bancaire, à travers le partage de renseignements et la coordination face aux cybermenaces.
+- Par M.
+- L. jeudi 24 décembre 20262 min de lecture Fonctionnalité audio bientôt disponible Sport Coupe du Trône : une journée de finales dédiée au handisport à Rabat il y a 5h|2 min de lecture Actu Maroc Maroc-Sénégal : 4.000 bénéficiaires attendus pour une caravane médicale à Fanaye il y a 6h|6 min de lecture Régions El Jadida : Quand les élèves deviennent collègues : l’hommage du cœur au Pr Khalil Benkhouja il y a 7h|2 min de lecture Ad Ad Régions El Jadida : la rue Molière, une farce en ruines que son parrain n'aurait pas osé écrire il y a 7h|1 min de lecture Actu Maroc CNIE : Bientôt une procédure de renouvellement à distance il y a 8h|3 min de lecture L'Opinion Une Sécurité sociale sans «référence» !.
+- il y a 9h|2 min de lecture Ad Newsletter Restez informé des dernières actualités et des articles exclusifs.
 
-## [<b>Cybersécurité</b> pour les PME et TPE : quelques secondes suffisent pour vider votre compte](https://www.clubic.com/actualite-643423-cybersecurite-pour-les-pme-et-tpe-quelques-secondes-suffisent-pour-vider-les-comptes-d-une-entreprise.html)  
-*Source : clubic.com | Publication : 2026-12-23*
+## [Cyberattaque : un système de messagerie du ministère de l'Intérieur ciblé - Libération](https://www.liberation.fr/societe/police-justice/cyberattaque-un-systeme-de-messagerie-du-ministere-de-linterieur-cible-20261224_ZDGGT6ZFV5HK3CQIPZ6GMEUHPA/)  
+*Source : liberation.fr | Publication : 2026-12-24*
 
-- Gagner de l’argent, c’est bien.
-- Éviter qu’il ne finisse dans les poches des cybercriminels, c’est quand même mieux !.
-- Selon le rapport Hiscox 2026, les cyberattaques coûtent en moyenne plus de 52 000 dollars par an aux entreprises.
-- Entre pertes financières, activité paralysée et confiance des clients ébranlée, la facture peut vite tourner au cauchemar.
+- La DGSI a été saisie de l'enquête, indique le parquet de Paris ce jeudi 24 décembre.
+- Cybersécurité.
 
-## [Le Portugal en état d'alerte face à l'accélération des cyberattaques - Boursier.com](https://www.boursier.com/actualites/economie/le-portugal-en-etat-d-alerte-face-a-l-acceleration-des-cyberattaques-55732.html)  
-*Source : boursier.com | Publication : 2026-12-23*
+## [Un suspect de 19 ans a été interpellé à Tours après le vol des données de 156 839 comptes ...](https://www.clubic.com/actualite-645688-carte-de-presse-piratage-ccijp-suspect-19-ans-interpelle-tours.html)  
+*Source : clubic.com | Publication : 2026-12-24*
 
-- Le gouvernement portugais renforce son dispositif de cybersécurité face à l'accélération des attaques informatiques, favorisée par les outils d'IA.
+- Les policiers ont interpellé mardi à Tours un homme de 19 ans, soupçonné d'être à l'origine de la fuite de données de la Commission de la carte de presse.
+- Si vous avez un espace personnel sur son site, avec ou sans carte, vos informations font partie des 156 839 comptes touchés. «.
+- Hanot1 » a mis en ligne lundi les fiches de dizaines de milliers de journalistes, volées à la Commission de la carte d'identité des journalistes professionnels (CCIJP).
+- C'est à FrenchBreaches, qu'il s'est justifié.
 
-## [Piratage d'Adecco : des hackers menacent de publier des données - FrenchBreaches](https://frenchbreaches.com/alertes/adecco-group-piratage-cyberattaque-ransomware-fuite-donnees-france-belgique-my05oszw4ls1so96rh)  
-*Source : frenchbreaches.com | Publication : 2026-12-23*
+## [Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires](https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires)  
+*Source : lemondeinformatique.fr | Publication : 2026-12-24*
 
-- L’essentiel Organisation - Adecco Group AG - Date de l’incident - 23/12/2026 - Statut - Revendication crédible, non confirmée - Secteur - Commerce - Cyberattaque : des hackers menacent de dévoiler les données internes du géant mondial de l'intérim Adecco Mise à jour du 23 décembre 2026 : Interrogé par l'agence de presse suisse AWP, un porte-parole d'Adecco confirme que le groupe enquête sur un potentiel incident de cybersécurité.
-- Aucune perturbation de ses activités n'a été constatée à ce stade.
-- Le vol de données et un éventuel lien avec les incidents révélés en France et en Belgique restent à confirmer.
-- Le groupe suisse Adecco, l'un des leaders mondiaux du recrutement et du travail temporaire, fait l'objet d'une revendication de piratage informatique ce mercredi 23 décembre 2026.
+- ArticleCybersécurité & Conformité Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires Plus de 21 ans de contraventions et des données de cartes bancaires, partiellement masquées, circuleraient sur un forum cybercriminel.
+- Un pirate affirme les avoir extraites du portail de paiement des amendes de l'État.
+- Ni la DGFiP ni l'ANTAI n'ont confirmé la fuite.
+- Un pirate opérant sous le pseudonyme Angel_Batista a diffusé, ce jeudi 24 décembre, une archive de 6,3 Go sur un forum cybercriminel.
 
-## [Cyberattaque contre la Commission de la carte de presse : un suspect interpellé à Tours](https://www.leparisien.fr/faits-divers/cyberattaque-contre-la-commission-de-la-carte-de-presse-un-suspect-interpelle-a-tours-23-12-2026-W5NOZXNMGZERJIGJ2FLAOY32KA.php)  
-*Source : leparisien.fr | Publication : 2026-12-23*
+## [<b>Cybersécurité</b>: le secteur bancaire marocain renforce ses défenses | le360.ma](https://fr.le360.ma/economie/cybersecurite-le-secteur-bancaire-marocain-renforce-ses-defenses_P2IFCTLNK5EZ7E3XXDA4J72TJY/)  
+*Source : fr.le360.ma | Publication : 2026-12-24*
 
-- cybercriminalité (BL2C).
-- À voir aussi.
-- Vidéo.
-- Nouvelles séries, interviews exclusives, enquêtes... Retrouvez toutes nos vidéos au sein de notre.
+- «Après les attaques informatiques qui ont visé des institutions publiques et des infrastructures vitales, notamment l’an dernier, le secteur bancaire marocain s’est engagé dans la bataille pour la sécurité numérique», rapporte le quotidien Al Ahdath Al Maghribia dans son édition du vendredi 25 décembre 2026.
+- Le journal rappelle que ce secteur sensible ne peut tolérer aucune intrusion ni aucune interruption de service, même d’une minute.
+- Il est d’autant plus exposé qu’il gère les fonds des particuliers, des entreprises et des institutions et qu’il dépend de plus en plus des applications et des transactions électroniques.
+- Sur instructions royales, Abdellatif Loudiyi, ministre délégué auprès de la cheffe du gouvernement, chargé de l’Administration de la défense nationale, et Abdellatif Jouahri, wali de Bank Al-Maghrib, ont signé mercredi à Rabat une convention portant sur la cybersécurité, en présence du général de division Abdellah Boutrik, à la tête de la Direction générale de la sécurité des systèmes d’information (DGSSI).
 
-## [<b>Cybersécurité</b>, défense, métaux stratégiques… 6 grandes tendances à suivre en Bourse en ...](https://bourse.lefigaro.fr/fonds/cybersecurite-defense-metaux-strategiques-6-grandes-tendances-a-suivre-en-bourse-en-2027-et-les-etf-pour-en-profiter-20261223)  
-*Source : bourse.lefigaro.fr | Publication : 2026-12-23*
+## [Piratage de la Commission de la carte de presse : le suspect de 19 ans, originaire de Tours ...](https://www.lanouvellerepublique.fr/tours/piratage-de-la-commission-de-la-carte-de-presse-le-suspect-de-19-ans-originaire-de-tours-sera-juge-en-fevrier-2027-1798111341)  
+*Source : lanouvellerepublique.fr | Publication : 2026-12-24*
 
-- Cybersécurité, défense, métaux stratégiques… 6 grandes tendances à suivre en Bourse en 2027 et les ETF pour en profiter Voici six grandes thématiques à suivre en 2027, identifiées à partir des perspectives des grands établissements financiers, et les ETF pour s’y exposer.
-- Passer la publicitéL’intelligence artificielle (IA) ne cesse de faire parler d’elle.
-- Dans le même temps, les besoins en électricité et en infrastructures pour accompagner la transition énergétique et alimenter les nombreux centres de données font émerger de nouveaux relais de croissance en Bourse.
-- En 2027, six grandes tendances pourraient offrir des opportunités aux investisseurs particuliers.
+- Piratage de la Commission de la carte de presse : le suspect de 19 ans, originaire de Tours, sera jugé en février 2027 Faits divers / Justice - France - Le jeune homme âgé de 19 ans suspecté d’avoir diffusé les données personnelles de milliers de journalistes a été déféré jeudi 24 décembre 2026 et placé sous contrôle judiciaire dans l’attente de son procès, apprend-on de la procureure de la République de Paris, Laure Beccuau.
+- Dans un communiqué transmis à la presse, la magistrate annonce que ce hacker originaire de Tours (Indre-et-Loire) est convoqué devant le tribunal correctionnel de Paris, le 11 février 2027.
+- Le 21 décembre, celui dont le pseudonyme est hanot1 avait mis à disposition la base de données de la Commission de la carte d’identité des journalistes professionnels (CCIJP) sur un forum cybercriminel baptisé PwnForums.
+- Le suspect, interpellé en Touraine mardi, était jusqu’alors inconnu des services judiciaires, précise la procureure Beccuau.
 
-## [OpenAI lance une nouvelle IA qui traque les failles de sécurité : voici ce que GPT-6.2 Cyber ...](https://www.lesnumeriques.com/intelligence-artificielle/openai-lance-une-nouvelle-ia-qui-traque-les-failles-de-securite-voici-ce-que-gpt-6-2-cyber-a-deja-decouvert-n269974.html)  
-*Source : lesnumeriques.com | Publication : 2026-12-23*
+## [Cyberattaque : un système de messagerie du ministère de l'Intérieur visé, au moins une ...](https://www.sudouest.fr/economie/cybersecurite/cyberattaque-un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-au-moins-une-vingtaine-de-comptes-touches-32026712.php)  
+*Source : sudouest.fr | Publication : 2026-12-24*
 
-- OpenAI lance une nouvelle IA qui traque les failles de sécurité : voici ce que GPT-6.2 Cyber a déjà découvert OpenAI a dévoilé GPT-6.2 Cyber, son nouvel outil d’IA dédié à la cybersécurité.
-- Presque autonome, il a déjà débusqué des failles critiques sur de nombreux appareils.
-- Présenté en début de semaine par OpenAI, GPT-6.2 Cyber est un nouveau modèle d’IA entièrement dédié à la cybersécurité.
-- Repérer des failles, écrire des correctifs et vérifier leur efficacité se fait désormais avec très peu d’intervention humaine.
+- L’origine et l’ampleur exacte de l’attaque sont encore en cours d’analyse, selon le ministère.
+- Des investigations visent également à déterminer la nature des données qui auraient pu être l’objet d’un accès non autorisé Une enquête a été ouverte après une cyberattaque ayant visé un système de messagerie utilisé par les agents administratifs du ministère de l’Intérieur, avec à ce stade moins d’une vingtaine de comptes touchés sur un total de 15 000. «.
+- Des mesures de protection très importantes ont été prises et l’ensemble du système visé a été coupé », a-t-on expliqué jeudi au ministère de l’Intérieur.
+- À ce stade, « moins d’une vingtaine de comptes » ont été touchés, a-t-on ajouté jeudi après-midi, à l’issue d’une réunion faisant le point de la situation.
 
-## [Bank Al-Maghrib et l'Administration de la Défense nationale s'allient pour renforcer la ... - Le Matin](https://lematin.ma/nation/bam-et-la-defense-coordonnent-la-reponse-des-banques-aux-cybermenaces/382701)  
-*Source : lematin.ma | Publication : 2026-12-23*
+## [Messagerie du ministère de l'Intérieur attaquée : moins de 20 comptes touchés, soupçon d ...](https://www.midilibre.fr/2026/12/24/messagerie-du-ministere-de-linterieur-attaquee-moins-de-20-comptes-touches-soupcon-dune-ingerence-etrangere-un-an-apres-le-piratage-de-2025-13719104.php)  
+*Source : midilibre.fr | Publication : 2026-12-24*
 
-- Conformément aux Hautes Instructions Royales, M. Abdeltif Loudyi, Ministre délégué auprès de la Cheffe du gouvernement, chargé de l'Administration de la Défense Nationale et M. Abdellatif Jouahri, Wali de Bank Al-Maghrib ont procédé, mercredi à Rabat, à la signature d’une convention de partenariat portant sur le domaine de la cybersécurité, et ce, en présence du Général de Brigade M. Abdellah Boutrig, Directeur Général de la Direction Générale de la Sécurité des Systèmes d’Information (DGSSI).
-- Cette convention vise le renforcement de la cyber résilience du secteur bancaire national à travers la formalisation de l’échange d’informations portant sur les cybermenaces susceptibles de l’impacter, la coordination des mesures correctives et préventives ainsi que le renforcement des capacités des acteurs de ce secteur, indique un communiqué conjoint.
-- Les deux partenaires coordonneront aussi leurs initiatives portant sur l'organisation de formations spécialisées, la sensibilisation et la diffusion des bonnes pratiques de cybersécurité destinées aussi bien aux établissements de crédit qu’à leur clientèle, fait savoir le communiqué.
-- Cette convention pourrait également servir pour la réalisation des études sectorielles portant notamment sur l'évaluation de la cybersécurité dans le secteur bancaire ainsi que l'analyse des cyber risques affectant ce secteur, souligne la même source.
+- Messagerie du ministère de l’Intérieur piratée : moins d’une vingtaine de comptes ont été touchés, une ingérence étrangère soupçonnée Une enquête a été ouverte après une cyberattaque visant une messagerie utilisée par les agents administratifs du ministère de l’Intérieur.
+- Moins d’une vingtaine de comptes sur 15 000 sont touchés à ce stade.
+- Le système a été coupé, a indiqué jeudi le ministère.
+- Une enquête a été ouverte après une cyberattaque ayant visé un système de messagerie utilisé par les agents administratifs du ministère de l’Intérieur, avec à ce stade moins d’une vingtaine de comptes touchés sur un total de 15 000.
