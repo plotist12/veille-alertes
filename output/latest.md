@@ -1,145 +1,148 @@
-# Résumés – 2026-12-29
+# Résumés – 2026-12-30
 
 
-## [Bertrand Dacosta rejoint le collège de l'Autorité de la concurrence - ITchannel](https://itchannel.info/articles/212126/bertrand-dacosta-rejoint-le-college-de-lautorite-de-la-concurrence.html)  
-*Source : itchannel.info | Publication : 2026-12-29*
+## [Société canadienne du sang : « appel urgent » aux dons après une faille de <b>cybersécurité</b>](https://ici.radio-canada.ca/article/info/2310249/don-sang-cybersecurite-societe-canadienne)  
+*Source : ici.radio-canada.ca | Publication : 2026-12-30*
 
-- Veuillez activer Javascript.
+- Société canadienne du sang : « appel urgent » aux dons après une faille de cybersécurité Nick Cotton a répondu à l'appel de la Société canadienne du sang en venant faire un don mardi.
+- Photo : Radio-Canada / Bienvenu Senga Aux prises avec une faille de cybersécurité qui rend impossible la prise de rendez-vous en ligne, la Société canadienne du sang déploie de nouvelles stratégies afin d'encourager les citoyens à faire des dons de sang en ce temps des Fêtes, « une période où la collecte est déjà plus compliquée » que d'habitude.
+- Les vacances ainsi que la saison des virus respiratoires contribuent généralement à une baisse des dons de sang aux divers centres de la SCS pendant les fêtes de fin d'année, explique le directeur du recrutement de l'organisme, Ryan Adams.
+- À lire aussi : Cette année toutefois, à la suite d'une faille de cybersécurité découverte le 21 décembre dernier, la SCS a bloqué l'accès à certains de ses systèmes, dont ceux qui permettent aux donneurs de sang de prendre des rendez-vous en ligne.
 
-## [Des incidents de <b>cybersécurité</b> touchent Vodafone, Electrolux et Springer Nature](https://ch.zonebourse.com/actualite-bourse/des-incidents-de-cybersecurite-touchent-vodafone-electrolux-et-springer-nature-ce7959dbde8cf124)  
-*Source : ch.zonebourse.com | Publication : 2026-12-28*
+## [Cyberattaques en séries : Canal + informe à son tour ses clients d'une possible fuite de données](https://www.liberation.fr/societe/police-justice/cyberattaques-en-series-canal-informe-a-son-tour-ses-clients-dune-possible-fuite-de-donnees-20261229_ISUH233CPJGNLHIKSVMVZS2L3I/)  
+*Source : liberation.fr | Publication : 2026-12-29*
 
-- Vodafone Group , Springer Nature et Electrolux figurent parmi les dernières entreprises victimes d'incidents de cybersécurité avant Noël,.
+- Un de ses prestataires, Isoskèle, aurait été visé par des hackers.
+- Cybercriminalité ... CybercriminalitéCybersécurité Canal et Vivendi à l'ère Bolloré.
 
-## [Nicolas Sarkozy et le patron de Telegram figurent parmi ses clients: un grand cabinet d ...](https://www.bfmtv.com/tech/cybersecurite/nicolas-sarkozy-et-le-patron-de-telegram-figurent-parmi-ses-clients-un-grand-cabinet-d-avocats-parisien-victime-d-une-cyberattaque_AD-202612280186.html)  
-*Source : bfmtv.com | Publication : 2026-12-28*
+## [La Chine demande aux entreprises de renforcer leur <b>cybersécurité</b> après une vague de ... - RFI](https://www.rfi.fr/fr/en-bref/20261229-la-chine-demande-aux-entreprises-de-renforcer-leur-cybersécurité-après-une-vague-de-piratages-utilisant-l-ia)  
+*Source : rfi.fr | Publication : 2026-12-29*
 
-- Nicolas Sarkozy et le patron de Telegram figurent parmi ses clients: un grand cabinet d'avocats parisien victime d'une cyberattaque Un grand cabinet d'avocats parisien, le cabinet Darrois Villey Maillot Brochier, a confirmé samedi avoir été victime d'une cyberattaque, précisant qu'il avait déposé plainte et que la "protection des données" de ses clients était "sa priorité".
-- Parmi ses clients, le cabinet compte notamment Pavel Durov, fondateur du service de messagerie Telegram, l'ex-président de la République Nicolas Sarkozy ou des entreprises comme le groupe Altrad.
-- "Le cabinet Darrois Villey Maillot Brochier confirme être victime d'un incident de cybersécurité" et "a pris les mesures nécessaires pour y répondre", a-t-il indiqué après des informations en ce sens du site spécialisé FrenchBreaches.
-- 991 Go de données dérobées Les investigations autour de la cyberattaque sont en cours, mais le cabinet a précisé qu'il avait "déposé plainte, soulignant qu'il informait "directement ses clients".
+- La Chine demande aux entreprises de renforcer leur cybersécurité après une vague de piratages utilisant l'IA Mettre RFI en favori sur Google pour voir les contenus de RFI s’afficher en priorité dans vos résultats de recherche.
+- Publié le : Publicité.
 
-## [Un incident de <b>cybersécurité</b> perturbe la Fédération Wallonie-Bruxelles - Prudencia](https://www.prudencia.media/articles/un-incident-de-cybersecurite-perturbe-la-federation-wallonie-bruxelles-0a69a805)  
-*Source : prudencia.media | Publication : 2026-12-28*
+## [Google victime d'une cyberattaque : un pirate a copié des secrets de fabrication de son IA](https://www.lesechos.fr/tech-medias/intelligence-artificielle/google-victime-dune-cyberattaque-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia-2269760)  
+*Source : lesechos.fr | Publication : 2026-12-29*
 
-- Un incident majeur de cybersécurité a été détecté à la Fédération Wallonie-Bruxelles le 27 décembre 2026.
-- L'incident perturbe plusieurs.
+- cybersécurité , avant d'être ouvert plus largement en novembre.
+- La gravité de l'attaque pas encore déterminée.
+- La firme de Mountain View n'a pas.
 
-## [Mistral AI confirme une intrusion dans Vibe, les fichiers confiés aux agents en question](https://itsocial.fr/cybersecurite/cybersecurite-actualites/mistral-vibe-intrusion-environnements-developpement/)  
-*Source : itsocial.fr | Publication : 2026-12-28*
+## [Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données](https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees)  
+*Source : lemondeinformatique.fr | Publication : 2026-12-29*
 
-- Des tiers ont accédé début novembre à des espaces de travail temporaires de Vibe, l’environnement de développement assisté par IA de Mistral.
-- Le laboratoire français, qui a confirmé l’incident dimanche, dit avoir prévenu les clients concernés.
-- Pour les directions des études, la difficulté consiste à retrouver ce que les agents avaient à leur disposition au moment de l’intrusion.
-- L’espace de travail a disparu.
+- ArticleCybersécurité & Conformité Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données Deux organisations françaises ont confirmé des incidents de sécurité à la fin du mois de décembre.
+- Le ministèrede l'Économie a annoncé une intrusion sur le site cadastre.gouv.fr, tandis que la Grande Loge de France a reconnu lepiratage d'une plateforme documentaire externe.
+- Par Louise Costa Le ministère de l'Économie a confirmé, le 28 décembre 2026, une cyberattaque contre le site cadastre.gouv.fr.
+- L'intrusions'est produite dans la nuit du 23 au 24 décembre et a visé le service de consultation des plans cadastraux.
 
-## [Le fisc à nouveau victime d'un vol de données - Libération](https://www.liberation.fr/societe/police-justice/le-fisc-a-nouveau-victime-dun-vol-de-donnees-20261228_5MES3ZZ2UZFLDGPINRTCS5PHPA/)  
-*Source : liberation.fr | Publication : 2026-12-28*
+## [<b>Cybersécurité</b>: choisir son fournisseur technologique comme on choisit son hôtel?](https://www.lesaffaires.com/dossiers/innovation-innover-quand-meme/cybersecurite-choisir-son-fournisseur-technologique-comme-on-choisit-son-hotel/)  
+*Source : lesaffaires.com | Publication : 2026-12-29*
 
-- cybersécurité.
-- Pour aller plus loin : CybercriminalitéCybersécurité.
-- Dans la même rubrique.
+- CybersÃ©curitÃ©: choisir son fournisseur technologique comme on choisit son hÃ´tel?.
+- Les idÃ©es des Affaires|PubliÃ© Ã 7h30 | Mis Ã jour Ã 7h39Me Dany Guimond Valcourt (Photo: courtoisie) Un texte de Máµ Dany Guimond-Valcourt, avocate spÃ©cialisÃ©e en technologie, protection des donnÃ©es et cybersÃ©curitÃ©, LCM Avocats LES IDÃES DES AFFAIRES.
+- La caricaturale comparaison entre la revue diligente dâun fournisseur technologique et la sÃ©lection de notre prochain hÃ´tel de vacances sur Tripadvisor est malheureusement moins Ã©loignÃ©e de la rÃ©alitÃ© quâon pourrait le croire.
+- Cette analogie fait Ã©cho Ã certains constats que je fais depuis plusieurs annÃ©es.
+
+## [Les cyberattaques se multiplient en Belgique : la ministre Vanessa Matz tire la sonnette d'alarme](https://www.rtl.be/actu/belgique/politique/les-cyberattaques-se-multiplient-en-belgique-la-ministre-vanessa-matz-tire-la/2026-12-29/article/811373)  
+*Source : rtl.be | Publication : 2026-12-29*
+
+- Partager: La ministre fédérale Vanessa Matz (Les Engagés), en charge notamment de la Protection de la vie privée, se dit particulièrement préoccupée par la multiplication des cyberattaques et des fuites de données observées ces dernières semaines en Belgique.
+- Dans un communiqué publié mardi, elle souligne que les secteurs public et privé sont tous deux touchés, mettant potentiellement en danger les données personnelles de nombreux citoyens.
+- Face à cette situation, l’Autorité de protection des données (APD) et le Centre pour la cybersécurité Belgique (CCB) ont été mobilisés afin d’accompagner les organisations concernées et de limiter autant que possible les conséquences de ces incidents.
+- La ministre a également convoqué les deux organismes pour faire le point sur la situation et vérifier si les entreprises et organisations touchées respectent correctement les obligations prévues par la directive européenne NIS2 en matière de cybersécurité.
+
+## [Les francs-maçons visés à leur tour ? Une enquête ouverte après une cyberattaque contre ...](https://www.midilibre.fr/2026/12/29/les-francs-macons-vises-a-leur-tour-une-enquete-ouverte-apres-une-cyberattaque-contre-la-grande-loge-de-france-13724042.php)  
+*Source : midilibre.fr | Publication : 2026-12-29*
+
+- Les francs-maçons visés à leur tour ?.
+- Une enquête ouverte après une cyberattaque contre la Grande Loge de France Après la revendication d’une cyberattaque contre la Grande Loge de France, la section cybercriminalité du parquet de Paris a ouvert une enquête, ce mardi 29 décembre.
+- Plus de 37 000 documents auraient été compromis.
+- La GLDF a déposé plainte et informé la Cnil.
+
+## [Volg suspend ses ventes en ligne face aux <b>cybermenaces</b> | agefi.com](https://agefi.com/actualites/entreprises/volg-suspend-ses-ventes-en-ligne-face-aux-cybermenaces)  
+*Source : agefi.com | Publication : 2026-12-29*
+
+- Chez Landi, autre détaillant du groupe Fenaco, une cyberattaque a permis à des inconnus d'accéder aux adresses e-mail de clients.
 - Cybersécurité.
+- Le.
 
-## [Adminer : une faille critique exploitable sans mot de passe - IT-Connect](https://www.it-connect.fr/faille-critique-adminer-6-3-4/)  
-*Source : it-connect.fr | Publication : 2026-12-28*
+## [Baptiste Robert, expert en <b>cybersécurité</b> et hacker éthique, et Me Jean-Nicolas Robin ... - Dailymotion](https://www.dailymotion.com/video/xc9isiq)  
+*Source : dailymotion.com | Publication : 2026-12-29*
 
-- Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion Un fichier adminer.php oublié sur un serveur web, et un attaquant peut y exécuter du code sans même se connecter.
-- En cause : une faille critique dans Adminer, un outil de gestion de bases de données très populaire.
-- L'image Docker officielle est elle aussi concernée.
-- On fait le point !.
+- rtl.fr Cyberattaques : Baptiste Robert, expert en cybersécurité et hacker éthique, et Me Jean-Nicolas Robin, spécialisé en droit numérique sont les invités de RTL Soir Recommended.
 
-## [le champion français de l'IA Mistral révèle avoir été victime d'un incident de sécurité en novembre](https://www.bfmtv.com/tech/cybersecurite/l-acces-non-autorise-de-tiers-a-ete-contenu-en-quelques-heures-le-champion-francais-de-l-ia-mistral-revele-avoir-ete-victime-d-un-incident-de-securite-en-novembre_AD-202612280157.html)  
-*Source : bfmtv.com | Publication : 2026-12-28*
+## [Togo : La BOAD signale un incident de <b>cybersécurité</b> par rançongiciel - KOACI](https://www.koaci.com/article/2026/12/29/togo/societe/togo-la-boad-signale-un-incident-de-cybersecurite-par-rancongiciel_204236.html)  
+*Source : koaci.com | Publication : 2026-12-29*
 
-- "L'accès non autorisé de tiers a été contenu en quelques heures": le champion français de l'IA Mistral révèle avoir été victime d'un incident de sécurité en novembre La société française d'IA Mistral a indiqué dimanche qu'elle avait été victime en novembre d'un "incident de sécurité", "contenu en quelques heures" d'après l'entreprise qui a depuis "pris les mesures nécessaires pour sécuriser et renforcer" sa plateforme.
-- "L'accès non autorisé de tiers a été contenu en quelques heures" et "les clients concernés ont été notifiés directement", a précisé Mistral à l'AFP, confirmant une information de l'observatoire cyberattaque.org.
-- Dans un message de notification envoyé le 24 décembre à un utilisateur concerné, Mistral explique que l'incident a affecté "un ou plusieurs" des "environnements Vibe appelés 'sandboxes'", c'est-à-dire des espaces de travail temporaires où œuvrent des agents d'IA sur diverses ressources.
-- Un "nombre limité" de "sandboxes" créées les 3 et 4 novembre a été touché et "seules les sandboxes actives pendant l'attaque ont pu être atteintes", est-il souligné.
+- Togo : La BOAD signale un incident de cybersécurité par rançongiciel La BOAD à Lomé (ph) La Banque Ouest Africaine de Développement (BOAD) dont le siège est basé à Lomé au Togo confirme avoir identifié un incident de cybersécurité de type rançongiciel (ransomware), accompagné d'une divulgation non autorisée de données, observée sur des sources externes.
+- Dans un communiqué en date du dimanche 27 décembre 2026, la BOAD a précisé que « dès la détection de l'anomalie, nos services informatiques ont déployé les mesures conservatoires nécessaires et placé les systèmes critiques sous surveillance renforcée afin d'assurer la continuité des activités essentielles de l'Institution. ».
+- Un rançongiciel exploite des failles de sécurité d'une entreprise ou d'un individu pour chiffrer et bloquer ses systèmes informatiques, exigeant une rançon pour les débloquer.
+- Le communiqué de la BOAD est intervenu quelques jours après la publication d’une revendication de LockBit 5.0.
 
-## [La BOAD victime d'une cyberattaque - République Togolaise](https://www.republicoftogo.com/toutes-les-rubriques/eco-finance/la-boad-victime-d-une-cyberattaque)  
-*Source : republicoftogo.com | Publication : 2026-12-28*
+## [Incident de <b>cybersécurité</b>: Esso réactive ses cartes-cadeaux - Le Soleil](https://www.lesoleil.com/affaires/2026/12/29/incident-de-cybersecurite-esso-reactive-ses-cartes-cadeaux-MPPFDKGKURC5LP3J6ZMDN2DGIY/)  
+*Source : lesoleil.com | Publication : 2026-12-29*
 
-- La BOAD victime d'une cyberattaque La Banque ouest-africaine de développement (BOAD), dont le siège est à Lomé, a confirmé avoir été visée par une attaque au rançongiciel.
-- Des données ont été dérobées.
-- La Banque ouest-africaine de développement (BOAD), dont le siège est à Lomé, a confirmé avoir été visée par une attaque au rançongiciel.
-- Des données ont été dérobées.
+- «L’incident de cybersécurité concernant notre fournisseur de services tiers de cartes-cadeaux a été résolu.
+- Les cartes-cadeaux Esso et Mobil peuvent de nouveau être achetées et utilisées», a confirmé par écrit la pétrolière mardi.
+- Le 16 décembre, la maison-mère L’Impériale a indiqué prendre cet incident au sérieux, en mettant en place des mesures de sécurité visant à circonscrire l’incident et prévenir toute autre activité non autorisée.
+- «Les premières enquêtes indiquent qu’aucun renseignement personnel relatif aux paiements ni aucune coordonnée de clients n’ont été identifiés comme ayant été compromis lors de cet incident», avait alors indiqué la pétrolière sur son site Internet.
 
-## [<b>Cybersécurité</b> : il est temps pour le Maroc de passer de la réglementation à l'obligation de ...](https://lematin.ma/nation/cybersecurite-les-defis-de-la-souverainete-numerique-du-maroc/383498)  
-*Source : lematin.ma | Publication : 2026-12-28*
+## [Vol de données au fisc : le site du cadastre fermé après une cyberattaque, Bercy alerte sur ...](https://www.midilibre.fr/2026/12/29/vol-de-donnees-au-fisc-le-site-du-cadastre-ferme-apres-une-cyberattaque-bercy-alerte-sur-de-possibles-tentatives-descroquerie-13723713.php)  
+*Source : midilibre.fr | Publication : 2026-12-29*
 
-- Le Matin : Après avoir signé, en octobre 2025, la nouvelle Convention des Nations unies contre la cybercriminalité, où en est le Maroc dans le processus de ratification ?.
-- Quels ajustements juridiques et institutionnels cette adhésion implique-t-elle pour le Royaume ?.
-- Mohamed Abdouh Kabir : Le Maroc est-il alors suffisamment outillé pour faire face à la multiplication et à la sophistication des cybermenaces ?.
-- Le Maroc ne part pas de zéro.
+- Vol de données au fisc : le site du cadastre fermé après une cyberattaque, Bercy alerte sur de possibles tentatives d’escroquerie Le service de consultation du cadastre a subi un vol de données dans la nuit du 23 au 24 décembre, a annoncé lundi 28 décembre Bercy.
+- L’accès au portail a été interrompu le 24 décembre.
+- Le nombre de contribuables concernés reste inconnu et le ministère alerte sur des risques d’escroquerie.
+- Le service de consultation du plan cadastral du fisc a été victime d’une "intrusion" et d’un "vol de données" dans la nuit du 23 au 24 décembre, a annoncé lundi 28 décembre le ministère de l’Économie, sans préciser le nombre de contribuables concernés.
 
-## [Hôpital de Perpignan, francs-maçons, lycée… Suspecté de plusieurs cyberattaques ... - Midi Libre](https://www.midilibre.fr/2026/12/28/hopital-de-perpignan-francs-macons-lycee-suspecte-de-plusieurs-cyberattaques-un-homme-de-22-ans-interpelle-par-la-dgsi-et-bientot-juge-13723114.php)  
-*Source : midilibre.fr | Publication : 2026-12-28*
+## [2027 : Tous cyber-vulnérables - l'Opinion](https://www.lopinion.fr/economie/2027-tous-cyber-vulnerables)  
+*Source : lopinion.fr | Publication : 2026-12-29*
 
-- Hôpital de Perpignan, francs-maçons, lycée… Suspecté de plusieurs cyberattaques, un homme de 22 ans interpellé par la DGSI et bientôt jugé Un homme de 22 ans sera jugé le 8 janvier 2027 à Paris, soupçonné d’être derrière la cyberattaque contre le Grand Orient de France, selon le parquet.
-- En détention provisoire, il est aussi lié, selon les investigations, à une attaque visant l’hôpital de Perpignan.
-- Un homme de 22 ans sera jugé le 8 janvier à Paris, soupçonné d’être derrière la cyberattaque ayant visé le Grand Orient de France, première obédience maçonnique dans le pays, a indiqué lundi le parquet, sollicité par l’AFP.
-- Inconnu jusque-là de la justice, il a été interpellé le 14 novembre par la DGSI (Direction générale de la sécurité intérieure) et est actuellement en détention provisoire.
+- 2027 : tous cyber-vulnérables La France est le deuxième pays le plus touché par des fuites de données au niveau mondial, derrière les Etats-Unis.
+- La fin d’année 2026 est marquée par une accélération sans précédent : 312 attaques ont été recensées dans l’Hexagone entre le 1er et le 27 décembre 2026, soit une cyberattaque toutes les deux heures.
+- Jacques Chirac le disait bien avant l’avènement de l’intelligence artificielle : « Les emmerdes, ça vole toujours en escadrille ».
+- Qu’aurait-il dit face à la myriade de cyberattaques dont est victime la France en cette fin d’année 2026 ?.
 
-## [Des applications de rencontre victimes de fuites de données : plus de 2 millions de fichiers ...](https://www.01net.com/actualites/des-applications-de-rencontre-victimes-de-fuites-de-donnees-plus-de-2-millions-de-fichiers-accessibles-a-tous.html)  
-*Source : 01net.com | Publication : 2026-12-28*
+## [Suspicion de cyberattaque du site de l'ANTAI : un &quot;délai de tolérance&quot; mis en place pour ...](https://www.midilibre.fr/2026/12/29/suspicion-de-cyberattaque-du-site-de-lantai-un-delai-de-tolerance-mis-en-place-pour-eviter-que-les-contrevenants-soient-penalises-13723841.php)  
+*Source : midilibre.fr | Publication : 2026-12-29*
 
-- Un chercheur en cybersécurité a découvert une base de données accessible publiquement en ligne contenant plus de 2 millions de fichiers, issus de sites de rencontre.
-- Parmi ces fichiers, nous retrouvons des photographies de personnes s’étant prises en photo avec un document d’identité, soit une pratique imposée par certaines plateformes de rencontre pour éviter certaines dérives.
-- Cette pratique, destinée initialement à protéger les internautes, peut se révéler être une véritable arme pour les arnaqueurs et autres personnes malintentionnées.
-- Des sites de rencontre victimes de fuites de données Jeremiah Fowler, chercheur en cybersécurité, a récemment fait une découverte inquiétante : une base de données publiquement accessible en ligne, contenant pas moins de 2 207 342 fichiers.
+- Suspicion de cyberattaque du site de l’ANTAI : un "délai de tolérance" mis en place pour éviter que les contrevenants soient pénalisés Un délai supplémentaire devrait être accordé pour payer les contraventions après la probable cyberattaque du 24 décembre.
+- Le site amendes.gouv.fr reste inaccessible.
+- La DGFiP invite à privilégier le paiement par téléphone ou par voie postale.
+- Après la suspension de l’accès au télépaiement des contraventions suite à une suspicion de cyberattaque, le 24 décembre dernier, un délai supplémentaire sera vraisemblablement accordé, selon RMC, alors que le site est toujours inaccessible à ce stade.
 
-## [Cyberattaque à la Fédération Wallonie-Bruxelles : plusieurs services perturbés - RTL Info](https://www.rtl.be/actu/belgique/societe/la-federation-wallonie-bruxelles-touchee-par-une-cyberattaque-un-groupe-de/2026-12-27/article/811176)  
-*Source : rtl.be | Publication : 2026-12-28*
+## [Belgique : un incident majeur de <b>cybersécurité</b> en Wallonie-Bruxelles - Lebrief](https://www.lebrief.ma/100178538-belgique-un-incident-majeur-de-cybersecurite-en-wallonie-bruxelles/)  
+*Source : lebrief.ma | Publication : 2026-12-29*
 
-- Partager: Selon le cabinet de la ministre-présidente de la Fédération Wallonie-Bruxelles, l’attaque a été détectée hier.
-- Un incident de cybersécurité qualifié de majeur. «.
-- Aucun élément ne permet de démontrer qu’il y a eu une compromission des données, mais le travail d’analyse continue.
-- 1800 serveurs ont été mis à l’arrêt dès la détection de l’incident », indique le cabinet par voie de communiqué.
+- La Fédération Wallonie-Bruxelles en Belgique a détecté dimanche un incident majeur de cybersécurité , perturbant plusieurs infrastructures.
 
-## [Cyberattaque en Communauté française : 1.800 serveurs fermés préventivement - Le Soir](https://www.lesoir.be/790673/article/2026-12-28/cyberattaque-en-communaute-francaise-1800-serveurs-fermes-preventivement)  
-*Source : lesoir.be | Publication : 2026-12-28*
+## [Cyberattaques à répétition : « Nous allons connaître des incidents graves, avec des impacts ...](https://www.lesoir.be/790820/article/2026-12-29/cyberattaques-repetition-nous-allons-connaitre-des-incidents-graves-avec-des)  
+*Source : lesoir.be | Publication : 2026-12-29*
 
-- La Fédération Wallonie-Bruxelles fait face depuis dimanche à un incident majeur de cybersécurité.
-- Plusieurs services en ligne ont été rendus.
+- Miguel De Bruycker dirige le Centre belge pour la Cybersécurité (CCB) depuis sa création en 2015.
+- Alors que les incidents s'additionnent jour après.
 
-## [Un incident majeur de <b>cybersécurité</b> paralyse plusieurs services de la Fédération Wallonie-Bruxelles](https://www.bruxellestoday.be/actualite/incident-cybersecurite-services-federation-wallonie-bruxelles.html)  
-*Source : bruxellestoday.be | Publication : 2026-12-28*
+## [Des données bancaires de fournisseurs d'Alstom et Geodis ont fuité après la cyberattaque ...](https://www.bfmtv.com/tech/cybersecurite/des-donnees-bancaires-de-fournisseurs-d-alstom-et-geodis-ont-fuite-apres-la-cyberattaque-contre-le-geant-de-la-facturation-basware_AD-202612290411.html)  
+*Source : bfmtv.com | Publication : 2026-12-29*
 
-- Un incident majeur de cybersécurité paralyse plusieurs services de la Fédération Wallonie-Bruxelles Une cellule de crise a été activée après la détection d’un incident informatique dimanche.
-- Le paiement des salaires des enseignants et des fonctionnaires n’est pas menacé.
-- Plusieurs services de la Fédération Wallonie-Bruxelles sont inaccessibles ou difficiles d’accès à la suite d’un incident majeur de cybersécurité détecté ce dimanche 27 décembre, a annoncé dans la soirée le cabinet de la ministre-présidente Elisabeth Degryse (Les Engagés).
-- Plusieurs infrastructures affectées L’incident affecte plusieurs infrastructures informatiques de la Fédération.
+- Des données bancaires de fournisseurs d'Alstom et Geodis ont fuité après la cyberattaque contre le géant de la facturation Basware La cyberattaque qui a touché le géant de la facturation Basware a causé la fuite de données bancaires de fournisseurs d'Alstom, a indiqué le groupe à l'AFP mardi, confirmant les informations de FrenchBreaches, qui indique aussi que des sous-traitants de Geodis sont concernés.
+- "Alstom confirme qu'un incident de cybersécurité a affecté Basware, un prestataire externe assurant le traitement de certaines factures fournisseurs du groupe", a indiqué le constructeur ferroviaire.
+- "Les systèmes informatiques d'Alstom n'ont, à aucun moment, été compromis", souligne le groupe français.
+- Les coordonnées professionnelles de sous-traitants, leurs informations bancaires (nom de la banque, IBAN), les commandes et factures, ou encore les noms de salariés pourraient avoir fuité, a écrit la directrice des achats d'Alstom, Nathalie Saint-Martin, dans un courrier à ses sous-traitants publié par FrenchBreaches.
 
-## [Série de cyberattaques : les francs-maçons de la Grande Loge de France à leur tour ... - Libération](https://www.liberation.fr/societe/police-justice/serie-de-cyberattaques-les-francs-macons-de-la-grande-loge-de-france-a-leur-tour-victimes-dun-piratage-20261228_YRXVBXGMKJCRHMNDQT7MN62HAE/)  
-*Source : liberation.fr | Publication : 2026-12-28*
+## [<b>Cybersécurité</b> : un pirate informatique vole le code de deux modèles d'IA de Google - RTBF](https://www.rtbf.be/article/cybersecurite-un-pirate-informatique-vole-le-code-de-deux-modeles-d-ia-de-google-11835737)  
+*Source : rtbf.be | Publication : 2026-12-29*
 
-- L'obédience maçonnique confirme mais ne communique pas sur l'ampleur exacte du piratage.
-- Cybercriminalité.
+- Selon Google, le pirate a exploité une faille liée aux identifiants de connexion d’un employé.
+- L’agence de presse Reuters souligne qu’il s’agit de l’un des premiers vols connus de technologie d’IA au sein d’une grande entreprise de la big tech.
+- Mais l’impact précis de ce vol reste inconnu.
+- Selon Google, l’accès à l’environnement de test dans le cloud a entre-temps été bloqué.
 
-## [La Ville de Lausanne visée à son tour par une cyberattaque - Le Temps](https://www.letemps.ch/cyber/cybersecurite/la-ville-de-lausanne-visee-a-son-tour-par-une-cyberattaque)  
-*Source : letemps.ch | Publication : 2026-12-28*
+## [<b>Cybersécurité</b> : Canal+ alerte ses abonnés après une fuite de données chez un prestataire](https://www.laprovence.com/article/societe/54945854010703/cybersecurite-canal-alerte-ses-abonnes-apres-une-fuite-de-donnees-chez-un-prestataire)  
+*Source : laprovence.com | Publication : 2026-12-29*
 
-- A son tour, la Ville de Lausanne est visée par une cyberattaque.
-- Des mesures d’urgence ont déjà été prises, mais il est encore trop tôt pour en évaluer les conséquences.
-- Le service informatique de la Ville de Lausanne a détecté dimanche une attaque informatique, indique lundi la capitale vaudoise dans un communiqué.
-- Une cellule de crise a été mise en place par la Municipalité et une analyse a démarré avec les experts de la Force d’intervention cantonale en cybersécurité, ainsi qu’avec des partenaires externes spécialisés.
-
-## [La Fédération Wallonie-Bruxelles touchée par un incident majeur de <b>cybersécurité</b> - BX1](https://bx1.be/categories/news/la-federation-wallonie-bruxelles-touchee-par-un-incident-majeur-de-cybersecurite/)  
-*Source : bx1.be | Publication : 2026-12-28*
-
-- Depuis quelques semaines, une vague de cyberattaques frappe Bruxelles.
-- Après le Mouvement Réformateur et la mutualité Solidaris Brabant,.
-
-## [Près de 3 000 cyberattaques et fuites de données ont été recensées en France en 2026 ...](https://www.facebook.com/franceculture/videos/cybersécurité-un-retard-irrattrapable/1532500978805472/)  
-*Source : facebook.com | Publication : 2026-12-28*
-
-- The video shows Akram Azzam, identified on-screen as Chef du pôle cybersécurité , data privacy et intelligence artificielle chez Sia, speaking during a.
-
-## [<b>Cybersécurité</b> au Maroc : qui répond lorsque le numérique vacille - Village de la Justice](https://www.village-justice.com/articles/cybersecurite-maroc-qui-repond-lorsque-numerique-vacille,60844.html)  
-*Source : village-justice.com | Publication : 2026-12-28*
-
-- Le risque numérique n’est plus une hypothèse, il est devenu une réalité juridique. «.
-- Une entreprise peut perdre le contrôle de ses systèmes en quelques instants ; elle ne perd pas pour autant ses obligations juridiques. ».
-- Il fut un temps où la sécurité informatique relevait essentiellement des préoccupations des directions techniques.
-- Aujourd’hui, elle s’invite dans les conseils d’administration, les stratégies d’investissement, les négociations commerciales et les relations contractuelles.
+- Cybersécurité : Canal+ alerte ses abonnés après une fuite de données chez un prestataire Par La Provence À ce stade, ni la date exacte de l'attaque ni le volume d'abonnés concernés n'ont été communiqués.
+- Ce 29 décembre, le groupe audiovisuel a informé par courriel ses clients d'un accès non autorisé à leurs coordonnées personnelles.
+- L'incident fait suite à une cyberattaque visant Isoskèle, une société sous-traitante chargée de mettre à jour les fichiers d'abonnés.
+- La trêve des confiseurs n'épargne pas la sécurité informatique.
